@@ -4,6 +4,12 @@ import { PrismaClient, PublicationStatus } from "@prisma/client";
 import { z } from "zod";
 import { isPublicHttpUrlSyntax } from "../src/lib/url-safety";
 
+try {
+  process.loadEnvFile(".env");
+} catch {
+  // .env optional in CI when env vars are injected
+}
+
 const args = process.argv.slice(2);
 const typeArg = args.find((a) => a.startsWith("--type="))?.split("=")[1];
 const fileArg = args.find((a) => a.startsWith("--file="))?.split("=")[1];

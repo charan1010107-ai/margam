@@ -1,5 +1,11 @@
 import { PrismaClient } from "@prisma/client";
 
+try {
+  process.loadEnvFile(".env");
+} catch {
+  // .env optional in CI
+}
+
 const emailArg = process.argv.find((a) => a.startsWith("--email="));
 const roleArg = process.argv.find((a) => a.startsWith("--role="));
 

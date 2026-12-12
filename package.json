@@ -15,11 +15,11 @@
     "db:migrate": "prisma migrate dev",
     "db:migrate:deploy": "prisma migrate deploy",
     "db:migrate:status": "prisma migrate status",
-    "db:seed": "tsx --env-file=.env prisma/seed.ts",
+    "db:seed": "tsx prisma/seed.ts",
     "db:reset": "prisma migrate reset",
     "locale:check": "tsx scripts/check-locale-parity.ts",
-    "admin:bootstrap": "tsx --env-file=.env scripts/bootstrap-admin.ts",
-    "content:import": "tsx --env-file=.env scripts/import-content.ts"
+    "admin:bootstrap": "tsx scripts/bootstrap-admin.ts",
+    "content:import": "tsx scripts/import-content.ts"
   },
   "dependencies": {
     "@prisma/client": "6.19.0",

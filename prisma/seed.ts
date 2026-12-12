@@ -1,5 +1,11 @@
 import { PrismaClient, Subject, PublicationStatus, TestMode, ExamTarget } from "@prisma/client";
 
+try {
+  process.loadEnvFile(".env");
+} catch {
+  // .env optional in CI
+}
+
 const connectionUrl =
   process.env.DIRECT_MIGRATION_URL ?? process.env.DATABASE_URL;
 
