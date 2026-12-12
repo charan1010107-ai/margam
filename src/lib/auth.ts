@@ -21,15 +21,33 @@ function createAuth() {
   const env = getServerEnv();
   const authDb = getAuthDb();
 
-  const trustedOrigins = [env.TRUSTED_APP_ORIGIN];
+  const normalizeOrigin = (value?: string) =>
+    value ? value.trim().replace(/\/+$/, "") : "";
+
+  const originSet = new Set<string>();
+  for (const candidate of [
+    normalizeOrigin(env.TRUSTED_APP_ORIGIN),
+    normalizeOrigin(env.BETTER_AUTH_URL),
+    process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : "",
+    process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "",
+  ]) {
+    if (candidate) originSet.add(candidate);
+  }
+
   if (
     env.NODE_ENV !== "production" ||
     env.TRUSTED_APP_ORIGIN.startsWith("http://localhost:")
   ) {
-    trustedOrigins.push(
-      env.TRUSTED_APP_ORIGIN.replace("http://localhost:", "http://127.0.0.1:")
+    originSet.add(
+      normalizeOrigin(
+        env.TRUSTED_APP_ORIGIN.replace("http://localhost:", "http://127.0.0.1:")
+      )
     );
   }
+
+  const trustedOrigins = Array.from(originSet);
 
   return betterAuth({
     database: prismaAdapter(authDb, {

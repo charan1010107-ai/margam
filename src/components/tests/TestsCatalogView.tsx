@@ -9,6 +9,7 @@ export interface CatalogTestItem {
   title: string;
   mode: "FULL_MOCK" | "SUBJECT_TEST" | "CHAPTER_PRACTICE" | "CUSTOM_PRACTICE";
   examTarget: "AP" | "TG" | "BOTH";
+  subject: "MATHS" | "PHYSICS" | "CHEMISTRY" | null;
   year: number;
   durationMinutes: number;
   totalQuestions: number;
@@ -17,6 +18,7 @@ export interface CatalogTestItem {
   isExamPattern: boolean;
   isSample: boolean;
   available: boolean;
+  questionsPending: boolean;
   availabilityNote: string | null;
 }
 
@@ -40,10 +42,14 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
     "ALL"
   );
   const [modeFilter, setModeFilter] = useState<string>("ALL");
+  const [subjectFilter, setSubjectFilter] = useState<
+    "ALL" | "MATHS" | "PHYSICS" | "CHEMISTRY"
+  >("ALL");
 
   const filtered = tests.filter((t) => {
     if (targetFilter !== "ALL" && t.examTarget !== targetFilter) return false;
     if (modeFilter !== "ALL" && t.mode !== modeFilter) return false;
+    if (subjectFilter !== "ALL" && t.subject !== subjectFilter) return false;
     return true;
   });
 
@@ -82,31 +88,58 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
         </div>
       </header>
 
-      {/* Mode filter tabs */}
-      <div className="flex flex-wrap gap-2">
-        {(
-          [
-            ["ALL", "All modes"],
-            ["FULL_MOCK", "Full Mocks"],
-            ["SUBJECT_TEST", "Subject Tests"],
-            ["CHAPTER_PRACTICE", "Chapter Drills"],
-            ["CUSTOM_PRACTICE", "Custom Practice"],
-          ] as const
-        ).map(([mode, label]) => (
-          <button
-            key={mode}
-            type="button"
-            aria-pressed={modeFilter === mode}
-            onClick={() => setModeFilter(mode)}
-            className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-medium ${
-              modeFilter === mode
-                ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
-                : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
-            }`}
-          >
-            {label}
-          </button>
-        ))}
+      {/* Mode & Subject filter tabs */}
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div className="flex flex-wrap gap-2">
+          {(
+            [
+              ["ALL", "All modes"],
+              ["FULL_MOCK", "Full Mocks"],
+              ["SUBJECT_TEST", "Subject Tests"],
+              ["CHAPTER_PRACTICE", "Lesson Series"],
+              ["CUSTOM_PRACTICE", "Custom Practice"],
+            ] as const
+          ).map(([mode, label]) => (
+            <button
+              key={mode}
+              type="button"
+              aria-pressed={modeFilter === mode}
+              onClick={() => setModeFilter(mode)}
+              className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-medium ${
+                modeFilter === mode
+                  ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
+                  : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap gap-2">
+          {(
+            [
+              ["ALL", "All subjects"],
+              ["MATHS", "Maths"],
+              ["PHYSICS", "Physics"],
+              ["CHEMISTRY", "Chemistry"],
+            ] as const
+          ).map(([subj, label]) => (
+            <button
+              key={subj}
+              type="button"
+              aria-pressed={subjectFilter === subj}
+              onClick={() => setSubjectFilter(subj)}
+              className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-medium ${
+                subjectFilter === subj
+                  ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
+                  : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)]"
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* Full Mocks Section */}
@@ -205,6 +238,7 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                 <div>
                   <div className="flex flex-wrap items-center justify-between gap-2">
                     <span className="text-xs font-semibold uppercase tracking-wide text-[var(--accent-forest)]">
+                      {t.subject ? `${t.subject} • ` : ""}
                       {t.examTarget} • {t.mode.replace("_", " ")}
                     </span>
                     {t.isSample && (
@@ -229,6 +263,10 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                     >
                       View instructions →
                     </Link>
+                  ) : t.questionsPending ? (
+                    <span className="inline-flex items-center rounded-lg border border-[var(--border-rule)] bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-medium text-[var(--ink-secondary)]">
+                      {t.availabilityNote ?? "Questions coming soon."}
+                    </span>
                   ) : (
                     <p className="text-xs text-[var(--error-rust)]">
                       {t.availabilityNote ?? "Insufficient verified questions."}

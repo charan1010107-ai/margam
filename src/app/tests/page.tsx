@@ -49,17 +49,21 @@ export default async function TestsPage() {
     const tests = defs.map((t) => {
       const bp = t.blueprintJson as Record<string, number>;
       const missing: string[] = [];
+      let allZero = true;
       for (const [subj, needed] of Object.entries(bp)) {
         const have = countMap.get(subj as Subject) ?? 0;
+        if (have > 0) allZero = false;
         if (have < needed) {
           missing.push(`${subj}: need ${needed}, have ${have}`);
         }
       }
+      const questionsPending = missing.length > 0 && allZero;
       return {
         id: t.id,
         title: locale === "te" ? t.titleTe : t.titleEn,
         mode: t.mode,
         examTarget: t.examTarget,
+        subject: t.subject,
         year: t.year,
         durationMinutes: t.durationMinutes,
         totalQuestions: t.totalQuestions,
@@ -68,10 +72,13 @@ export default async function TestsPage() {
         isExamPattern: t.isExamPattern && missing.length === 0,
         isSample: t.isSample,
         available: missing.length === 0,
+        questionsPending,
         availabilityNote:
-          missing.length > 0
-            ? `Insufficient verified questions (${missing.join("; ")}). Never shortened.`
-            : null,
+          missing.length === 0
+            ? null
+            : questionsPending
+              ? "Questions coming soon — lesson added to syllabus."
+              : `Insufficient verified questions (${missing.join("; ")}). Never shortened.`,
       };
     });
 
