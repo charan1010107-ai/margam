@@ -73,7 +73,9 @@ function createAuth() {
       },
     },
     rateLimit: {
-      enabled: !env.BETTER_AUTH_URL.includes("localhost"),
+      enabled:
+        !env.BETTER_AUTH_URL.includes("localhost") &&
+        !env.BETTER_AUTH_URL.includes("127.0.0.1"),
       window: 60,
       max: 30,
     },
