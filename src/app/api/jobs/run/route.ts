@@ -3,18 +3,29 @@ import { NextResponse } from "next/server";
 import { getAuthDb } from "@/lib/db";
 import { getServerEnv } from "@/lib/env";
 
-function isAuthorizedJob(authHeader: string | null): boolean {
-  const env = getServerEnv();
-  if (!env.JOB_SECRET || !authHeader?.startsWith("Bearer ")) {
-    return false;
-  }
-  const provided = Buffer.from(authHeader.slice(7));
-  const expected = Buffer.from(env.JOB_SECRET);
-  if (provided.length !== expected.length) return false;
-  return timingSafeEqual(provided, expected);
+function constantTimeMatch(provided: string, expected: string): boolean {
+  const a = Buffer.from(provided);
+  const b = Buffer.from(expected);
+  if (a.length !== b.length) return false;
+  return timingSafeEqual(a, b);
 }
 
-export async function POST(request: Request) {
+function isAuthorizedJob(authHeader: string | null): boolean {
+  if (!authHeader?.startsWith("Bearer ")) return false;
+  const token = authHeader.slice(7);
+  const env = getServerEnv();
+
+  if (env.JOB_SECRET && constantTimeMatch(token, env.JOB_SECRET)) {
+    return true;
+  }
+  const cronSecret = process.env.CRON_SECRET;
+  if (cronSecret && constantTimeMatch(token, cronSecret)) {
+    return true;
+  }
+  return false;
+}
+
+async function runMaintenanceJobs(request: Request) {
   if (!isAuthorizedJob(request.headers.get("authorization"))) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
@@ -55,4 +66,12 @@ export async function POST(request: Request) {
   } catch {
     return NextResponse.json({ error: "Job execution failed." }, { status: 500 });
   }
+}
+
+export async function GET(request: Request) {
+  return runMaintenanceJobs(request);
+}
+
+export async function POST(request: Request) {
+  return runMaintenanceJobs(request);
 }
