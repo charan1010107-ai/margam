@@ -17,7 +17,9 @@
     "db:migrate:status": "prisma migrate status",
     "db:seed": "tsx --env-file=.env prisma/seed.ts",
     "db:reset": "prisma migrate reset",
-    "locale:check": "tsx scripts/check-locale-parity.ts"
+    "locale:check": "tsx scripts/check-locale-parity.ts",
+    "admin:bootstrap": "tsx --env-file=.env scripts/bootstrap-admin.ts",
+    "content:import": "tsx --env-file=.env scripts/import-content.ts"
   },
   "dependencies": {
     "@prisma/client": "6.19.0",

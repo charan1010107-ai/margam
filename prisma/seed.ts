@@ -154,6 +154,8 @@ async function main() {
   );
   await seedBankQuestions();
   await seedTestDefinitions();
+  await seedStage5Fixtures();
+  await seedStage6Fixtures();
 }
 
 main()
@@ -408,4 +410,308 @@ async function seedTestDefinitions() {
     });
   }
   console.log(`Seeded ${SAMPLE_TESTS.length} SAMPLE test definitions.`);
+}
+
+const SAMPLE_DECKS = [
+  {
+    externalId: "sample-deck-physics-units",
+    subject: Subject.PHYSICS,
+    chapterId: "units-dimensions",
+    chapterEn: "Units & Dimensions",
+    chapterTe: "కొలతలు & మితులు",
+    titleEn: "Core Constants & Dimensions",
+    titleTe: "ముఖ్యమైన స్థిరాంకాలు & మితులు",
+    descriptionEn: "Essential dimensional formulas frequently tested in EAPCET.",
+    descriptionTe: "EAPCET లో తరచుగా అడిగే ముఖ్యమైన మితి సూత్రాలు.",
+    cards: [
+      {
+        externalId: "sample-card-planck",
+        frontEn: "What is the dimensional formula of Planck's constant $h$?",
+        frontTe: "ప్లాంక్ స్థిరాంకం $h$ యొక్క మితి సూత్రం ఏమిటి?",
+        backEn: "$[M L^2 T^{-1}]$",
+        backTe: "$[M L^2 T^{-1}]$",
+        explanationEn: "From $E = h\\nu$, $[h] = \\frac{[E]}{[\\nu]} = \\frac{M L^2 T^{-2}}{T^{-1}} = M L^2 T^{-1}$.",
+        explanationTe: "$E = h\\nu$ నుండి $[h] = \\frac{M L^2 T^{-2}}{T^{-1}} = M L^2 T^{-1}$.",
+      },
+      {
+        externalId: "sample-card-gravitational",
+        frontEn: "What is the dimensional formula of the universal gravitational constant $G$?",
+        frontTe: "విశ్వ గురుత్వాకర్షణ స్థిరాంకం $G$ యొక్క మితి సూత్రం ఏమిటి?",
+        backEn: "$[M^{-1} L^3 T^{-2}]$",
+        backTe: "$[M^{-1} L^3 T^{-2}]$",
+        explanationEn: "From $F = \\frac{G m_1 m_2}{r^2}$, $[G] = \\frac{M L T^{-2} \\cdot L^2}{M^2} = M^{-1} L^3 T^{-2}$.",
+        explanationTe: "$F = \\frac{G m_1 m_2}{r^2}$ నుండి $[G] = M^{-1} L^3 T^{-2}$.",
+      },
+    ],
+  },
+  {
+    externalId: "sample-deck-maths-matrices",
+    subject: Subject.MATHS,
+    chapterId: "matrices",
+    chapterEn: "Matrices & Determinants",
+    chapterTe: "మాత్రికలు & నిర్ధారకాలు",
+    titleEn: "Determinant Properties",
+    titleTe: "నిర్ధారకాల ధర్మాలు",
+    descriptionEn: "Quick properties for $2\\times 2$ and $3\\times 3$ matrices.",
+    descriptionTe: "$2\\times 2$ మరియు $3\\times 3$ మాత్రికల ముఖ్య ధర్మాలు.",
+    cards: [
+      {
+        externalId: "sample-card-det-ka",
+        frontEn: "For an $n \\times n$ matrix $A$ and scalar $k$, what is $\\det(kA)$?",
+        frontTe: "$n \\times n$ మాత్రిక $A$ మరియు స్థిరాంకం $k$ కు $\\det(kA)$ ఎంత?",
+        backEn: "$k^n \\det(A)$",
+        backTe: "$k^n \\det(A)$",
+        explanationEn: "Each of the $n$ rows gets multiplied by $k$, pulling out $k^n$.",
+        explanationTe: "ప్రతి అడ్డు వరుస $k$ తో గుణించబడుతుంది కాబట్టి $k^n$ బయటకు వస్తుంది.",
+      },
+    ],
+  },
+];
+
+const SAMPLE_PLAYLISTS = [
+  {
+    externalId: "sample-pl-kinematics",
+    subject: Subject.PHYSICS,
+    chapterId: "kinematics",
+    chapterEn: "Kinematics",
+    chapterTe: "గతిశాస్త్రం",
+    titleEn: "Kinematics Graphs & Equations (Sample Lesson)",
+    titleTe: "గతిశాస్త్రం గ్రాఫ్‌లు & సమీకరణాలు (నమూనా పాఠం)",
+    creator: "Margam Sample Educator",
+    medium: "en",
+    youtubeId: "dQw4w9WgXcQ",
+    youtubeUrl: "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+    durationMinutes: 18,
+  },
+  {
+    externalId: "sample-pl-matrices-te",
+    subject: Subject.MATHS,
+    chapterId: "matrices",
+    chapterEn: "Matrices & Determinants",
+    chapterTe: "మాత్రికలు & నిర్ధారకాలు",
+    titleEn: "Matrices Core Concepts (Telugu Medium Sample)",
+    titleTe: "మాత్రికలు ప్రాథమిక అంశాలు (తెలుగు మాధ్యమం నమూనా)",
+    creator: "Margam Telugu Sample",
+    medium: "te",
+    youtubeId: "ysz5S6PUM-U",
+    youtubeUrl: "https://www.youtube.com/watch?v=ysz5S6PUM-U",
+    durationMinutes: 24,
+  },
+];
+
+async function seedStage5Fixtures() {
+  if (process.env.NODE_ENV === "production") return;
+
+  for (const d of SAMPLE_DECKS) {
+    const deck = await prisma.flashcardDeck.upsert({
+      where: { externalId: d.externalId },
+      update: {
+        subject: d.subject,
+        chapterId: d.chapterId,
+        chapterEn: d.chapterEn,
+        chapterTe: d.chapterTe,
+        titleEn: d.titleEn,
+        titleTe: d.titleTe,
+        descriptionEn: d.descriptionEn,
+        descriptionTe: d.descriptionTe,
+        sourceTitle: "Margam Internal Sample Fixture (Stage 5)",
+        sourceUrl: "https://margam.local/fixtures/sample-decks",
+        verifiedAt: new Date("2026-12-10T00:00:00Z"),
+        status: PublicationStatus.PUBLISHED,
+        isSample: true,
+      },
+      create: {
+        externalId: d.externalId,
+        subject: d.subject,
+        chapterId: d.chapterId,
+        chapterEn: d.chapterEn,
+        chapterTe: d.chapterTe,
+        titleEn: d.titleEn,
+        titleTe: d.titleTe,
+        descriptionEn: d.descriptionEn,
+        descriptionTe: d.descriptionTe,
+        sourceTitle: "Margam Internal Sample Fixture (Stage 5)",
+        sourceUrl: "https://margam.local/fixtures/sample-decks",
+        verifiedAt: new Date("2026-12-10T00:00:00Z"),
+        status: PublicationStatus.PUBLISHED,
+        isSample: true,
+      },
+    });
+
+    for (const c of d.cards) {
+      await prisma.flashcard.upsert({
+        where: { externalId: c.externalId },
+        update: {
+          deckId: deck.id,
+          frontEn: c.frontEn,
+          frontTe: c.frontTe,
+          backEn: c.backEn,
+          backTe: c.backTe,
+          explanationEn: c.explanationEn,
+          explanationTe: c.explanationTe,
+          status: PublicationStatus.PUBLISHED,
+          isSample: true,
+        },
+        create: {
+          externalId: c.externalId,
+          deckId: deck.id,
+          frontEn: c.frontEn,
+          frontTe: c.frontTe,
+          backEn: c.backEn,
+          backTe: c.backTe,
+          explanationEn: c.explanationEn,
+          explanationTe: c.explanationTe,
+          status: PublicationStatus.PUBLISHED,
+          isSample: true,
+        },
+      });
+    }
+  }
+
+  for (const p of SAMPLE_PLAYLISTS) {
+    await prisma.playlist.upsert({
+      where: { externalId: p.externalId },
+      update: {
+        subject: p.subject,
+        chapterId: p.chapterId,
+        chapterEn: p.chapterEn,
+        chapterTe: p.chapterTe,
+        titleEn: p.titleEn,
+        titleTe: p.titleTe,
+        creator: p.creator,
+        medium: p.medium,
+        youtubeId: p.youtubeId,
+        youtubeUrl: p.youtubeUrl,
+        durationMinutes: p.durationMinutes,
+        sourceTitle: "Margam Internal Sample Fixture (Stage 5)",
+        sourceUrl: "https://margam.local/fixtures/sample-playlists",
+        embedCheckedAt: new Date("2026-12-10T00:00:00Z"),
+        status: PublicationStatus.PUBLISHED,
+        isSample: true,
+      },
+      create: {
+        externalId: p.externalId,
+        subject: p.subject,
+        chapterId: p.chapterId,
+        chapterEn: p.chapterEn,
+        chapterTe: p.chapterTe,
+        titleEn: p.titleEn,
+        titleTe: p.titleTe,
+        creator: p.creator,
+        medium: p.medium,
+        youtubeId: p.youtubeId,
+        youtubeUrl: p.youtubeUrl,
+        durationMinutes: p.durationMinutes,
+        sourceTitle: "Margam Internal Sample Fixture (Stage 5)",
+        sourceUrl: "https://margam.local/fixtures/sample-playlists",
+        embedCheckedAt: new Date("2026-12-10T00:00:00Z"),
+        status: PublicationStatus.PUBLISHED,
+        isSample: true,
+      },
+    });
+  }
+
+  console.log(
+    `Seeded ${SAMPLE_DECKS.length} SAMPLE decks and ${SAMPLE_PLAYLISTS.length} SAMPLE playlists.`
+  );
+}
+
+async function seedStage6Fixtures() {
+  if (process.env.NODE_ENV === "production") return;
+
+  await prisma.scholarship.upsert({
+    where: { externalId: "sample-sch-ap-epass" },
+    update: {
+      titleEn: "AP Jnanabhumi Post-Matric Scholarship (Sample)",
+      titleTe: "AP జ్ఞానభూమి పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (నమూనా)",
+      sponsor: "Government of Andhra Pradesh (Sample Notice)",
+      states: ["AP"],
+      level: "Engineering / Intermediate",
+      awardTerms: "Tuition & maintenance allowance per official slab",
+      eligibility: "Check eligibility on official Jnanabhumi portal (income & domicile rules apply).",
+      documents: ["Aadhaar", "Income Certificate", "Bonafide Certificate"],
+      deadlineKind: "ROLLING",
+      closesAt: null,
+      applicationUrl: "https://jnanabhumi.ap.gov.in/",
+      sourceTitle: "Margam Internal Sample Fixture (Stage 6)",
+      sourceUrl: "https://jnanabhumi.ap.gov.in/",
+      rightsBasis: "Public official portal reference (sample fixture)",
+      verifiedAt: new Date("2026-12-10T00:00:00Z"),
+      status: PublicationStatus.PUBLISHED,
+      isSample: true,
+    },
+    create: {
+      externalId: "sample-sch-ap-epass",
+      titleEn: "AP Jnanabhumi Post-Matric Scholarship (Sample)",
+      titleTe: "AP జ్ఞానభూమి పోస్ట్-మెట్రిక్ స్కాలర్‌షిప్ (నమూనా)",
+      sponsor: "Government of Andhra Pradesh (Sample Notice)",
+      states: ["AP"],
+      level: "Engineering / Intermediate",
+      awardTerms: "Tuition & maintenance allowance per official slab",
+      eligibility: "Check eligibility on official Jnanabhumi portal (income & domicile rules apply).",
+      documents: ["Aadhaar", "Income Certificate", "Bonafide Certificate"],
+      deadlineKind: "ROLLING",
+      closesAt: null,
+      applicationUrl: "https://jnanabhumi.ap.gov.in/",
+      sourceTitle: "Margam Internal Sample Fixture (Stage 6)",
+      sourceUrl: "https://jnanabhumi.ap.gov.in/",
+      rightsBasis: "Public official portal reference (sample fixture)",
+      verifiedAt: new Date("2026-12-10T00:00:00Z"),
+      status: PublicationStatus.PUBLISHED,
+      isSample: true,
+    },
+  });
+
+  await prisma.eventListing.upsert({
+    where: { externalId: "sample-evt-robotics-online" },
+    update: {
+      titleEn: "Weekend Robotics & Embedded Systems Intro (Sample)",
+      titleTe: "వీకెండ్ రోబోటిక్స్ & ఎంబెడెడ్ సిస్టమ్స్ వర్క్‌షాప్ (నమూనా)",
+      organizer: "Margam Sample STEM Collective",
+      type: "Workshop",
+      tags: ["robotics", "coding"],
+      ageRules: "Ages 15–20 (Intermediate & UG)",
+      mode: "ONLINE",
+      district: "ONLINE_ONLY",
+      venue: "Online Live Session",
+      startsAt: new Date("2027-01-17T10:30:00Z"),
+      endsAt: new Date("2027-01-17T12:30:00Z"),
+      timezone: "Asia/Kolkata",
+      feeTerms: "Free",
+      registerBy: new Date("2027-01-16T18:29:00Z"),
+      registrationUrl: "https://margam.local/fixtures/sample-event",
+      sourceTitle: "Margam Internal Sample Fixture (Stage 6)",
+      sourceUrl: "https://margam.local/fixtures/sample-event",
+      rightsBasis: "Original internal sample fixture",
+      verifiedAt: new Date("2026-12-10T00:00:00Z"),
+      status: PublicationStatus.PUBLISHED,
+      isSample: true,
+    },
+    create: {
+      externalId: "sample-evt-robotics-online",
+      titleEn: "Weekend Robotics & Embedded Systems Intro (Sample)",
+      titleTe: "వీకెండ్ రోబోటిక్స్ & ఎంబెడెడ్ సిస్టమ్స్ వర్క్‌షాప్ (నమూనా)",
+      organizer: "Margam Sample STEM Collective",
+      type: "Workshop",
+      tags: ["robotics", "coding"],
+      ageRules: "Ages 15–20 (Intermediate & UG)",
+      mode: "ONLINE",
+      district: "ONLINE_ONLY",
+      venue: "Online Live Session",
+      startsAt: new Date("2027-01-17T10:30:00Z"),
+      endsAt: new Date("2027-01-17T12:30:00Z"),
+      timezone: "Asia/Kolkata",
+      feeTerms: "Free",
+      registerBy: new Date("2027-01-16T18:29:00Z"),
+      registrationUrl: "https://margam.local/fixtures/sample-event",
+      sourceTitle: "Margam Internal Sample Fixture (Stage 6)",
+      sourceUrl: "https://margam.local/fixtures/sample-event",
+      rightsBasis: "Original internal sample fixture",
+      verifiedAt: new Date("2026-12-10T00:00:00Z"),
+      status: PublicationStatus.PUBLISHED,
+      isSample: true,
+    },
+  });
+
+  console.log("Seeded Stage 6 SAMPLE scholarship and event.");
 }

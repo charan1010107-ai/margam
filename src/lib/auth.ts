@@ -72,6 +72,11 @@ function createAuth() {
         enabled: false, // Strictly database-backed sessions
       },
     },
+    rateLimit: {
+      enabled: !env.BETTER_AUTH_URL.includes("localhost"),
+      window: 60,
+      max: 30,
+    },
     advanced: {
       useSecureCookies: env.BETTER_AUTH_URL.startsWith("https://"),
       cookiePrefix: "margam",

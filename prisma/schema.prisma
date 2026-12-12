@@ -435,3 +435,259 @@ model AttemptResponse {
   @@unique([attemptId, questionId])
   @@map("attempt_responses")
 }
+
+// ============================================================
+// Stage 5: Flashcards (ts-fsrs) & Curated Playlists
+// ============================================================
+
+model FlashcardDeck {
+  id            String            @id @default(cuid())
+  externalId    String            @unique @map("external_id")
+  subject       Subject
+  chapterId     String            @map("chapter_id")
+  chapterEn     String            @map("chapter_en")
+  chapterTe     String            @map("chapter_te")
+  titleEn       String            @map("title_en")
+  titleTe       String            @map("title_te")
+  descriptionEn String            @map("description_en")
+  descriptionTe String            @map("description_te")
+  language      Locale            @default(en)
+  sourceTitle   String            @map("source_title")
+  sourceUrl     String            @map("source_url")
+  verifiedAt    DateTime          @map("verified_at")
+  status        PublicationStatus @default(PUBLISHED)
+  isSample      Boolean           @default(false) @map("is_sample")
+  createdAt     DateTime          @default(now()) @map("created_at")
+  updatedAt     DateTime          @updatedAt @map("updated_at")
+
+  cards Flashcard[]
+
+  @@map("flashcard_decks")
+}
+
+model Flashcard {
+  id            String            @id @default(cuid())
+  externalId    String            @unique @map("external_id")
+  deckId        String            @map("deck_id")
+  deck          FlashcardDeck     @relation(fields: [deckId], references: [id], onDelete: Cascade)
+  frontEn       String            @map("front_en")
+  frontTe       String            @map("front_te")
+  backEn        String            @map("back_en")
+  backTe        String            @map("back_te")
+  explanationEn String            @map("explanation_en")
+  explanationTe String            @map("explanation_te")
+  status        PublicationStatus @default(PUBLISHED)
+  isSample      Boolean           @default(false) @map("is_sample")
+  createdAt     DateTime          @default(now()) @map("created_at")
+  updatedAt     DateTime          @updatedAt @map("updated_at")
+
+  schedules  FlashcardSchedule[]
+  reviewLogs FlashcardReviewLog[]
+
+  @@map("flashcards")
+}
+
+model FlashcardSchedule {
+  id            String    @id @default(cuid())
+  userId        String    @map("user_id")
+  cardId        String    @map("card_id")
+  card          Flashcard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  due           DateTime
+  stability     Float
+  difficulty    Float
+  elapsedDays   Int       @map("elapsed_days")
+  scheduledDays Int       @map("scheduled_days")
+  reps          Int       @default(0)
+  lapses        Int       @default(0)
+  state         Int       @default(0) // ts-fsrs State enum (0=New,1=Learning,2=Review,3=Relearning)
+  lastReview    DateTime? @map("last_review")
+  isSuspended   Boolean   @default(false) @map("is_suspended")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  @@unique([userId, cardId])
+  @@map("flashcard_schedules")
+}
+
+model FlashcardReviewLog {
+  id               String    @id @default(cuid())
+  userId           String    @map("user_id")
+  cardId           String    @map("card_id")
+  card             Flashcard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  clientMutationId String    @unique @map("client_mutation_id")
+  rating           Int // 1=Again, 2=Hard, 3=Good, 4=Easy
+  stateBefore      Int       @map("state_before")
+  stateAfter       Int       @map("state_after")
+  dueAfter         DateTime  @map("due_after")
+  reviewedAt       DateTime  @default(now()) @map("reviewed_at")
+
+  @@map("flashcard_review_logs")
+}
+
+model Playlist {
+  id              String            @id @default(cuid())
+  externalId      String            @unique @map("external_id")
+  subject         Subject
+  chapterId       String            @map("chapter_id")
+  chapterEn       String            @map("chapter_en")
+  chapterTe       String            @map("chapter_te")
+  titleEn         String            @map("title_en")
+  titleTe         String            @map("title_te")
+  creator         String
+  medium          String // "en" | "te" | "both"
+  youtubeId       String            @map("youtube_id")
+  youtubeUrl      String            @map("youtube_url")
+  durationMinutes Int?              @map("duration_minutes")
+  sourceTitle     String            @map("source_title")
+  sourceUrl       String            @map("source_url")
+  embedCheckedAt  DateTime          @map("embed_checked_at")
+  status          PublicationStatus @default(PUBLISHED)
+  isSample        Boolean           @default(false) @map("is_sample")
+  createdAt       DateTime          @default(now()) @map("created_at")
+  updatedAt       DateTime          @updatedAt @map("updated_at")
+
+  progress PlaylistProgress[]
+
+  @@map("playlists")
+}
+
+model PlaylistProgress {
+  id              String    @id @default(cuid())
+  userId          String    @map("user_id")
+  playlistId      String    @map("playlist_id")
+  playlist        Playlist  @relation(fields: [playlistId], references: [id], onDelete: Cascade)
+  saved           Boolean   @default(false)
+  watched         Boolean   @default(false)
+  mastered        Boolean   @default(false)
+  lastVideoId     String?   @map("last_video_id")
+  positionSeconds Int       @default(0) @map("position_seconds")
+  lastWatchedAt   DateTime? @map("last_watched_at")
+  createdAt       DateTime  @default(now()) @map("created_at")
+  updatedAt       DateTime  @updatedAt @map("updated_at")
+
+  @@unique([userId, playlistId])
+  @@map("playlist_progress")
+}
+
+// ============================================================
+// Stage 6: Scholarships, Events & Workshops, Admin & Jobs
+// ============================================================
+
+model Scholarship {
+  id             String            @id @default(cuid())
+  externalId     String            @unique @map("external_id")
+  version        Int               @default(1)
+  titleEn        String            @map("title_en")
+  titleTe        String            @map("title_te")
+  sponsor        String
+  states         String[]
+  level          String
+  awardTerms     String            @map("award_terms")
+  eligibility    String
+  documents      String[]
+  deadlineKind   String            @map("deadline_kind") // FIXED | ROLLING | UNKNOWN | CLOSED
+  closesAt       DateTime?         @map("closes_at")
+  applicationUrl String            @map("application_url")
+  sourceTitle    String            @map("source_title")
+  sourceUrl      String            @map("source_url")
+  rightsBasis    String            @map("rights_basis")
+  verifiedAt     DateTime?         @map("verified_at")
+  reviewerId     String?           @map("reviewer_id")
+  status         PublicationStatus @default(PUBLISHED)
+  isSample       Boolean           @default(false) @map("is_sample")
+  validUntil     DateTime?         @map("valid_until")
+  createdAt      DateTime          @default(now()) @map("created_at")
+  updatedAt      DateTime          @updatedAt @map("updated_at")
+
+  tracking StudentScholarshipTracking[]
+
+  @@map("scholarships")
+}
+
+model StudentScholarshipTracking {
+  id            String      @id @default(cuid())
+  userId        String      @map("user_id")
+  scholarshipId String      @map("scholarship_id")
+  scholarship   Scholarship @relation(fields: [scholarshipId], references: [id], onDelete: Cascade)
+  saved         Boolean     @default(false)
+  applied       Boolean     @default(false)
+  createdAt     DateTime    @default(now()) @map("created_at")
+  updatedAt     DateTime    @updatedAt @map("updated_at")
+
+  @@unique([userId, scholarshipId])
+  @@map("student_scholarship_tracking")
+}
+
+model EventListing {
+  id              String            @id @default(cuid())
+  externalId      String            @unique @map("external_id")
+  version         Int               @default(1)
+  titleEn         String            @map("title_en")
+  titleTe         String            @map("title_te")
+  organizer       String
+  type            String
+  tags            String[]
+  ageRules        String            @map("age_rules")
+  mode            String // ONLINE | IN_PERSON | HYBRID
+  district        String?
+  venue           String?
+  startsAt        DateTime          @map("starts_at")
+  endsAt          DateTime          @map("ends_at")
+  timezone        String            @default("Asia/Kolkata")
+  feeTerms        String            @map("fee_terms")
+  registerBy      DateTime?         @map("register_by")
+  registrationUrl String            @map("registration_url")
+  sourceTitle     String            @map("source_title")
+  sourceUrl       String            @map("source_url")
+  rightsBasis     String            @map("rights_basis")
+  verifiedAt      DateTime?         @map("verified_at")
+  reviewerId      String?           @map("reviewer_id")
+  status          PublicationStatus @default(PUBLISHED)
+  isSample        Boolean           @default(false) @map("is_sample")
+  isCanceled      Boolean           @default(false) @map("is_canceled")
+  changeNote      String?           @map("change_note")
+  createdAt       DateTime          @default(now()) @map("created_at")
+  updatedAt       DateTime          @updatedAt @map("updated_at")
+
+  tracking StudentEventTracking[]
+
+  @@map("event_listings")
+}
+
+model StudentEventTracking {
+  id                 String       @id @default(cuid())
+  userId             String       @map("user_id")
+  eventId            String       @map("event_id")
+  event              EventListing @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  saved              Boolean      @default(false)
+  reportedSuspicious Boolean      @default(false) @map("reported_suspicious")
+  createdAt          DateTime     @default(now()) @map("created_at")
+  updatedAt          DateTime     @updatedAt @map("updated_at")
+
+  @@unique([userId, eventId])
+  @@map("student_event_tracking")
+}
+
+model AdminAuditLog {
+  id           String   @id @default(cuid())
+  actorId      String   @map("actor_id")
+  actorRole    String   @map("actor_role")
+  action       String
+  resourceType String   @map("resource_type")
+  resourceId   String   @map("resource_id")
+  detailsJson  Json?    @map("details_json")
+  createdAt    DateTime @default(now()) @map("created_at")
+
+  @@map("admin_audit_logs")
+}
+
+model JobRunLog {
+  id         String   @id @default(cuid())
+  jobName    String   @map("job_name")
+  status     String
+  summary    String
+  startedAt  DateTime @default(now()) @map("started_at")
+  finishedAt DateTime @default(now()) @map("finished_at")
+
+  @@map("job_run_logs")
+}

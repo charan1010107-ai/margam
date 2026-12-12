@@ -35,6 +35,8 @@ export function SettingsView({ email, initialProfile }: SettingsViewProps) {
   const [consentStatus, setConsentStatus] = useState(
     initialProfile.consentStatus
   );
+  const [deletePassword, setDeletePassword] = useState("");
+  const [deleteError, setDeleteError] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
   const [saved, setSaved] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -79,6 +81,29 @@ export function SettingsView({ email, initialProfile }: SettingsViewProps) {
       if (res.ok) {
         setConsentStatus("REVOKED");
       }
+    } finally {
+      setSaving(false);
+    }
+  };
+
+  const handleDeleteAccount = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setSaving(true);
+    setDeleteError(null);
+    try {
+      const res = await fetch("/api/account/delete", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ password: deletePassword }),
+      });
+      if (!res.ok) {
+        const data = (await res.json()) as { error?: string };
+        setDeleteError(data.error ?? "Account deletion failed.");
+        return;
+      }
+      await authClient.signOut();
+      router.push("/");
+      router.refresh();
     } finally {
       setSaving(false);
     }
@@ -267,6 +292,55 @@ export function SettingsView({ email, initialProfile }: SettingsViewProps) {
             Withdraw consent
           </button>
         )}
+      </div>
+
+      <div className="space-y-4 rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6">
+        <h2 className="text-base font-semibold text-[var(--ink-primary)]">
+          Data Export &amp; Account Deletion
+        </h2>
+        <p className="text-sm text-[var(--ink-secondary)]">
+          Download a JSON copy of your profile, daily practice, test attempts,
+          flashcard schedules, and saved opportunities.
+        </p>
+        <a
+          href="/api/account/export"
+          className="inline-flex min-h-[42px] items-center rounded-xl border border-[var(--border-strong)] px-4 text-sm font-semibold text-[var(--ink-primary)] hover:border-[var(--accent-forest)]"
+        >
+          Export my data (JSON)
+        </a>
+
+        <form
+          onSubmit={handleDeleteAccount}
+          className="space-y-3 border-t border-[var(--border-rule)] pt-4"
+        >
+          <p className="text-xs leading-relaxed text-[var(--ink-muted)]">
+            Deleting your account permanently removes your profile, practice
+            history, test attempts, and sessions immediately.
+          </p>
+          {deleteError && (
+            <p role="alert" className="text-xs text-[var(--error-rust)]">
+              {deleteError}
+            </p>
+          )}
+          <div className="flex flex-wrap gap-2">
+            <input
+              type="password"
+              required
+              aria-label="Confirm password to delete account"
+              placeholder="Enter password to confirm"
+              value={deletePassword}
+              onChange={(e) => setDeletePassword(e.target.value)}
+              className="min-h-[42px] flex-1 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-paper)] px-3 text-sm"
+            />
+            <button
+              type="submit"
+              disabled={saving || !deletePassword}
+              className="min-h-[42px] rounded-xl bg-[var(--error-rust)] px-4 text-xs font-semibold text-white disabled:opacity-50"
+            >
+              Delete account
+            </button>
+          </div>
+        </form>
       </div>
 
       <AskMargiPanel locale={locale} />
