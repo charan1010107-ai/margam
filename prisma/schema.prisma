@@ -1,0 +1,437 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_MIGRATION_URL")
+}
+
+// ============================================================
+// Better Auth Core Models (isolated to margam_auth)
+// ============================================================
+
+model User {
+  id            String    @id
+  name          String
+  email         String    @unique
+  emailVerified Boolean   @default(false) @map("email_verified")
+  image         String?
+  role          String    @default("student")
+  createdAt     DateTime  @default(now()) @map("created_at")
+  updatedAt     DateTime  @updatedAt @map("updated_at")
+
+  sessions       Session[]
+  accounts       Account[]
+  studentProfile StudentProfile?
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime @map("expires_at")
+  token     String   @unique
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+  ipAddress String?  @map("ip_address")
+  userAgent String?  @map("user_agent")
+  userId    String   @map("user_id")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String    @map("account_id")
+  providerId            String    @map("provider_id")
+  userId                String    @map("user_id")
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?   @map("access_token")
+  refreshToken          String?   @map("refresh_token")
+  idToken               String?   @map("id_token")
+  accessTokenExpiresAt  DateTime? @map("access_token_expires_at")
+  refreshTokenExpiresAt DateTime? @map("refresh_token_expires_at")
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now()) @map("created_at")
+  updatedAt             DateTime  @updatedAt @map("updated_at")
+
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime @map("expires_at")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  @@map("verification")
+}
+
+// ============================================================
+// Student Profile (RLS-protected by app.current_user_id)
+// ============================================================
+
+enum ExamTarget {
+  AP
+  TG
+  BOTH
+}
+
+enum Locale {
+  en
+  te
+}
+
+enum ThemePreference {
+  system
+  light
+  dark
+}
+
+enum AgeBand {
+  UNDER_18
+  ADULT_18_PLUS
+}
+
+enum ConsentStatus {
+  PENDING_AGE_GATE
+  PENDING_GUARDIAN
+  APPROVED
+  NOT_REQUIRED
+  REVOKED
+}
+
+model StudentProfile {
+  id                   String          @id @default(cuid())
+  userId               String          @unique @map("user_id")
+  user                 User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  nickname             String?
+  preferredLocale      Locale          @default(en) @map("preferred_locale")
+  themePreference      ThemePreference @default(system) @map("theme_preference")
+  ageBand              AgeBand?        @map("age_band")
+  consentStatus        ConsentStatus   @default(PENDING_AGE_GATE) @map("consent_status")
+  consentPolicyVersion String?         @map("consent_policy_version")
+  consentScope         String?         @map("consent_scope")
+  consentGrantedAt     DateTime?       @map("consent_granted_at")
+  consentRevokedAt     DateTime?       @map("consent_revoked_at")
+  examTarget           ExamTarget      @default(AP) @map("exam_target")
+  targetYear           Int?            @map("target_year")
+  studyStage           String?         @map("study_stage")
+  dailySubjects        String[]        @default(["MATHS", "PHYSICS", "CHEMISTRY"]) @map("daily_subjects")
+  difficultTopics      String[]        @default([]) @map("difficult_topics")
+  studyMinutes         Int?            @map("study_minutes")
+  preferredVideoLang   String?         @map("preferred_video_lang")
+  interests            String[]        @default([])
+  district             String?
+  onboardingStep       Int             @default(1) @map("onboarding_step")
+  onboardingCompleted  Boolean         @default(false) @map("onboarding_completed")
+  voiceOptIn           Boolean         @default(false) @map("voice_opt_in")
+  voiceSpeed           Float           @default(1.0) @map("voice_speed")
+  createdAt            DateTime        @default(now()) @map("created_at")
+  updatedAt            DateTime        @updatedAt @map("updated_at")
+
+  guardianRequests GuardianConsentRequest[]
+
+  @@map("student_profiles")
+}
+
+enum GuardianRequestStatus {
+  PENDING
+  APPROVED
+  REVOKED
+  EXPIRED
+}
+
+model GuardianConsentRequest {
+  id            String                @id @default(cuid())
+  userId        String                @map("user_id")
+  profile       StudentProfile        @relation(fields: [userId], references: [userId], onDelete: Cascade)
+  guardianEmail String                @map("guardian_email")
+  tokenHash     String                @unique @map("token_hash")
+  policyVersion String                @map("policy_version")
+  scope         String
+  status        GuardianRequestStatus @default(PENDING)
+  expiresAt     DateTime              @map("expires_at")
+  approvedAt    DateTime?             @map("approved_at")
+  revokedAt     DateTime?             @map("revoked_at")
+  createdAt     DateTime              @default(now()) @map("created_at")
+  updatedAt     DateTime              @updatedAt @map("updated_at")
+
+  @@map("guardian_consent_requests")
+}
+
+model ExamFact {
+  id                 String            @id @default(cuid())
+  externalId         String            @unique @map("external_id")
+  examCode           ExamTarget        @map("exam_code")
+  year               Int
+  factType           String            @map("fact_type")
+  valueEn            String            @map("value_en")
+  valueTe            String            @map("value_te")
+  officialNoticePage String            @map("official_notice_page")
+  sourceTitle        String            @map("source_title")
+  verifiedAt         DateTime          @map("verified_at")
+  status             PublicationStatus @default(PUBLISHED)
+  isSample           Boolean           @default(false) @map("is_sample")
+  createdAt          DateTime          @default(now()) @map("created_at")
+  updatedAt          DateTime          @updatedAt @map("updated_at")
+
+  @@map("exam_facts")
+}
+
+// ============================================================
+// Stage 1 Public Preview Questions (isolated from scored tests)
+// ============================================================
+
+enum Subject {
+  MATHS
+  PHYSICS
+  CHEMISTRY
+}
+
+enum PublicationStatus {
+  DRAFT
+  VERIFIED
+  PUBLISHED
+  ARCHIVED
+}
+
+model PreviewQuestion {
+  id          String            @id @default(cuid())
+  externalId  String            @unique @map("external_id")
+  version     Int               @default(1)
+  subject     Subject
+  chapterEn   String            @map("chapter_en")
+  chapterTe   String            @map("chapter_te")
+  difficulty  String
+  stemEn      String            @map("stem_en")
+  stemTe      String            @map("stem_te")
+  optionsJson Json              @map("options_json")
+  sourceTitle String            @map("source_title")
+  sourceUrl   String            @map("source_url")
+  rightsBasis String            @map("rights_basis")
+  verifiedAt  DateTime          @map("verified_at")
+  status      PublicationStatus @default(PUBLISHED)
+  isSample    Boolean           @default(false) @map("is_sample")
+  createdAt   DateTime          @default(now()) @map("created_at")
+  updatedAt   DateTime          @updatedAt @map("updated_at")
+
+  answerKey PreviewQuestionKey?
+
+  @@map("preview_questions")
+}
+
+// Answer key isolated in separate table; never returned on GET /api/preview-questions
+model PreviewQuestionKey {
+  id              String          @id @default(cuid())
+  questionId      String          @unique @map("question_id")
+  question        PreviewQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  correctOptionId String          @map("correct_option_id")
+  explanationEn   String          @map("explanation_en")
+  explanationTe   String          @map("explanation_te")
+
+  @@map("preview_question_keys")
+}
+
+// ============================================================
+// Stage 3: Daily Practice, Question Bank & Streak Tracking
+// ============================================================
+
+model Question {
+  id          String            @id @default(cuid())
+  externalId  String            @unique @map("external_id")
+  version     Int               @default(1)
+  examTags    ExamTarget[]      @map("exam_tags")
+  subject     Subject
+  chapterId   String            @map("chapter_id")
+  chapterEn   String            @map("chapter_en")
+  chapterTe   String            @map("chapter_te")
+  difficulty  String
+  stemEn      String            @map("stem_en")
+  stemTe      String            @map("stem_te")
+  optionsJson Json              @map("options_json")
+  diagramRef  String?           @map("diagram_ref")
+  altText     String?           @map("alt_text")
+  sourceTitle String            @map("source_title")
+  sourceUrl   String            @map("source_url")
+  rightsBasis String            @map("rights_basis")
+  verifiedAt  DateTime          @map("verified_at")
+  status      PublicationStatus @default(PUBLISHED)
+  isSample    Boolean           @default(false) @map("is_sample")
+  createdAt   DateTime          @default(now()) @map("created_at")
+  updatedAt   DateTime          @updatedAt @map("updated_at")
+
+  answerKey        QuestionKey?
+  dailyAssignments DailyAssignment[]
+  bookmarks        QuestionBookmark[]
+  reports          QuestionReport[]
+
+  @@map("questions")
+}
+
+model QuestionKey {
+  id              String   @id @default(cuid())
+  questionId      String   @unique @map("question_id")
+  question        Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  correctOptionId String   @map("correct_option_id")
+  explanationEn   String   @map("explanation_en")
+  explanationTe   String   @map("explanation_te")
+
+  @@map("question_keys")
+}
+
+model DailyAssignment {
+  id              String     @id @default(cuid())
+  userId          String     @map("user_id")
+  examTarget      ExamTarget @map("exam_target")
+  targetYear      Int        @default(2027) @map("target_year")
+  subject         Subject
+  istDate         String     @map("ist_date")
+  questionId      String     @map("question_id")
+  question        Question   @relation(fields: [questionId], references: [id], onDelete: Restrict)
+  questionVersion Int        @map("question_version")
+  createdAt       DateTime   @default(now()) @map("created_at")
+
+  submission DailySubmission?
+
+  @@unique([userId, examTarget, targetYear, subject, istDate])
+  @@map("daily_assignments")
+}
+
+model DailySubmission {
+  id               String          @id @default(cuid())
+  assignmentId     String          @unique @map("assignment_id")
+  assignment       DailyAssignment @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  userId           String          @map("user_id")
+  selectedOptionId String          @map("selected_option_id")
+  isCorrect        Boolean         @map("is_correct")
+  submittedAt      DateTime        @default(now()) @map("submitted_at")
+
+  @@map("daily_submissions")
+}
+
+model StudentDayActivity {
+  id         String   @id @default(cuid())
+  userId     String   @map("user_id")
+  istDate    String   @map("ist_date")
+  sourceKind String   @map("source_kind")
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@unique([userId, istDate])
+  @@map("student_day_activities")
+}
+
+model QuestionBookmark {
+  id         String   @id @default(cuid())
+  userId     String   @map("user_id")
+  questionId String   @map("question_id")
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@unique([userId, questionId])
+  @@map("question_bookmarks")
+}
+
+model QuestionReport {
+  id         String   @id @default(cuid())
+  userId     String   @map("user_id")
+  questionId String   @map("question_id")
+  question   Question @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  reason     String
+  createdAt  DateTime @default(now()) @map("created_at")
+
+  @@map("question_reports")
+}
+
+// ============================================================
+// Stage 4: Tests, Attempts, Autosave & Scoring
+// ============================================================
+
+enum TestMode {
+  FULL_MOCK
+  SUBJECT_TEST
+  CHAPTER_PRACTICE
+  CUSTOM_PRACTICE
+}
+
+enum AttemptStatus {
+  IN_PROGRESS
+  SUBMITTED
+  EXPIRED
+}
+
+model TestDefinition {
+  id              String            @id @default(cuid())
+  externalId      String            @unique @map("external_id")
+  titleEn         String            @map("title_en")
+  titleTe         String            @map("title_te")
+  mode            TestMode
+  examTarget      ExamTarget        @map("exam_target")
+  year            Int               @default(2027)
+  subject         Subject?
+  chapterId       String?           @map("chapter_id")
+  difficulty      String?
+  durationMinutes Int               @map("duration_minutes")
+  totalQuestions  Int               @map("total_questions")
+  marksPerCorrect Float             @default(1) @map("marks_per_correct")
+  negativeMarks   Float             @default(0) @map("negative_marks")
+  isExamPattern   Boolean           @default(false) @map("is_exam_pattern")
+  blueprintJson   Json              @map("blueprint_json")
+  languageCoverage String[]         @default(["en", "te"]) @map("language_coverage")
+  status          PublicationStatus @default(PUBLISHED)
+  isSample        Boolean           @default(false) @map("is_sample")
+  createdAt       DateTime          @default(now()) @map("created_at")
+  updatedAt       DateTime          @updatedAt @map("updated_at")
+
+  attempts TestAttempt[]
+
+  @@map("test_definitions")
+}
+
+model TestAttempt {
+  id                   String         @id @default(cuid())
+  userId               String         @map("user_id")
+  testId               String         @map("test_id")
+  test                 TestDefinition @relation(fields: [testId], references: [id], onDelete: Restrict)
+  status               AttemptStatus  @default(IN_PROGRESS)
+  revision             Int            @default(1)
+  startedAt            DateTime       @default(now()) @map("started_at")
+  deadlineAt           DateTime       @map("deadline_at")
+  submittedAt          DateTime?      @map("submitted_at")
+  blueprintSnapshot    Json           @map("blueprint_snapshot")
+  questionOrderJson    Json           @map("question_order_json")
+  score                Float?
+  maxScore             Float?         @map("max_score")
+  attemptedCount       Int?           @map("attempted_count")
+  skippedCount         Int?           @map("skipped_count")
+  correctCount         Int?           @map("correct_count")
+  incorrectCount       Int?           @map("incorrect_count")
+  topicBreakdownJson   Json?          @map("topic_breakdown_json")
+  createdAt            DateTime       @default(now()) @map("created_at")
+  updatedAt            DateTime       @updatedAt @map("updated_at")
+
+  responses AttemptResponse[]
+
+  @@map("test_attempts")
+}
+
+model AttemptResponse {
+  id               String      @id @default(cuid())
+  attemptId        String      @map("attempt_id")
+  attempt          TestAttempt @relation(fields: [attemptId], references: [id], onDelete: Cascade)
+  userId           String      @map("user_id")
+  questionId       String      @map("question_id")
+  selectedOptionId String?     @map("selected_option_id")
+  markedForReview  Boolean     @default(false) @map("marked_for_review")
+  visited          Boolean     @default(false)
+  updatedAt        DateTime    @updatedAt @map("updated_at")
+
+  @@unique([attemptId, questionId])
+  @@map("attempt_responses")
+}

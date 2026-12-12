@@ -1,0 +1,30 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: margam-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: margam
+      POSTGRES_USER: margam_owner
+      POSTGRES_PASSWORD: margam_owner_dev_pw
+    ports:
+      - "5432:5432"
+    volumes:
+      - margam_pgdata:/var/lib/postgresql/data
+      - ./scripts/db/init-roles.sql:/docker-entrypoint-initdb.d/01-init-roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U margam_owner -d margam"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  mailpit:
+    image: axllent/mailpit:latest
+    container_name: margam-mailpit
+    restart: unless-stopped
+    ports:
+      - "1025:1025"
+      - "8025:8025"
+
+volumes:
+  margam_pgdata:

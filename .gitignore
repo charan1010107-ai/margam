@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+build/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing & Reports
+playwright-report/
+test-results/
+coverage/
+.vitest/
+
+# OS & Logs
+.DS_Store
+*.log
+npm-debug.log*
+.gemini/

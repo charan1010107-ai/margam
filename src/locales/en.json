@@ -1,0 +1,226 @@
+{
+  "brand": {
+    "name": "Margam",
+    "tagline": "Independent AP & TG EAPCET study companion",
+    "logoAlt": "Margam path and cat mark"
+  },
+  "nav": {
+    "howItWorks": "How it works",
+    "practice": "Practice",
+    "faq": "FAQ",
+    "signIn": "Sign in",
+    "openDashboard": "Open dashboard",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu",
+    "skipToContent": "Skip to main content"
+  },
+  "locale": {
+    "switchLabel": "Language",
+    "en": "English",
+    "te": "తెలుగు"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System",
+    "switchToDark": "Switch to dark theme",
+    "switchToLight": "Switch to light theme"
+  },
+  "hero": {
+    "eyebrow": "AP & TG EAPCET • Engineering pilot",
+    "headlineBefore": "Start with ",
+    "headlineHighlight": "one",
+    "headlineAfter": " question.",
+    "body": "Practise Maths, Physics and Chemistry, take timed tests and come back to the topics you find tricky. In English and Telugu.",
+    "primaryCta": "Start preparing",
+    "secondaryCtaQuestion": "Try a question",
+    "secondaryCtaPlanner": "Plan my day",
+    "margiCaption": "Margi is ready beside your notebook.",
+    "sampleBadge": "SAMPLE"
+  },
+  "preview": {
+    "title": "Open notebook preview",
+    "guestNote": "Guest preview — progress stays in this tab only",
+    "subjects": {
+      "MATHS": "Maths",
+      "PHYSICS": "Physics",
+      "CHEMISTRY": "Chemistry"
+    },
+    "difficulty": "Difficulty",
+    "selectOption": "Choose an answer",
+    "checkAnswer": "Check answer",
+    "checking": "Checking…",
+    "tryAnother": "Clear selection",
+    "correctLabel": "Correct",
+    "incorrectLabel": "Not quite",
+    "explanationHeading": "Reviewed step-by-step note",
+    "sourceLabel": "Source",
+    "verifiedLabel": "Checked",
+    "errorFetch": "Could not load the preview question right now.",
+    "errorCheck": "Could not check your answer. Your selection is still kept.",
+    "retry": "Retry",
+    "emptyTitle": "Plan your study day",
+    "emptySubtitle": "Approved public preview questions are being verified. Use this planner to pick your subjects and daily target.",
+    "plannerExamLabel": "Target exam",
+    "plannerExamAp": "AP EAPCET",
+    "plannerExamTg": "TG EAPCET",
+    "plannerExamBoth": "Both AP & TG",
+    "plannerSubjectsLabel": "Daily subjects",
+    "plannerMinutesLabel": "Daily study minutes",
+    "plannerSummaryPrefix": "Your plan:",
+    "plannerContinue": "Save plan by signing up"
+  },
+  "walkthrough": {
+    "sectionNumber": "01",
+    "eyebrow": "Inside the notebook",
+    "title": "Three calm modes for every study day",
+    "subtitle": "Preview how Margam structures daily practice, timed papers, and spaced revision.",
+    "previewBadge": "Interactive preview",
+    "tabs": {
+      "today": "Today",
+      "timed": "Timed test",
+      "revision": "Revision"
+    },
+    "today": {
+      "heading": "One question per chosen subject, every morning",
+      "description": "Your streak counts completed work, not perfection. Missed days reset cleanly without guilt.",
+      "streakLabel": "Sample streak view",
+      "streakDays": "4 days",
+      "items": [
+        "Maths • Matrices — 1 question ready",
+        "Physics • Kinematics — 1 question ready",
+        "Chemistry • Atomic Structure — Completed"
+      ]
+    },
+    "timed": {
+      "heading": "Real exam timing with honest boundaries",
+      "description": "Full mocks only unlock when a reviewed blueprint and sufficient unique questions exist. Never silently shortened.",
+      "timerLabel": "02:59:42 remaining (preview)",
+      "paletteLabel": "Question palette preview",
+      "states": ["Answered", "Flagged", "Unvisited"]
+    },
+    "revision": {
+      "heading": "Come back to what you found tricky",
+      "description": "Rate recall with Again, Hard, Good or Easy. Spaced scheduling brings difficult formulas back before you forget.",
+      "cardPrompt": "What is the dimensional formula of Planck's constant h?",
+      "cardAnswer": "[M L² T⁻¹]",
+      "revealLabel": "Reveal answer",
+      "hideLabel": "Hide answer",
+      "ratings": ["Again", "Hard", "Good", "Easy"]
+    }
+  },
+  "editorial": {
+    "sectionNumber": "02",
+    "eyebrow": "Beyond daily drills",
+    "title": "Curated lessons, scholarships and local workshops",
+    "subtitle": "Every external link is reviewed, dated and labelled with its source before appearing.",
+    "items": [
+      {
+        "kind": "Playlists",
+        "title": "Topic-linked YouTube playlists",
+        "description": "English and Telugu teacher playlists mapped to EAPCET chapters, loaded only when you choose to watch.",
+        "href": "/playlists"
+      },
+      {
+        "kind": "Scholarships",
+        "title": "State & national scholarship tracker",
+        "description": "Clear eligibility notes, required documents, official application links and explicit deadline timezones.",
+        "href": "/scholarships"
+      },
+      {
+        "kind": "Events & Workshops",
+        "title": "Robotics, coding, arts & hobby events",
+        "description": "Optional interest-based discovery across AP & TG districts or online, with calendar export.",
+        "href": "/explore"
+      }
+    ],
+    "verificationNote": "How sources are checked: Each exam date, syllabus note, scholarship and event carries a visible source title, official URL and last-checked date. Unverified drafts are never published."
+  },
+  "faq": {
+    "sectionNumber": "03",
+    "eyebrow": "Questions & clarity",
+    "title": "Frequently asked questions",
+    "items": [
+      {
+        "q": "Does Margam cover both AP and Telangana EAPCET (EAMCET)?",
+        "a": "Yes. You can prepare for AP EAPCET, TG EAPCET, or both together. Exam dates, syllabi and scoring blueprints are stored separately by state and cycle so differences are never glossed over."
+      },
+      {
+        "q": "Can I switch between English and Telugu?",
+        "a": "Yes. Interface controls and reviewed bilingual content support English and తెలుగు. Where a translation is still under review, Margam labels it clearly and offers the available language."
+      },
+      {
+        "q": "What can I try as a guest without signing up?",
+        "a": "You can try the interactive notebook preview and walkthrough on this page without creating an account. Guest progress stays ephemeral in your browser session."
+      },
+      {
+        "q": "How is student privacy handled?",
+        "a": "Margam has no ads, no public student profiles, and no precise location tracking. Minor accounts require separately verified guardian approval before personal storage."
+      },
+      {
+        "q": "How are questions and exam facts reviewed?",
+        "a": "Questions, explanations and official exam facts go through a documented review workflow with rights basis, source links and verification dates before publication."
+      },
+      {
+        "q": "Is Margam affiliated with APSCHE, TGCHE or JNTU?",
+        "a": "No. Margam is an independent study companion built for students and is not affiliated with or endorsed by any government examination authority."
+      }
+    ]
+  },
+  "closing": {
+    "title": "Ready when you are.",
+    "subtitle": "Margi is resting on the stack of books. Start with one calm question today.",
+    "cta": "Create free account",
+    "margiSleepAlt": "Margi the ginger cat asleep on a stack of study books"
+  },
+  "footer": {
+    "note": "Independent bilingual study companion for AP & TG Engineering EAPCET aspirants.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "support": "Support",
+    "copyright": "© 2026 Margam. Built for focused study."
+  },
+  "shell": {
+    "desktopNav": {
+      "dashboard": "Dashboard",
+      "tests": "Tests",
+      "flashcards": "Flashcards",
+      "playlists": "Playlists",
+      "scholarships": "Scholarships",
+      "explore": "Events & Workshops",
+      "settings": "Settings"
+    },
+    "mobileTabs": {
+      "home": "Home",
+      "tests": "Tests",
+      "cards": "Cards",
+      "videos": "Videos",
+      "explore": "Explore"
+    },
+    "exploreBanner": {
+      "scholarshipsShortcut": "Scholarships",
+      "eventsShortcut": "Events & Workshops"
+    },
+    "gated": {
+      "badge": "In development",
+      "title": "This section opens in an upcoming stage",
+      "description": "We are building Margam stage by stage with verified persistence and testing. Return to the home page or explore what is ready now.",
+      "backHome": "Back to Margam home"
+    }
+  },
+  "policies": {
+    "draftBanner": "Owner review pending: Policy copy and final support contact details below are awaiting owner sign-off before public launch.",
+    "privacyTitle": "Privacy Policy",
+    "termsTitle": "Terms of Use",
+    "supportTitle": "Support & Contact"
+  },
+  "errors": {
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "That notebook page doesn’t exist or may have moved.",
+    "notFoundCta": "Return home",
+    "errorTitle": "Something went wrong",
+    "errorBody": "An unexpected error occurred. Your existing work is safe.",
+    "errorRetry": "Try again"
+  }
+}

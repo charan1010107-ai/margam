@@ -1,0 +1,190 @@
+import { NextResponse } from "next/server";
+import { z } from "zod";
+import { getRuntimeDb, withStudentContext } from "@/lib/db";
+import { isSampleAllowed } from "@/lib/env";
+import { getVerifiedSession } from "@/lib/security";
+
+const askSchema = z.object({
+  question: z.string().trim().min(1).max(200),
+  locale: z.enum(["en", "te"]).default("en"),
+});
+
+type Intent =
+  | "study_next"
+  | "streak"
+  | "why_wrong"
+  | "due_cards"
+  | "exam_date"
+  | "workshops"
+  | "unknown";
+
+function matchIntent(q: string): Intent {
+  const lower = q.toLowerCase();
+  if (lower.includes("study next") || lower.includes("ఏమి చదవాలి")) return "study_next";
+  if (lower.includes("streak") || lower.includes("స్ట్రీక్")) return "streak";
+  if (lower.includes("wrong") || lower.includes("తప్పు")) return "why_wrong";
+  if (lower.includes("due") || lower.includes("కార్డులు")) return "due_cards";
+  if (lower.includes("exam") || lower.includes("పరీక్ష ఎప్పుడు")) return "exam_date";
+  if (lower.includes("workshop") || lower.includes("వర్క్‌షాప్")) return "workshops";
+  return "unknown";
+}
+
+export async function POST(request: Request) {
+  const session = await getVerifiedSession();
+  if (!session) {
+    return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  let body: unknown;
+  try {
+    body = await request.json();
+  } catch {
+    return NextResponse.json({ error: "Invalid JSON body." }, { status: 400 });
+  }
+
+  const parsed = askSchema.safeParse(body);
+  if (!parsed.success) {
+    return NextResponse.json({ error: "Invalid question." }, { status: 400 });
+  }
+
+  const { question, locale } = parsed.data;
+  const intent = matchIntent(question);
+
+  const profile = await withStudentContext(session.userId, async (tx) => {
+    return tx.studentProfile.findUnique({
+      where: { userId: session.userId },
+    });
+  });
+
+  const namePrefix = profile?.nickname ? `${profile.nickname}, ` : "";
+
+  if (intent === "study_next") {
+    const firstSub = profile?.dailySubjects?.[0] ?? "MATHS";
+    const reply =
+      locale === "te"
+        ? `${namePrefix}మీ రోజువారీ సబ్జెక్టులలో మొదటిది ${firstSub}. డ్యాష్‌బోర్డ్‌లో ఈ రోజు ప్రశ్నతో ప్రారంభించండి.`
+        : `${namePrefix}start with ${firstSub} from your daily subjects on the Dashboard.`;
+    return NextResponse.json({
+      intent,
+      reply,
+      actionLabel: locale === "te" ? "డ్యాష్‌బోర్డ్ తెరవండి" : "Open Dashboard",
+      actionHref: "/dashboard",
+      citation: null,
+    });
+  }
+
+  if (intent === "streak") {
+    const reply =
+      locale === "te"
+        ? "ప్రస్తుతం మీ రోజువారీ స్ట్రీక్ డేటా స్టేజ్ 3 లో డ్యాష్‌బోర్డ్ నుండి లెక్కించబడుతుంది. ప్రతి పూర్తయిన రోజువారీ ప్రశ్న లేదా పరీక్ష ఒక రోజుగా లెక్కించబడుతుంది."
+        : "Daily streak tracking activates with daily practice in Stage 3. Any submitted daily answer, completed test, or rated review counts as one day.";
+    return NextResponse.json({
+      intent,
+      reply,
+      actionLabel: locale === "te" ? "డ్యాష్‌బోర్డ్ చూడండి" : "Go to Dashboard",
+      actionHref: "/dashboard",
+      citation: null,
+    });
+  }
+
+  if (intent === "why_wrong") {
+    const reply =
+      locale === "te"
+        ? "ప్రశ్నను సమర్పించిన తర్వాత మాత్రమే సమీక్షించిన దశలవారీ వివరణ చూపబడుతుంది. మీ గత తప్పులను చూడటానికి ఫ్లాష్‌కార్డులు లేదా పరీక్షా ఫలితాలను తెరవండి."
+        : "Reviewed step-by-step explanations appear right after you submit an answer. Open your recent test results or flashcards to review mistakes.";
+    return NextResponse.json({
+      intent,
+      reply,
+      actionLabel: locale === "te" ? "పరీక్షలు చూడండి" : "Open Tests",
+      actionHref: "/tests",
+      citation: null,
+    });
+  }
+
+  if (intent === "due_cards") {
+    const reply =
+      locale === "te"
+        ? "ప్రస్తుతం బాకీ ఉన్న ఫ్లాష్‌కార్డులు ఏవీ లేవు లేదా రివిజన్ విభాగం స్టేజ్ 5 లో తెరుచుకుంటుంది."
+        : "No due flashcards are recorded yet (spaced repetition decks open in Stage 5).";
+    return NextResponse.json({
+      intent,
+      reply,
+      actionLabel: locale === "te" ? "ఫ్లాష్‌కార్డులు" : "Open Flashcards",
+      actionHref: "/flashcards",
+      citation: null,
+    });
+  }
+
+  if (intent === "exam_date") {
+    const db = getRuntimeDb();
+    const allowSamples = isSampleAllowed();
+    const target = profile?.examTarget ?? "AP";
+    const fact = await db.examFact.findFirst({
+      where: {
+        status: "PUBLISHED",
+        factType: "EXAM_DATE",
+        ...(target === "BOTH" ? {} : { examCode: target }),
+        ...(allowSamples ? {} : { isSample: false }),
+      },
+      orderBy: { verifiedAt: "desc" },
+    });
+
+    if (!fact) {
+      const reply =
+        locale === "te"
+          ? `${target} EAPCET అధికారిక పరీక్ష తేదీ ఇంకా ధృవీకరించబడలేదు. అధికారిక APSCHE / TGCHE ప్రకటనలు ప్రచురించబడిన తర్వాత ఇక్కడ చూపబడతాయి.`
+          : `An official ${target} EAPCET exam date has not been verified in Margam yet. Confirmed dates are published only with official APSCHE / TGCHE notice links.`;
+      return NextResponse.json({
+        intent,
+        reply,
+        actionLabel: locale === "te" ? "పరీక్షలు చూడండి" : "View Tests",
+        actionHref: "/tests",
+        citation: null,
+      });
+    }
+
+    return NextResponse.json({
+      intent,
+      reply: locale === "te" ? fact.valueTe : fact.valueEn,
+      actionLabel: locale === "te" ? "పరీక్షలు చూడండి" : "View Tests",
+      actionHref: "/tests",
+      citation: {
+        sourceTitle: fact.sourceTitle,
+        officialNoticePage: fact.officialNoticePage,
+        verifiedAt: fact.verifiedAt.toISOString().slice(0, 10),
+      },
+    });
+  }
+
+  if (intent === "workshops") {
+    const interests = profile?.interests?.length
+      ? profile.interests.join(", ")
+      : null;
+    const reply =
+      locale === "te"
+        ? interests
+          ? `${namePrefix}మీ ఆసక్తుల (${interests}) ఆధారంగా వర్క్‌షాప్‌ల కోసం అన్వేషణ విభాగాన్ని చూడండి.`
+          : "మీ ఆసక్తులను సెట్టింగులలో ఎంచుకోండి లేదా రాబోయే ఈవెంట్లను అన్వేషణలో చూడండి."
+        : interests
+          ? `${namePrefix}browse Events & Workshops matched to your interests (${interests}).`
+          : "Browse upcoming Events & Workshops, or add interests in Settings for tailored matches.";
+    return NextResponse.json({
+      intent,
+      reply,
+      actionLabel: locale === "te" ? "అన్వేషణ తెరవండి" : "Explore Events",
+      actionHref: "/explore",
+      citation: null,
+    });
+  }
+
+  return NextResponse.json({
+    intent: "unknown",
+    reply:
+      locale === "te"
+        ? "దయచేసి దిగువన ఉన్న త్వరిత ప్రశ్నలలో ఒకదాన్ని ఎంచుకోండి: ఏమి చదవాలి, స్ట్రీక్, పరీక్ష తేదీ, లేదా వర్క్‌షాప్‌లు."
+        : "Try one of the quick questions below: study next, streak, why wrong, due cards, exam date, or workshops.",
+    actionLabel: null,
+    actionHref: null,
+    citation: null,
+  });
+}
