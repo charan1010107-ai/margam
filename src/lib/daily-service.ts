@@ -101,9 +101,9 @@ export async function getOrCreateDailyAssignments(
         continue;
       }
 
-      try {
-        assignment = await tx.dailyAssignment.create({
-          data: {
+      await tx.dailyAssignment.createMany({
+        data: [
+          {
             userId,
             examTarget,
             targetYear,
@@ -112,36 +112,25 @@ export async function getOrCreateDailyAssignments(
             questionId: chosen.id,
             questionVersion: chosen.version,
           },
-          include: {
-            question: { include: { answerKey: true } },
-            submission: true,
+        ],
+        skipDuplicates: true,
+      });
+
+      assignment = await tx.dailyAssignment.findUnique({
+        where: {
+          userId_examTarget_targetYear_subject_istDate: {
+            userId,
+            examTarget,
+            targetYear,
+            subject,
+            istDate,
           },
-        });
-      } catch (err) {
-        // Conflict-safe creation under concurrent requests
-        if (
-          err instanceof Prisma.PrismaClientKnownRequestError &&
-          err.code === "P2002"
-        ) {
-          assignment = await tx.dailyAssignment.findUnique({
-            where: {
-              userId_examTarget_targetYear_subject_istDate: {
-                userId,
-                examTarget,
-                targetYear,
-                subject,
-                istDate,
-              },
-            },
-            include: {
-              question: { include: { answerKey: true } },
-              submission: true,
-            },
-          });
-        } else {
-          throw err;
-        }
-      }
+        },
+        include: {
+          question: { include: { answerKey: true } },
+          submission: true,
+        },
+      });
     }
 
     if (!assignment) {
