@@ -32,11 +32,21 @@ export function getLastNDatesIst(
   return dates;
 }
 
+export interface StreakDayCell {
+  istDate: string;
+  label: string;
+  completed: boolean;
+  beforeRegistration: boolean;
+  isToday: boolean;
+}
+
 export interface StreakSummary {
   current: number;
   longest: number;
-  last7Days: Array<{ istDate: string; label: string; completed: boolean }>;
+  last7Days: StreakDayCell[];
+  last30Days: StreakDayCell[];
   activeDatesInMonth: string[];
+  registrationIstDate: string | null;
 }
 
 const WEEKDAY_FMT = new Intl.DateTimeFormat("en-IN", {
@@ -46,9 +56,15 @@ const WEEKDAY_FMT = new Intl.DateTimeFormat("en-IN", {
 
 export function computeStreak(
   activityDates: string[],
-  todayIst: string = getIstDateString()
+  todayIst: string = getIstDateString(),
+  registrationIstDate?: string | null
 ): StreakSummary {
-  const set = new Set(activityDates);
+  const regDate = registrationIstDate ?? null;
+  const validDates = regDate
+    ? activityDates.filter((d) => d >= regDate && d <= todayIst)
+    : activityDates.filter((d) => d <= todayIst);
+
+  const set = new Set(validDates);
   const yesterdayIst = addDaysToIstDate(todayIst, -1);
 
   // Yesterday's streak remains current until today ends; missed full day resets to 0.
@@ -64,7 +80,7 @@ export function computeStreak(
     cursor = addDaysToIstDate(cursor, -1);
   }
 
-  // Longest streak across all sorted unique dates
+  // Longest streak across all sorted unique dates since registration
   const sorted = Array.from(set).sort();
   let longest = 0;
   let run = 0;
@@ -79,15 +95,22 @@ export function computeStreak(
     prev = d;
   }
 
-  const last7Days = getLastNDatesIst(7, todayIst).map((d) => {
+  const buildCell = (d: string): StreakDayCell => {
     const [y, m, day] = d.split("-").map(Number);
-    const labelDate = new Date(Date.UTC(y ?? 2026, (m ?? 1) - 1, day ?? 1, 6, 0, 0));
+    const labelDate = new Date(
+      Date.UTC(y ?? 2026, (m ?? 1) - 1, day ?? 1, 6, 0, 0)
+    );
     return {
       istDate: d,
       label: WEEKDAY_FMT.format(labelDate),
       completed: set.has(d),
+      beforeRegistration: regDate ? d < regDate : false,
+      isToday: d === todayIst,
     };
-  });
+  };
+
+  const last7Days = getLastNDatesIst(7, todayIst).map(buildCell);
+  const last30Days = getLastNDatesIst(30, todayIst).map(buildCell);
 
   const monthPrefix = todayIst.slice(0, 7);
   const activeDatesInMonth = sorted.filter((d) => d.startsWith(monthPrefix));
@@ -96,6 +119,8 @@ export function computeStreak(
     current,
     longest,
     last7Days,
+    last30Days,
     activeDatesInMonth,
+    registrationIstDate: regDate,
   };
 }

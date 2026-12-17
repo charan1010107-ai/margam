@@ -48,45 +48,47 @@ export default async function DashboardPage() {
         : ["MATHS", "PHYSICS", "CHEMISTRY"]
     ) as Subject[];
 
-    const assignments = await getOrCreateDailyAssignments(tx, {
-      userId: session.userId,
-      examTarget: profile.examTarget,
-      targetYear: profile.targetYear ?? 2027,
-      subjects,
-      istDate,
-      locale: profile.preferredLocale,
-      allowSamples,
-    });
-
-    const activities = await tx.studentDayActivity.findMany({
-      where: { userId: session.userId },
-      select: { istDate: true },
-    });
-
-    const streak = computeStreak(
-      activities.map((a) => a.istDate),
-      istDate
-    );
-
-    const allSubs = await tx.dailySubmission.findMany({
-      where: { userId: session.userId },
-      include: {
-        assignment: {
-          include: {
-            question: {
-              select: {
-                id: true,
-                subject: true,
-                chapterEn: true,
-                chapterTe: true,
+    const [assignments, activities, allSubs] = await Promise.all([
+      getOrCreateDailyAssignments(tx, {
+        userId: session.userId,
+        examTarget: profile.examTarget,
+        targetYear: profile.targetYear ?? 2027,
+        subjects,
+        istDate,
+        locale: profile.preferredLocale,
+        allowSamples,
+      }),
+      tx.studentDayActivity.findMany({
+        where: { userId: session.userId },
+        select: { istDate: true },
+      }),
+      tx.dailySubmission.findMany({
+        where: { userId: session.userId },
+        include: {
+          assignment: {
+            include: {
+              question: {
+                select: {
+                  id: true,
+                  subject: true,
+                  chapterEn: true,
+                  chapterTe: true,
+                },
               },
             },
           },
         },
-      },
-      orderBy: { submittedAt: "desc" },
-      take: 100,
-    });
+        orderBy: { submittedAt: "desc" },
+        take: 100,
+      }),
+    ]);
+
+    const registrationIstDate = getIstDateString(profile.createdAt);
+    const streak = computeStreak(
+      activities.map((a) => a.istDate),
+      istDate,
+      registrationIstDate
+    );
 
     const perfMap = new Map<string, { correct: number; attempted: number }>();
     for (const s of subjects) {

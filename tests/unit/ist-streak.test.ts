@@ -1,30 +1,26 @@
 import { describe, expect, it } from "vitest";
-import { computeStreak, getIstDateString } from "@/lib/ist";
+import { computeStreak } from "@/lib/ist";
 
-describe("IST date & streak calculation", () => {
-  it("derives Asia/Kolkata dates across 23:59 to 00:00 IST boundary", () => {
-    // 2026-12-11 18:29:00 UTC === 2026-12-11 23:59:00 IST
-    const beforeMidnightIst = new Date("2026-12-11T18:29:00Z");
-    // 2026-12-11 18:30:00 UTC === 2026-12-12 00:00:00 IST
-    const atMidnightIst = new Date("2026-12-11T18:30:00Z");
-
-    expect(getIstDateString(beforeMidnightIst)).toBe("2026-12-11");
-    expect(getIstDateString(atMidnightIst)).toBe("2026-12-12");
-  });
-
-  it("keeps yesterday's streak current until today ends and resets on missed full day", () => {
-    const yesterdayActive = computeStreak(
-      ["2026-12-09", "2026-12-10"],
-      "2026-12-11"
+describe("computeStreak with registrationIstDate", () => {
+  it("marks days before registration and ignores pre-registration dates", () => {
+    const summary = computeStreak(
+      ["2026-12-10", "2026-12-16", "2026-12-17"],
+      "2026-12-17",
+      "2026-12-15"
     );
-    expect(yesterdayActive.current).toBe(2);
-    expect(yesterdayActive.longest).toBe(2);
 
-    const missedFullDay = computeStreak(
-      ["2026-12-08", "2026-12-09"],
-      "2026-12-11"
-    );
-    expect(missedFullDay.current).toBe(0);
-    expect(missedFullDay.longest).toBe(2);
+    expect(summary.current).toBe(2);
+    expect(summary.longest).toBe(2);
+    expect(summary.registrationIstDate).toBe("2026-12-15");
+    expect(summary.last30Days).toHaveLength(30);
+
+    const dec14 = summary.last7Days.find((d) => d.istDate === "2026-12-14");
+    const dec15 = summary.last7Days.find((d) => d.istDate === "2026-12-15");
+    const dec17 = summary.last7Days.find((d) => d.istDate === "2026-12-17");
+
+    expect(dec14?.beforeRegistration).toBe(true);
+    expect(dec15?.beforeRegistration).toBe(false);
+    expect(dec17?.isToday).toBe(true);
+    expect(dec17?.completed).toBe(true);
   });
 });

@@ -128,7 +128,8 @@ export async function POST(request: Request) {
 
       const streak = computeStreak(
         activities.map((a) => a.istDate),
-        getIstDateString()
+        getIstDateString(),
+        getIstDateString(profile.createdAt)
       );
 
       return {

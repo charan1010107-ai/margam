@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useTransition } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import {
@@ -72,6 +72,7 @@ export function DashboardView({
   const [retryResultByAssign, setRetryResultByAssign] = useState<
     Record<string, { isCorrect: boolean; selectedOptionId: string }>
   >({});
+  const [isPendingRefresh, startRefreshTransition] = useTransition();
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [showMonth, setShowMonth] = useState(false);
@@ -92,7 +93,9 @@ export function DashboardView({
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ examTarget: nextExam }),
     });
-    router.refresh();
+    startRefreshTransition(() => {
+      router.refresh();
+    });
   };
 
   const handleSubmit = async (retryUnscored = false) => {
@@ -249,11 +252,11 @@ export function DashboardView({
       </header>
 
       {/* Top Grid: Narrow Streak Column + Wide Ruled Notebook Exercise */}
-      <div className="grid items-start gap-8 lg:grid-cols-[270px_1fr]">
+      <div className="grid grid-cols-1 items-start gap-8 lg:grid-cols-[270px_1fr]">
         {/* Streak Column (no heavy card border on desktop—clean ruled ledger) */}
         <section
           aria-labelledby="streak-heading"
-          className="border-b border-[var(--border-rule)] pb-6 lg:border-b-0 lg:border-r lg:pb-0 lg:pr-7"
+          className="min-w-0 border-b border-[var(--border-rule)] pb-6 lg:border-b-0 lg:border-r lg:pb-0 lg:pr-7"
         >
           <div className="flex items-center justify-between">
             <h2
@@ -272,34 +275,50 @@ export function DashboardView({
           </div>
 
           <p className="mt-2 font-serif text-5xl font-semibold tabular-nums text-[var(--accent-forest)]">
-            {streak.current}
-            <span className="ml-2 text-xl font-normal text-[var(--ink-secondary)]">
+            {streak.current}{" "}
+            <span className="ml-1 text-xl font-normal text-[var(--ink-secondary)]">
               {streak.current === 1 ? "day" : "days"}
             </span>
           </p>
 
-          <div className="mt-5 grid grid-cols-7 gap-1.5">
-            {streak.last7Days.map((day) => (
-              <div key={day.istDate} className="flex flex-col items-center gap-1.5">
-                <span className="text-[11px] font-semibold text-[var(--ink-muted)]">
-                  {day.label}
-                </span>
-                <span
-                  title={day.istDate}
-                  className={`flex h-8 w-8 items-center justify-center rounded-lg border text-xs font-semibold tabular-nums ${
-                    day.completed
-                      ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
-                      : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-muted)]"
-                  }`}
-                >
-                  {day.completed ? (
-                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
-                  ) : (
-                    day.istDate.slice(8)
-                  )}
-                </span>
-              </div>
-            ))}
+          <div className="mt-5 grid grid-cols-7 gap-1.5" data-refreshing={isPendingRefresh}>
+            {streak.last7Days.map((day) => {
+              const title = day.completed
+                ? `${day.istDate} • Studied`
+                : day.beforeRegistration
+                  ? `${day.istDate} • Before signup`
+                  : day.isToday
+                    ? `${day.istDate} • Today`
+                    : `${day.istDate} • Missed`;
+
+              return (
+                <div key={day.istDate} className="flex flex-col items-center gap-1.5">
+                  <span className="text-[11px] font-semibold text-[var(--ink-muted)]">
+                    {day.label}
+                  </span>
+                  <span
+                    title={title}
+                    className={`flex h-8 w-8 items-center justify-center rounded-lg border text-xs font-semibold tabular-nums transition-colors ${
+                      day.completed
+                        ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
+                        : day.beforeRegistration
+                          ? "border-dashed border-[var(--border-rule)] bg-[var(--bg-subtle)]/50 text-[var(--ink-muted)] opacity-55"
+                          : day.isToday
+                            ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)] ring-2 ring-[var(--accent-forest)]/25"
+                            : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-muted)]"
+                    }`}
+                  >
+                    {day.completed ? (
+                      <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                    ) : day.beforeRegistration ? (
+                      "–"
+                    ) : (
+                      day.istDate.slice(8)
+                    )}
+                  </span>
+                </div>
+              );
+            })}
           </div>
 
           <button
@@ -309,19 +328,80 @@ export function DashboardView({
             className="mt-4 inline-flex min-h-[38px] items-center gap-1.5 text-xs font-semibold text-[var(--accent-forest)] hover:underline"
           >
             <CalendarDays className="h-3.5 w-3.5" aria-hidden="true" />
-            <span>{showMonth ? "Hide monthly activity" : "Show monthly activity"}</span>
+            <span>
+              {showMonth ? "Hide 30-day study calendar" : "Show 30-day study calendar"}
+            </span>
           </button>
 
           {showMonth && (
-            <div className="mt-3 border-t border-[var(--border-rule)] pt-3 text-xs text-[var(--ink-secondary)]">
-              <p className="font-semibold text-[var(--ink-primary)]">
-                {istDate.slice(0, 7)}: {streak.activeDatesInMonth.length} active days
-              </p>
-              <p className="mt-1 leading-relaxed">
-                {streak.activeDatesInMonth.length > 0
-                  ? streak.activeDatesInMonth.map((d) => d.slice(8)).join(", ")
-                  : "Complete a daily question or review today to mark this month."}
-              </p>
+            <div className="mt-3 space-y-3 border-t border-[var(--border-rule)] pt-3 text-xs text-[var(--ink-secondary)]">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <p className="font-semibold text-[var(--ink-primary)]">
+                  Last 30 days (IST):{" "}
+                  <span className="tabular-nums text-[var(--accent-forest)]">
+                    {streak.last30Days.filter((d) => d.completed).length} active
+                  </span>
+                </p>
+                {streak.registrationIstDate && (
+                  <span className="text-[11px] text-[var(--ink-muted)] tabular-nums">
+                    Joined {streak.registrationIstDate}
+                  </span>
+                )}
+              </div>
+
+              <div
+                className="grid grid-cols-10 gap-1.5"
+                role="grid"
+                aria-label="30-day IST study calendar"
+              >
+                {streak.last30Days.map((day) => {
+                  const statusLabel = day.completed
+                    ? "Active"
+                    : day.beforeRegistration
+                      ? "Before signup"
+                      : day.isToday
+                        ? "Today"
+                        : "Not practised";
+
+                  return (
+                    <div
+                      key={day.istDate}
+                      title={`${day.istDate} • ${statusLabel}`}
+                      aria-label={`${day.istDate} ${statusLabel}`}
+                      className={`flex aspect-square items-center justify-center rounded-md border text-[10px] font-semibold tabular-nums ${
+                        day.completed
+                          ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
+                          : day.beforeRegistration
+                            ? "border-dashed border-[var(--border-rule)] bg-[var(--bg-subtle)]/40 text-[var(--ink-muted)] opacity-45"
+                            : day.isToday
+                              ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
+                              : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-muted)]"
+                      }`}
+                    >
+                      {day.istDate.slice(8)}
+                    </div>
+                  );
+                })}
+              </div>
+
+              <div className="flex flex-wrap items-center gap-3 text-[11px] text-[var(--ink-muted)]">
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm bg-[var(--accent-forest)]" />
+                  Active
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm border border-[var(--accent-forest)] bg-[var(--bg-subtle)]" />
+                  Today
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm border border-[var(--border-rule)] bg-[var(--bg-surface)]" />
+                  Missed
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <span className="h-2.5 w-2.5 rounded-sm border border-dashed border-[var(--border-rule)] opacity-55" />
+                  Before signup
+                </span>
+              </div>
             </div>
           )}
         </section>
@@ -329,7 +409,7 @@ export function DashboardView({
         {/* Question of the Day Sheet */}
         <section
           aria-labelledby="qotd-heading"
-          className="rounded-2xl border border-[var(--border-rule)] border-l-4 border-l-[var(--accent-forest)] bg-[var(--bg-surface)] p-6 shadow-sm sm:p-8"
+          className="min-w-0 rounded-2xl border border-[var(--border-rule)] border-l-4 border-l-[var(--accent-forest)] bg-[var(--bg-surface)] p-5 shadow-sm sm:p-8"
         >
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div className="flex items-center gap-3">
@@ -691,43 +771,113 @@ export function DashboardView({
               id="perf-heading"
               className="text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]"
             >
-              Subject performance
+              Subject balance &amp; accuracy
             </h3>
             {performance.some((p) => p.attempted > 0) ? (
-              <ul className="mt-3 divide-y divide-[var(--border-rule)]">
-                {performance.map((p) => {
-                  const pct =
-                    p.attempted > 0
-                      ? Math.round((p.correct / p.attempted) * 100)
-                      : 0;
-                  return (
-                    <li
-                      key={p.subject}
-                      className="flex items-center justify-between gap-4 py-3 text-sm"
-                    >
-                      <span className="font-semibold text-[var(--ink-primary)]">
-                        {p.subject}
-                      </span>
-                      <div className="flex items-center gap-3">
-                        <div className="h-2 w-28 overflow-hidden rounded-full bg-[var(--border-rule)]">
-                          <div
-                            className="h-full bg-[var(--accent-forest)]"
-                            style={{ width: `${pct}%` }}
-                          />
-                        </div>
-                        <span className="w-16 text-right tabular-nums text-[var(--ink-secondary)]">
-                          {p.attempted > 0
-                            ? `${p.correct}/${p.attempted}`
-                            : "0/0"}
-                        </span>
+              (() => {
+                const totalAttempted = performance.reduce(
+                  (acc, p) => acc + p.attempted,
+                  0
+                );
+                const balanceColor = (subj: string) => {
+                  if (subj === "MATHS") return "bg-[var(--accent-forest)]";
+                  if (subj === "PHYSICS") return "bg-[#3B82F6]";
+                  return "bg-[var(--accent-marigold)]";
+                };
+                const unstarted = performance.find((p) => p.attempted === 0);
+
+                return (
+                  <div className="mt-3 space-y-4">
+                    {/* Segmented Subject Balance Bar */}
+                    <div>
+                      <div className="flex h-2.5 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
+                        {performance.map((p) => {
+                          const share =
+                            totalAttempted > 0
+                              ? (p.attempted / totalAttempted) * 100
+                              : 0;
+                          if (share <= 0) return null;
+                          return (
+                            <div
+                              key={p.subject}
+                              title={`${p.subject}: ${Math.round(share)}% of practice`}
+                              className={`${balanceColor(p.subject)} h-full transition-all`}
+                              style={{ width: `${share}%` }}
+                            />
+                          );
+                        })}
                       </div>
-                    </li>
-                  );
-                })}
-              </ul>
+                      <div className="mt-2 flex flex-wrap gap-3 text-[11px] text-[var(--ink-muted)]">
+                        {performance.map((p) => {
+                          const share =
+                            totalAttempted > 0
+                              ? Math.round((p.attempted / totalAttempted) * 100)
+                              : 0;
+                          return (
+                            <span
+                              key={p.subject}
+                              className="inline-flex items-center gap-1.5 tabular-nums"
+                            >
+                              <span
+                                className={`h-2 w-2 rounded-full ${balanceColor(p.subject)}`}
+                              />
+                              <span>
+                                {p.subject} {share}%
+                              </span>
+                            </span>
+                          );
+                        })}
+                      </div>
+                    </div>
+
+                    <ul className="divide-y divide-[var(--border-rule)]">
+                      {performance.map((p) => {
+                        const pct =
+                          p.attempted > 0
+                            ? Math.round((p.correct / p.attempted) * 100)
+                            : 0;
+                        return (
+                          <li
+                            key={p.subject}
+                            className="flex items-center justify-between gap-4 py-3 text-sm"
+                          >
+                            <span className="font-semibold text-[var(--ink-primary)]">
+                              {p.subject}
+                            </span>
+                            <div className="flex items-center gap-3">
+                              <div className="h-2 w-24 overflow-hidden rounded-full bg-[var(--border-rule)] sm:w-28">
+                                <div
+                                  className="h-full bg-[var(--accent-forest)]"
+                                  style={{ width: `${pct}%` }}
+                                />
+                              </div>
+                              <span className="w-20 text-right tabular-nums text-[var(--ink-secondary)]">
+                                {p.attempted > 0
+                                  ? `${p.correct}/${p.attempted} (${pct}%)`
+                                  : "0/0"}
+                              </span>
+                            </div>
+                          </li>
+                        );
+                      })}
+                    </ul>
+
+                    {unstarted && (
+                      <p className="text-xs text-[var(--ink-muted)]">
+                        Tip: Try today’s{" "}
+                        <strong className="text-[var(--ink-primary)]">
+                          {unstarted.subject}
+                        </strong>{" "}
+                        question to balance your prep.
+                      </p>
+                    )}
+                  </div>
+                );
+              })()
             ) : (
               <p className="mt-2 text-sm text-[var(--ink-secondary)]">
-                Submit your first daily question to see accuracy by subject.
+                Submit your first daily question to see your subject balance and
+                accuracy.
               </p>
             )}
           </section>
