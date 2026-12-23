@@ -74,42 +74,45 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
       className="min-h-screen bg-[var(--bg-paper)] pb-20 md:pb-0"
     >
       <div className="flex min-h-screen w-full flex-col md:flex-row">
-        {/* Desktop sidebar */}
-        <aside className="hidden w-64 shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 py-6 md:flex md:flex-col md:justify-between">
-          <div>
+        {/* Desktop compact icon rail */}
+        <aside className="hidden w-[78px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/80 py-6 md:flex md:flex-col md:items-center md:justify-between">
+          <div className="flex flex-col items-center gap-6">
             <Link
               href="/"
-              className="inline-flex min-h-[44px] items-center gap-2.5 px-2 text-[var(--ink-primary)]"
+              aria-label={dict.brand.name}
+              title={dict.brand.name}
+              className="flex h-12 w-12 items-center justify-center rounded-2xl text-[var(--ink-primary)] transition-transform hover:scale-105"
             >
-              <MargamMark className="h-9 w-9" />
-              <span className="font-serif text-xl font-semibold">
-                {dict.brand.name}
-              </span>
+              <MargamMark className="h-10 w-10" />
             </Link>
 
-            <nav aria-label="App navigation" className="mt-7 space-y-1.5">
+            <nav
+              aria-label="App icon navigation"
+              className="flex flex-col items-center gap-2.5"
+            >
               {desktopItems.map(({ href, label, Icon }) => {
                 const active = isActive(href);
                 return (
                   <Link
                     key={href}
                     href={href}
+                    aria-label={label}
+                    title={label}
                     aria-current={active ? "page" : undefined}
-                    className={`flex min-h-[44px] items-center gap-3 rounded-xl px-3.5 py-2.5 text-[15px] font-medium transition-colors ${
+                    className={`flex h-11 w-11 items-center justify-center rounded-full transition-all ${
                       active
-                        ? "bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
-                        : "text-[var(--ink-secondary)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
+                        ? "bg-[var(--ink-primary)] text-[var(--bg-surface)] shadow-sm"
+                        : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
                     }`}
                   >
-                    <Icon className="h-[18px] w-[18px] shrink-0" aria-hidden="true" />
-                    <span>{label}</span>
+                    <Icon className="h-5 w-5" aria-hidden="true" />
                   </Link>
                 );
               })}
             </nav>
           </div>
 
-          <div className="flex items-center justify-between border-t border-[var(--border-rule)] pt-4">
+          <div className="flex flex-col items-center gap-2 border-t border-[var(--border-rule)] pt-4">
             <ThemeToggle labels={dict.theme} />
           </div>
         </aside>
@@ -130,7 +133,46 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
             <ThemeToggle labels={dict.theme} />
           </header>
 
-          <main className="mx-auto w-full max-w-[1200px] flex-1 px-[18px] py-6 sm:px-8 sm:py-8">
+          {/* Desktop horizontal pill navigation */}
+          <div className="mx-auto hidden w-full max-w-[1480px] items-center justify-between gap-4 px-8 pt-6 md:flex">
+            <nav
+              aria-label="App navigation"
+              className="flex flex-wrap items-center gap-2.5"
+            >
+              {desktopItems.map(({ href, label }) => {
+                const active = isActive(href);
+                return (
+                  <Link
+                    key={href}
+                    href={href}
+                    aria-current={active ? "page" : undefined}
+                    className={`inline-flex min-h-[42px] items-center rounded-full px-5 py-2 text-[15px] font-medium transition-all ${
+                      active
+                        ? "bg-[var(--ink-primary)] text-[var(--bg-surface)] shadow-sm"
+                        : "border border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                    }`}
+                  >
+                    {label}
+                  </Link>
+                );
+              })}
+            </nav>
+
+            {pathname === "/dashboard" && (
+              <Link
+                href="/scholarships"
+                className="inline-flex min-h-[42px] shrink-0 items-center gap-2 rounded-full border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-semibold text-[var(--ink-primary)] transition-colors hover:border-[var(--accent-forest)] hover:text-[var(--accent-forest)]"
+              >
+                <Award
+                  className="h-4 w-4 text-[var(--accent-forest)]"
+                  aria-hidden="true"
+                />
+                <span>{dict.shell.exploreBanner.scholarshipsShortcut}</span>
+              </Link>
+            )}
+          </div>
+
+          <main className="mx-auto w-full max-w-[1480px] flex-1 px-[18px] py-6 sm:px-8 sm:py-7">
             {/* Explore sub-navigation exposing both Scholarships and Events & Workshops */}
             {showExploreBanner && (
               <div
@@ -143,9 +185,9 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                   aria-current={
                     pathname === "/scholarships" ? "page" : undefined
                   }
-                  className={`inline-flex min-h-[44px] items-center rounded-xl border px-4 py-2 text-sm font-semibold ${
+                  className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-sm font-semibold ${
                     pathname === "/scholarships"
-                      ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
+                      ? "border-[var(--ink-primary)] bg-[var(--ink-primary)] text-[var(--bg-surface)]"
                       : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
                   }`}
                 >
@@ -154,26 +196,13 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                 <Link
                   href="/explore"
                   aria-current={pathname === "/explore" ? "page" : undefined}
-                  className={`inline-flex min-h-[44px] items-center rounded-xl border px-4 py-2 text-sm font-semibold ${
+                  className={`inline-flex min-h-[44px] items-center rounded-full border px-4 py-2 text-sm font-semibold ${
                     pathname === "/explore"
-                      ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
+                      ? "border-[var(--ink-primary)] bg-[var(--ink-primary)] text-[var(--bg-surface)]"
                       : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
                   }`}
                 >
                   {dict.shell.exploreBanner.eventsShortcut}
-                </Link>
-              </div>
-            )}
-
-            {/* Direct scholarships shortcut on Home (/dashboard) */}
-            {pathname === "/dashboard" && (
-              <div className="mb-6 flex justify-end">
-                <Link
-                  href="/scholarships"
-                  className="inline-flex min-h-[44px] items-center gap-2 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-surface)] px-4 py-2 text-sm font-medium text-[var(--ink-primary)] hover:border-[var(--accent-forest)]"
-                >
-                  <Award className="h-4 w-4 text-[var(--accent-forest)]" aria-hidden="true" />
-                  <span>{dict.shell.exploreBanner.scholarshipsShortcut}</span>
                 </Link>
               </div>
             )}
