@@ -87,7 +87,8 @@ function createAuth() {
       expiresIn: 60 * 60 * 24 * 7, // 7 days
       updateAge: 60 * 60 * 24, // 24 hours
       cookieCache: {
-        enabled: false, // Strictly database-backed sessions
+        enabled: true,
+        maxAge: 60 * 5, // 5-minute signed cookie cache to avoid extra DB roundtrips per page
       },
     },
     rateLimit: {

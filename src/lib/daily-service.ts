@@ -74,28 +74,29 @@ export async function getOrCreateDailyAssignments(
   const { userId, examTarget, targetYear, subjects, istDate, locale, allowSamples } =
     params;
 
+  const existingRows = await tx.dailyAssignment.findMany({
+    where: {
+      userId,
+      examTarget,
+      targetYear,
+      istDate,
+      subject: { in: subjects },
+    },
+    include: {
+      question: {
+        include: {
+          answerKey: true,
+        },
+      },
+      submission: true,
+    },
+  });
+  const existingBySubject = new Map(existingRows.map((r) => [r.subject, r]));
+
   const results: DailyAssignmentView[] = [];
 
   for (const subject of subjects) {
-    let assignment = await tx.dailyAssignment.findUnique({
-      where: {
-        userId_examTarget_targetYear_subject_istDate: {
-          userId,
-          examTarget,
-          targetYear,
-          subject,
-          istDate,
-        },
-      },
-      include: {
-        question: {
-          include: {
-            answerKey: true,
-          },
-        },
-        submission: true,
-      },
-    });
+    let assignment = existingBySubject.get(subject) ?? null;
 
     if (!assignment) {
       const [past, recentSubs, candidates] = await Promise.all([
