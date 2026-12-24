@@ -1,0 +1,4482 @@
+[
+  {
+    "qNum": 1,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The function $f: \\mathbb{R} \\to \\mathbb{R}$ defined by $f(x) = x|x + 2|$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "one one but not onto"
+      },
+      {
+        "id": "b",
+        "textEn": "onto but not one one"
+      },
+      {
+        "id": "c",
+        "textEn": "both one one and onto"
+      },
+      {
+        "id": "d",
+        "textEn": "neither one one nor onto"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$f$ is continuous, $f(x) \\to \\infty$ as $x \\to \\infty$ and $f(x) \\to -\\infty$ as $x \\to -\\infty$, so it takes every real value and is onto. But $f(0) = 0 = f(-2)$, so it is not one one."
+  },
+  {
+    "qNum": 2,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $A$ and $B$ are the entire domain and range of the real valued function $f(x) = \\operatorname{Cos}^{-1}\\left(\\frac{2 - x^2}{2 + x^2}\\right)$, then $A \\cap B =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$[0, \\sqrt{2})$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\left[0, \\frac{\\pi}{2}\\right)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$[0, \\pi)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "For every real $x$, $\\frac{2 - x^2}{2 + x^2}$ lies in $(-1, 1]$, so the domain is $A = \\mathbb{R}$. As this value takes every number in $(-1, 1]$, $\\operatorname{Cos}^{-1}$ of it takes every value in $[0, \\pi)$, so $B = [0, \\pi)$. Hence $A \\cap B = [0, \\pi)$."
+  },
+  {
+    "qNum": 3,
+    "subject": "MATHS",
+    "chapterEn": "Mathematical Induction & Series",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Consider the following\nAssertion (A): $1^2 + 3^2 + 5^2 + \\dots + 39^2 = 10760$\nReason (R): Sum of the squares of the first $n$ odd numbers $= \\frac{n(4n^2 - 1)}{3}$\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Both A and R are correct and R is the correct explanation of A"
+      },
+      {
+        "id": "b",
+        "textEn": "Both A and R are correct and R is not correct explanation of A"
+      },
+      {
+        "id": "c",
+        "textEn": "A is correct, but R is not correct"
+      },
+      {
+        "id": "d",
+        "textEn": "A is incorrect, but R is correct"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "$\\sum_{k=1}^{n} (2k - 1)^2 = \\frac{n(2n - 1)(2n + 1)}{3} = \\frac{n(4n^2 - 1)}{3}$, so (R) is correct. The odd numbers up to $39$ are the first $20$, so the sum is $\\frac{20 \\times 1599}{3} = 10660$, not $10760$. Hence (A) is incorrect."
+  },
+  {
+    "qNum": 4,
+    "subject": "MATHS",
+    "chapterEn": "Matrices",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $A = \\begin{bmatrix} \\alpha & 3 & 1 \\\\ 2 & \\beta & 6 \\\\ -2 & -1 & \\gamma \\end{bmatrix}$ and $AA^T = \\begin{bmatrix} 35 & 28 & -13 \\\\ 28 & 56 & -8 \\\\ -13 & -8 & 5 \\end{bmatrix}$, then Trace of $A =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$12$"
+      },
+      {
+        "id": "b",
+        "textEn": "$14$"
+      },
+      {
+        "id": "c",
+        "textEn": "$9$"
+      },
+      {
+        "id": "d",
+        "textEn": "$11$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The $(3,3)$ entry gives $4 + 1 + \\gamma^2 = 5$, so $\\gamma = 0$. The $(1,3)$ entry gives $-2\\alpha - 3 + \\gamma = -13$, so $\\alpha = 5$, and the $(1,2)$ entry gives $2\\alpha + 3\\beta + 6 = 28$, so $\\beta = 4$ (consistent with $4 + \\beta^2 + 36 = 56$). The trace is $5 + 4 + 0 = 9$."
+  },
+  {
+    "qNum": 5,
+    "subject": "MATHS",
+    "chapterEn": "Determinants",
+    "difficulty": "Hard",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Number of values of $\\theta$ lying in the interval $(-\\pi, \\pi)$ such that $\\begin{vmatrix} \\cos\\theta & -\\sin\\theta & 1 \\\\ \\sin\\theta & 1 & -\\cos\\theta \\\\ 1 & \\cos\\theta & \\sin\\theta \\end{vmatrix} = 2$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$0$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Expanding, the determinant equals $\\sin^3\\theta + \\cos^3\\theta + 3\\sin\\theta\\cos\\theta - 1$, so the condition is $\\sin^3\\theta + \\cos^3\\theta + 3\\sin\\theta\\cos\\theta = 3$. With $t = \\sin\\theta + \\cos\\theta$ and $\\sin\\theta\\cos\\theta = \\frac{t^2 - 1}{2}$, this reduces to $t^3 - 3t^2 - 3t + 9 = 0$, i.e. $(t - 3)(t^2 - 3) = 0$. But $|t| \\le \\sqrt{2}$, so neither $t = 3$ nor $t = \\pm\\sqrt{3}$ is possible, and there are no values of $\\theta$."
+  },
+  {
+    "qNum": 6,
+    "subject": "MATHS",
+    "chapterEn": "Matrices",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $a, b, c \\in \\mathbb{R}, a < b < c, A = \\begin{bmatrix} -c & 0 & c \\\\ 0 & -b & b \\\\ a & a & 0 \\end{bmatrix}, 12A^{-1} = \\begin{bmatrix} -b & c & bc \\\\ b & -c & bc \\\\ b & c & bc \\end{bmatrix}$ and Trace of $A = -5$, then $a^2 + b^2 + c^2 =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$29$"
+      },
+      {
+        "id": "b",
+        "textEn": "$21$"
+      },
+      {
+        "id": "c",
+        "textEn": "$26$"
+      },
+      {
+        "id": "d",
+        "textEn": "$14$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Since $A \\cdot 12A^{-1} = 12I$, the $(1,1)$ entry gives $bc + bc = 12$, so $bc = 6$, and the $(3,3)$ entry gives $2abc = 12$, so $a = 1$. The trace gives $-c - b = -5$, so $b + c = 5$ and with $bc = 6, b = 2, c = 3$ (as $b < c$). Hence $a^2 + b^2 + c^2 = 1 + 4 + 9 = 14$."
+  },
+  {
+    "qNum": 7,
+    "subject": "MATHS",
+    "chapterEn": "Matrices",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the system of linear equations $x + y + z = 1, 2x + 2y + 3z = 6, x + 4y + 9z = 3$ has a unique solution $x = \\alpha, y = \\beta, z = \\gamma$ then the value of $\\beta$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3$"
+      },
+      {
+        "id": "b",
+        "textEn": "$6$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-10$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-4$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Subtracting twice the first equation from the second gives $z = 4$. Then $x + y = -3$ and $x + 4y = 3 - 36 = -33$. Subtracting, $3y = -30$, so $\\beta = -10$."
+  },
+  {
+    "qNum": 8,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Number of values of a complex number $z$ satisfying the condition $z = z^2 + i\\operatorname{Im}(\\bar{z})$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "With $z = x + iy$, $\\operatorname{Im}(\\bar{z}) = -y$, so $x + iy = x^2 - y^2 + i(2xy - y)$. The imaginary parts give $2y = 2xy$, so $y = 0$ or $x = 1$, and the real parts give $x = x^2 - y^2$. If $y = 0$ then $x = 0$ or $1$; if $x = 1$ then $y = 0$. So $z = 0$ or $z = 1$, i.e. $2$ values."
+  },
+  {
+    "qNum": 9,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $z = x + iy$ and the point $P$ denotes $z$ in the Argand plane, then the locus of $P$ satisfying the condition $\\operatorname{Im}\\left(\\frac{z - 3i}{z + 2}\\right) = 1, z \\neq -2$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$7x - 2y + 10 = 0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$x^2 + xy + y^2 + 7x - 2y + 10 = 0$"
+      },
+      {
+        "id": "c",
+        "textEn": "$x^2 - xy + y^2 + 7x - 2y + 10 = 0$"
+      },
+      {
+        "id": "d",
+        "textEn": "$x^2 + y^2 + 7x - 2y + 10 = 0$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "$\\frac{x + i(y - 3)}{(x + 2) + iy}$ has imaginary part $\\frac{(y - 3)(x + 2) - xy}{(x + 2)^2 + y^2} = \\frac{2y - 3x - 6}{(x + 2)^2 + y^2}$. Setting this equal to $1$ gives $2y - 3x - 6 = x^2 + 4x + 4 + y^2$. So the locus is $x^2 + y^2 + 7x - 2y + 10 = 0$."
+  },
+  {
+    "qNum": 10,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers & De Moivre's Theorem",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\alpha$ and $\\beta$ are the roots of the quadratic equation $x^2 - 2x + 2 = 0$ then $\\alpha^{2026} + \\beta^{2026} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$-2^{2026}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2^{1014}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-2^{1014}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$0$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The roots are $1 \\pm i = \\sqrt{2}\\operatorname{cis}\\left(\\pm\\frac{\\pi}{4}\\right)$. So $\\alpha^{2026} + \\beta^{2026} = 2 \\times 2^{1013}\\cos\\frac{2026\\pi}{4} = 2^{1014}\\cos\\frac{1013\\pi}{2}$. Since $1013 = 4 \\times 253 + 1$, $\\cos\\frac{1013\\pi}{2} = \\cos\\frac{\\pi}{2} = 0$."
+  },
+  {
+    "qNum": 11,
+    "subject": "MATHS",
+    "chapterEn": "De Moivre's Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "One of the values of $(\\sqrt{3} - i)^{\\frac{5}{3}}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$2^{\\frac{5}{3}}\\operatorname{cis}\\frac{5\\pi}{18}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2^{\\frac{5}{3}}\\operatorname{cis}\\frac{19\\pi}{18}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2^{\\frac{5}{3}}\\operatorname{cis}\\frac{23\\pi}{18}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2^{\\frac{5}{3}}\\operatorname{cis}\\frac{17\\pi}{18}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$\\sqrt{3} - i = 2\\operatorname{cis}\\left(-\\frac{\\pi}{6}\\right)$, so $(\\sqrt{3} - i)^5 = 32\\operatorname{cis}\\left(-\\frac{5\\pi}{6}\\right)$. Its cube roots are $2^{\\frac{5}{3}}\\operatorname{cis}\\left(-\\frac{5\\pi}{18} + \\frac{2k\\pi}{3}\\right)$ for $k = 0, 1, 2$, i.e. arguments $-\\frac{5\\pi}{18}, \\frac{7\\pi}{18}$ and $\\frac{19\\pi}{18}$. So $2^{\\frac{5}{3}}\\operatorname{cis}\\frac{19\\pi}{18}$ is one of the values."
+  },
+  {
+    "qNum": 12,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Equations",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the sum of the squares of two consecutive positive odd integers is $1354$, then one of them is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "a perfect square and the other is a perfect cube"
+      },
+      {
+        "id": "b",
+        "textEn": "not a perfect square and the other is a perfect cube"
+      },
+      {
+        "id": "c",
+        "textEn": "a perfect square and the other is not a perfect cube"
+      },
+      {
+        "id": "d",
+        "textEn": "not a perfect square and the other is not a perfect cube"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "$n^2 + (n + 2)^2 = 1354$ gives $n^2 + 2n - 675 = 0$, so $n = 25$. The integers are $25$ and $27$. $25 = 5^2$ is a perfect square and $27 = 3^3$ is a perfect cube."
+  },
+  {
+    "qNum": 13,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\alpha, \\beta \\in \\mathbb{R}$ and $\\alpha \\le \\frac{x^2 - 3x + 4}{x^2 - 4x + 5} \\le \\beta \\ \\forall x \\in \\mathbb{R}$ then $(2\\alpha - 3)^2 + (2\\beta - 3)^2 =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$10$"
+      },
+      {
+        "id": "b",
+        "textEn": "$8$"
+      },
+      {
+        "id": "c",
+        "textEn": "$6$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Put $y = \\frac{x^2 - 3x + 4}{x^2 - 4x + 5}$; then $(1 - y)x^2 + (4y - 3)x + (4 - 5y) = 0$ must have real roots. The discriminant condition simplifies to $4y^2 - 12y + 7 \\le 0$, so $y$ lies between $\\frac{3 \\pm \\sqrt{2}}{2}$. Taking $\\alpha, \\beta$ as these extreme values, $2\\alpha - 3 = -\\sqrt{2}$ and $2\\beta - 3 = \\sqrt{2}$, so the expression is $2 + 2 = 4$."
+  },
+  {
+    "qNum": 14,
+    "subject": "MATHS",
+    "chapterEn": "Theory of Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If two roots of the equation $x^5 - 9x^4 + 27x^3 - 23x^2 - 24x + 36 = 0$ are repeated roots of multiplicity $2$ and all the roots are integers then the sum of the squares of all different roots of the equation is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$14$"
+      },
+      {
+        "id": "b",
+        "textEn": "$29$"
+      },
+      {
+        "id": "c",
+        "textEn": "$26$"
+      },
+      {
+        "id": "d",
+        "textEn": "$21$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Testing divisors of $36$, $x = 2, x = 3$ and $x = -1$ are roots. The roots $2, 2, 3, 3, -1$ have sum $9$ and product $-36$, matching the coefficients, so the equation is $(x - 2)^2(x - 3)^2(x + 1) = 0$. The distinct roots are $2, 3$ and $-1$, and the sum of their squares is $4 + 9 + 1 = 14$."
+  },
+  {
+    "qNum": 15,
+    "subject": "MATHS",
+    "chapterEn": "Theory of Equations",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\alpha, \\beta, \\gamma, \\delta$ are the roots of the equation $x^4 - 10x^3 + 35x^2 - 50x + 24 = 0$ and $\\alpha^2, \\beta^2, \\gamma^2, \\delta^2$ are the roots of the equation $x^4 + ax^3 + bx^2 + cx + d = 0$, then $a =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$36$"
+      },
+      {
+        "id": "b",
+        "textEn": "$30$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-30$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-36$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The given polynomial is $(x - 1)(x - 2)(x - 3)(x - 4)$, so its roots are $1, 2, 3$ and $4$. The new roots are $1, 4, 9$ and $16$, whose sum is $30$. Since the sum of roots equals $-a$, $a = -30$."
+  },
+  {
+    "qNum": 16,
+    "subject": "MATHS",
+    "chapterEn": "Permutations & Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "By using all the letters of the word 'LETTER', all possible 6-letter words (with or without meaning) are formed. If all these words are arranged in dictionary order, then the rank of the word 'TRELET' is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$159$"
+      },
+      {
+        "id": "b",
+        "textEn": "$147$"
+      },
+      {
+        "id": "c",
+        "textEn": "$135$"
+      },
+      {
+        "id": "d",
+        "textEn": "$157$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The letters in order are E, E, L, R, T, T. Words starting with E number $\\frac{5!}{2!} = 60$, with L number $\\frac{5!}{2!2!} = 30$ and with R number $30$. Among words starting with T, TE gives $4! = 24$, TL gives $\\frac{4!}{2!} = 12$, and TREE gives $2$ more; then TRELET is the next word. So the rank is $60 + 30 + 30 + 24 + 12 + 2 + 1 = 159$."
+  },
+  {
+    "qNum": 17,
+    "subject": "MATHS",
+    "chapterEn": "Permutations & Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If all the letters of the word 'ASSOCIATION' are permuted in all possible ways to form all 11-letter words (with or without meaning), then among these words, the number of words in which the identical letters are always together but no two such groups of identical letters are together is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1440$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2304$"
+      },
+      {
+        "id": "c",
+        "textEn": "$576$"
+      },
+      {
+        "id": "d",
+        "textEn": "$144$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "ASSOCIATION has the pairs AA, SS, OO, II and the single letters C, T, N. Arrange the $3$ singles in $3! = 6$ ways; they leave $4$ gaps, and the $4$ pair-blocks must go into separate gaps, in $4! = 24$ ways. So the number of words is $6 \\times 24 = 144$."
+  },
+  {
+    "qNum": 18,
+    "subject": "MATHS",
+    "chapterEn": "Permutations & Combinations",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The number of ways of distributing $5$ identical things to $4$ persons so that any person may get at most $5$ things is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$84$"
+      },
+      {
+        "id": "b",
+        "textEn": "$56$"
+      },
+      {
+        "id": "c",
+        "textEn": "$14$"
+      },
+      {
+        "id": "d",
+        "textEn": "$126$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The limit of $5$ is automatic since only $5$ things are given. The number of non-negative integer solutions of $x_1 + x_2 + x_3 + x_4 = 5$ is $^8C_3 = 56$."
+  },
+  {
+    "qNum": 19,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If '$a$' is the coefficient of $x^7$ and '$b$' is the term independent of $x$ in the expansion of $\\left(\\frac{3x^4}{4} - \\frac{4}{3x^3}\\right)^7$, then $\\frac{b}{a} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$-1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-\\frac{16}{9}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{16}{9}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The general term $^7C_r\\left(\\frac{3x^4}{4}\\right)^{7-r}\\left(-\\frac{4}{3x^3}\\right)^r$ has power $28 - 7r$. For $x^7, r = 3$ and $a = -35 \\cdot \\frac{81}{256} \\cdot \\frac{64}{27} = -\\frac{105}{4}$; for the constant term, $r = 4$ and $b = 35 \\cdot \\frac{27}{64} \\cdot \\frac{256}{81} = \\frac{140}{3}$. So $\\frac{b}{a} = \\frac{140}{3} \\times \\left(-\\frac{4}{105}\\right) = -\\frac{16}{9}$."
+  },
+  {
+    "qNum": 20,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $|x|$ is so small that $x^2$ and higher powers of $x$ may be neglected and hence $\\frac{(8 - 3x)^{\\frac{1}{3}}}{(2 + 3x)^3} \\approx \\frac{1}{a}(1 + bx)$, then $2ab =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$-\\frac{37}{2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-\\frac{35}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-37$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-35$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$(8 - 3x)^{\\frac{1}{3}} = 2\\left(1 - \\frac{3x}{8}\\right)^{\\frac{1}{3}} \\approx 2\\left(1 - \\frac{x}{8}\\right)$ and $(2 + 3x)^{-3} = \\frac{1}{8}\\left(1 + \\frac{3x}{2}\\right)^{-3} \\approx \\frac{1}{8}\\left(1 - \\frac{9x}{2}\\right)$. The product is $\\frac{1}{4}\\left(1 - \\frac{37x}{8}\\right)$, so $a = 4$ and $b = -\\frac{37}{8}$. Hence $2ab = -37$."
+  },
+  {
+    "qNum": 21,
+    "subject": "MATHS",
+    "chapterEn": "Partial Fractions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The coefficient of $x^2$ in the power series expansion of $\\frac{2x}{(x - 1)(x + 2)^2}$ when $|x| < 1$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-\\frac{2}{3}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{4}{9}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1}{3}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Partial fractions give $\\frac{2/9}{x - 1} - \\frac{2/9}{x + 2} + \\frac{4/3}{(x + 2)^2}$. The coefficients of $x^2$ in their expansions are $-\\frac{2}{9}, -\\frac{2}{9} \\cdot \\frac{1}{2} \\cdot \\frac{1}{4} = -\\frac{1}{36}$ and $\\frac{4}{3} \\cdot \\frac{1}{4} \\cdot \\frac{3}{4} = \\frac{1}{4}$. Their sum is $-\\frac{8}{36} - \\frac{1}{36} + \\frac{9}{36} = 0$."
+  },
+  {
+    "qNum": 22,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios & Identities",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\theta$ is an acute angle, $x = \\sum_{n=0}^{\\infty} \\cos^{2n}\\theta, y = \\sum_{n=0}^{\\infty} \\sin^{2n}\\theta$ then $\\frac{1}{x^2} + \\frac{1}{y^2} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1 - \\frac{2}{xy}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1 - \\frac{1}{xy}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1 + \\frac{1}{xy}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$1 + \\frac{2}{xy}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Summing the geometric series, $x = \\frac{1}{1 - \\cos^2\\theta} = \\frac{1}{\\sin^2\\theta}$ and $y = \\frac{1}{\\cos^2\\theta}$. Then $\\frac{1}{x^2} + \\frac{1}{y^2} = \\sin^4\\theta + \\cos^4\\theta = 1 - 2\\sin^2\\theta\\cos^2\\theta$. Since $\\sin^2\\theta\\cos^2\\theta = \\frac{1}{xy}$, this equals $1 - \\frac{2}{xy}$."
+  },
+  {
+    "qNum": 23,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios & Identities",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If both $\\alpha$ and $\\beta$ lie in $\\left(-\\frac{\\pi}{4}, 0\\right), \\sin(\\alpha + \\beta) = -\\frac{33}{65}$ and $\\sin\\alpha = -\\frac{3}{5}$, then $\\tan(2\\alpha + \\beta) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$-\\frac{9}{323}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-\\frac{9}{125}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{75}{323}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-\\frac{12}{5}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Here $\\tan\\alpha = -\\frac{3}{4}$, and since $\\alpha + \\beta$ lies in $\\left(-\\frac{\\pi}{2}, 0\\right), \\cos(\\alpha + \\beta) = \\frac{56}{65}$ and $\\tan(\\alpha + \\beta) = -\\frac{33}{56}$. Writing $2\\alpha + \\beta = \\alpha + (\\alpha + \\beta)$, $\\tan(2\\alpha + \\beta) = \\frac{-\\frac{3}{4} - \\frac{33}{56}}{1 - \\frac{3}{4} \\cdot \\frac{33}{56}} = \\frac{-\\frac{75}{56}}{\\frac{125}{224}} = -\\frac{12}{5}$. (Strictly, these values give $\\sin\\beta > 0$, so the data are not fully consistent with $\\beta < 0$; the official answer follows this working.)"
+  },
+  {
+    "qNum": 24,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios & Identities",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "For $A = \\frac{\\pi}{24}$, if $\\frac{\\sin 2A + \\sin 3A + \\sin 4A}{\\cos 2A + \\cos 3A + \\cos 4A} = k$, then $(k + 1)^2 =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$\\sin 2A + \\sin 4A = 2\\sin 3A\\cos A$ and $\\cos 2A + \\cos 4A = 2\\cos 3A\\cos A$, so $k = \\frac{\\sin 3A(2\\cos A + 1)}{\\cos 3A(2\\cos A + 1)} = \\tan 3A = \\tan\\frac{\\pi}{8} = \\sqrt{2} - 1$. Hence $(k + 1)^2 = 2$."
+  },
+  {
+    "qNum": 25,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The sum of all the values of $\\theta \\in \\left[\\frac{\\pi}{2}, 2\\pi\\right]$ satisfying the equation $\\sin^2\\theta\\tan\\theta + \\cos^2\\theta\\cot\\theta = \\sin 2\\theta$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{15\\pi}{4}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{15\\pi}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$7\\pi$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{11\\pi}{2}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The left side is $\\frac{\\sin^4\\theta + \\cos^4\\theta}{\\sin\\theta\\cos\\theta}$, so the equation becomes $\\sin^4\\theta + \\cos^4\\theta = 2\\sin^2\\theta\\cos^2\\theta$, i.e. $(\\sin^2\\theta - \\cos^2\\theta)^2 = 0$ and $\\tan^2\\theta = 1$. In $\\left[\\frac{\\pi}{2}, 2\\pi\\right]$ this gives $\\frac{3\\pi}{4}, \\frac{5\\pi}{4}$ and $\\frac{7\\pi}{4}$. Their sum is $\\frac{15\\pi}{4}$."
+  },
+  {
+    "qNum": 26,
+    "subject": "MATHS",
+    "chapterEn": "Inverse Trigonometric Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\operatorname{Sin}^{-1}(2x) - 2\\operatorname{Cos}^{-1}\\sqrt{1 - x^2} = \\frac{\\pi}{2}$, then $\\operatorname{Tan}^{-1}(2x + 1) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{\\pi}{6}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\operatorname{Sin}^{-1} x$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{\\pi}{3}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\operatorname{Cos}^{-1} x$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Writing $\\operatorname{Cos}^{-1}\\sqrt{1 - x^2} = \\operatorname{Sin}^{-1} x = \\theta$, the official working takes $2x = \\sin\\left(\\frac{\\pi}{2} + 2\\theta\\right) = \\cos 2\\theta = 1 - 2x^2$. This gives $2x^2 + 2x - 1 = 0$, so $x = \\frac{\\sqrt{3} - 1}{2}$ and $2x + 1 = \\sqrt{3}$, hence $\\operatorname{Tan}^{-1}(2x + 1) = \\frac{\\pi}{3}$. (Strictly, the equation as printed has no real solution, since $\\operatorname{Sin}^{-1}(2x) \\le \\frac{\\pi}{2}$ while the subtracted term is positive for $x \\neq 0$; the official answer is $\\frac{\\pi}{3}$.)"
+  },
+  {
+    "qNum": 27,
+    "subject": "MATHS",
+    "chapterEn": "Hyperbolic Functions",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "$\\operatorname{Coth}^{-1} 2 =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\operatorname{Sech}^{-1}\\left(\\frac{1}{\\sqrt{5}}\\right)$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\operatorname{Tanh}^{-1}\\left(\\frac{1}{3}\\right)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\operatorname{Cosh}^{-1}(\\sqrt{2})$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\operatorname{Cosech}^{-1}(\\sqrt{3})$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "$\\operatorname{Coth}^{-1} 2 = \\frac{1}{2}\\log\\frac{2 + 1}{2 - 1} = \\log\\sqrt{3}$. Also $\\operatorname{Cosech}^{-1}\\sqrt{3} = \\operatorname{Sinh}^{-1}\\frac{1}{\\sqrt{3}} = \\log\\left(\\frac{1}{\\sqrt{3}} + \\frac{2}{\\sqrt{3}}\\right) = \\log\\sqrt{3}$. The other options give $\\log(2 + \\sqrt{5}), \\frac{1}{2}\\log 2$ and $\\log(1 + \\sqrt{2})$."
+  },
+  {
+    "qNum": 28,
+    "subject": "MATHS",
+    "chapterEn": "Properties of Triangles",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In a triangle $ABC$, if $s = \\frac{15}{2}, a = 3, b = 5$ then $\\frac{\\sin\\frac{B}{2}}{\\sin\\frac{A}{2}} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\cot\\frac{C}{2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2\\sin\\frac{C}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2\\operatorname{cosec}\\frac{C}{2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\sin\\frac{C}{2}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Here $c = 15 - 3 - 5 = 7$, so $\\cos C = \\frac{9 + 25 - 49}{30} = -\\frac{1}{2}$ and $C = 120^\\circ$. Using the half-angle formulas, $\\frac{\\sin\\frac{B}{2}}{\\sin\\frac{A}{2}} = \\sqrt{\\frac{(s - a)b}{(s - b)a}} = \\sqrt{\\frac{4.5 \\times 5}{2.5 \\times 3}} = \\sqrt{3}$. This equals $2\\sin 60^\\circ = 2\\sin\\frac{C}{2}$."
+  },
+  {
+    "qNum": 29,
+    "subject": "MATHS",
+    "chapterEn": "Properties of Triangles",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In a triangle $ABC$, $2\\sqrt{r_1 r_2 + r_2 r_3 + r_3 r_1} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$8R\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$8R\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$4R\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4R\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "A standard identity gives $r_1 r_2 + r_2 r_3 + r_3 r_1 = s^2$, so the expression is $2s$. Since $s = 4R\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$, it equals $8R\\cos\\frac{A}{2}\\cos\\frac{B}{2}\\cos\\frac{C}{2}$."
+  },
+  {
+    "qNum": 30,
+    "subject": "MATHS",
+    "chapterEn": "Vectors",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In a triangle $ABC$, if $\\overline{AB} = \\bar{i} - 2\\bar{j} + 3\\bar{k}, \\overline{BC} = 3\\bar{i} + 2\\bar{j} - 2\\bar{k}$ then the triangle is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "obtuse angled triangle"
+      },
+      {
+        "id": "b",
+        "textEn": "isosceles triangle"
+      },
+      {
+        "id": "c",
+        "textEn": "isosceles right angled triangle"
+      },
+      {
+        "id": "d",
+        "textEn": "equilateral triangle"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$\\overline{CA} = -(\\overline{AB} + \\overline{BC}) = -(4\\bar{i} + \\bar{k})$. The squared lengths are $|AB|^2 = 14, |BC|^2 = 17$ and $|CA|^2 = 17$, so two sides are equal. Since $14 + 17 > 17$, the triangle is acute, not right angled, so it is an isosceles triangle."
+  },
+  {
+    "qNum": 31,
+    "subject": "MATHS",
+    "chapterEn": "3D Geometry & Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The straight line given by the equation $\\bar{r} = (4\\bar{i} + 5\\bar{j} + \\bar{k}) + s(4\\bar{i} + 6\\bar{j} + 2\\bar{k})$ is coplanar with a straight line given below. Choose the correct option",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\bar{r} = (\\bar{i} - 2\\bar{j} + 3\\bar{k}) + p(2\\bar{i} + 3\\bar{j} - 4\\bar{k})$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\bar{r} = (3\\bar{i} - 4\\bar{j} + 3\\bar{k}) + q(-4\\bar{i} + 5\\bar{j} - 6\\bar{k})$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\bar{r} = (2\\bar{i} + 5\\bar{j} - 4\\bar{k}) + r(\\bar{i} + 4\\bar{j} - 3\\bar{k})$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\bar{r} = (-4\\bar{i} + 4\\bar{j} + 4\\bar{k}) + t(7\\bar{i} + 5\\bar{j})$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Two lines are coplanar when $(\\bar{a}_2 - \\bar{a}_1) \\cdot (\\bar{b}_1 \\times \\bar{b}_2) = 0$. For option d, $\\bar{a}_2 - \\bar{a}_1 = (-8, -1, 3)$ and $(4, 6, 2) \\times (7, 5, 0) = (-10, 14, -22)$. Their dot product is $80 - 14 - 66 = 0$, so this line is coplanar with the given one."
+  },
+  {
+    "qNum": 32,
+    "subject": "MATHS",
+    "chapterEn": "Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\bar{a} = \\bar{i} + p\\bar{j} - 3\\bar{k}, \\bar{b} = 2\\bar{i} - 3\\bar{j} + q\\bar{k}, \\bar{c} = \\bar{i} + 2\\bar{j} + 2\\bar{k}$ ($p < 0, q > 0$) are three vectors such that the magnitude of projection of $\\bar{a}$ on $\\bar{c}$ is $3$ and the magnitude of projection of $\\bar{b}$ on $\\bar{c}$ is $2$, then the magnitude of projection of $\\bar{a}$ on $\\bar{b}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{11}{\\sqrt{38}}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{34}{\\sqrt{38}}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{7}{\\sqrt{38}}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{16}{\\sqrt{38}}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "With $|\\bar{c}| = 3$, $\\frac{|2p - 5|}{3} = 3$ gives $p = -2$ (as $p < 0$), and $\\frac{|2q - 4|}{3} = 2$ gives $q = 5$ (as $q > 0$). Then $\\bar{a} \\cdot \\bar{b} = 2 + 6 - 15 = -7$ and $|\\bar{b}| = \\sqrt{38}$. The magnitude of the projection is $\\frac{7}{\\sqrt{38}}$."
+  },
+  {
+    "qNum": 33,
+    "subject": "MATHS",
+    "chapterEn": "Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\bar{a}$ is a vector perpendicular to the plane containing the vectors $2\\bar{i} - \\bar{j} + 3\\bar{k}$ and $-\\bar{i} + 3\\bar{j} + 2\\bar{k}$, then the magnitude of the projection of the vector $3\\bar{i} + 2\\bar{j} - \\bar{k}$ on $\\bar{a}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{24}{\\sqrt{195}}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{42}{\\sqrt{195}}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2\\sqrt{\\frac{13}{15}}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4\\sqrt{\\frac{13}{15}}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "$\\bar{a}$ is along $(2, -1, 3) \\times (-1, 3, 2) = (-11, -7, 5)$, of magnitude $\\sqrt{195}$. The dot product with $(3, 2, -1)$ is $-33 - 14 - 5 = -52$. The magnitude of the projection is $\\frac{52}{\\sqrt{195}} = \\frac{4 \\times 13}{\\sqrt{13}\\sqrt{15}} = 4\\sqrt{\\frac{13}{15}}$."
+  },
+  {
+    "qNum": 34,
+    "subject": "MATHS",
+    "chapterEn": "Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the vectors $\\bar{a} = 4\\bar{i} + 6\\bar{j} + \\lambda\\bar{k}, \\bar{b} = \\bar{i} - 2\\lambda\\bar{j} - 3\\bar{k}$ and $\\bar{c} = 4\\lambda\\bar{i} + \\bar{j} - 3\\bar{k}$ are coplanar and $\\lambda \\in \\mathbb{Z}$, then $\\bar{a} \\cdot \\bar{c} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3$"
+      },
+      {
+        "id": "b",
+        "textEn": "$13$"
+      },
+      {
+        "id": "c",
+        "textEn": "$25$"
+      },
+      {
+        "id": "d",
+        "textEn": "$32$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Coplanarity needs $\\begin{vmatrix} 4 & 6 & \\lambda \\\\ 1 & -2\\lambda & -3 \\\\ 4\\lambda & 1 & -3 \\end{vmatrix} = 0$, which expands to $8\\lambda^3 - 47\\lambda + 30 = 0$. The integer root is $\\lambda = 2$. Then $\\bar{a} \\cdot \\bar{c} = 16\\lambda + 6 - 3\\lambda = 13\\lambda + 6 = 32$."
+  },
+  {
+    "qNum": 35,
+    "subject": "MATHS",
+    "chapterEn": "Measures of Dispersion (Statistics)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The variance of the following continuous frequency distribution is\n\n| Class interval | 0-10 | 10-20 | 20-30 |\n| --- | --- | --- | --- |\n| Frequency | 3 | 4 | 3 |",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$15$"
+      },
+      {
+        "id": "b",
+        "textEn": "$30$"
+      },
+      {
+        "id": "c",
+        "textEn": "$45$"
+      },
+      {
+        "id": "d",
+        "textEn": "$60$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The classes 0-10, 10-20 and 20-30 have mid-values $5, 15$ and $25$ with frequencies $3, 4$ and $3$. The mean is $\\frac{15 + 60 + 75}{10} = 15$. The variance is $\\frac{3 \\times 100 + 4 \\times 0 + 3 \\times 100}{10} = 60$."
+  },
+  {
+    "qNum": 36,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two persons A and B are playing a game of rolling $2$ dice alternately. The person who first gets the sum of the numbers appeared on the dice as a prime number will win the game. If A starts the game, then the probability of B to win the game is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{12}{19}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{5}{19}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{7}{19}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{14}{19}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Prime sums $2, 3, 5, 7$ and $11$ occur in $1 + 2 + 4 + 6 + 2 = 15$ of $36$ outcomes, so $p = \\frac{5}{12}$ and $q = \\frac{7}{12}$. B wins on the 2nd, 4th, ... throw, so $P(B) = \\frac{qp}{1 - q^2} = \\frac{\\frac{35}{144}}{\\frac{95}{144}} = \\frac{7}{19}$."
+  },
+  {
+    "qNum": 37,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Three persons A, B, C planned to have a running race among themselves. If the probability that A wins the race is thrice that of B and the probability that B wins the race is $\\frac{3}{2}$ times that of C, then the difference in probabilities of A and C to win the race is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{1}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{5}{14}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{3}{7}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Let $P(C) = p$; then $P(B) = \\frac{3p}{2}$ and $P(A) = \\frac{9p}{2}$. Their sum $7p = 1$ gives $p = \\frac{1}{7}$, so $P(A) = \\frac{9}{14}$. The difference is $\\frac{9}{14} - \\frac{2}{14} = \\frac{1}{2}$."
+  },
+  {
+    "qNum": 38,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A dealer bought a fixed number of laptops from $3$ different companies A, B and C. Among these laptops $28\\%$ are bought from A, $32\\%$ are bought from B and $40\\%$ are bought from C. $2.5\\%$ of laptops bought from A, $1.5\\%$ bought from B and $1\\%$ bought from C are likely to be defective. If a customer found that the laptop bought by him is defective, then the probability that it was from B is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{12}{39}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{49}{158}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{17}{78}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{24}{79}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The probability of a defective laptop is $0.28 \\times 0.025 + 0.32 \\times 0.015 + 0.40 \\times 0.01 = 0.007 + 0.0048 + 0.004 = 0.0158$. By Bayes' theorem, $P(B \\mid \\text{defective}) = \\frac{0.0048}{0.0158} = \\frac{48}{158} = \\frac{24}{79}$."
+  },
+  {
+    "qNum": 39,
+    "subject": "MATHS",
+    "chapterEn": "Random Variables & Probability Distributions",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The probability distribution of a random variable $X$ is given below. Then the mean of $X$ is\n\n| $X = x_i$ | $0$ | $1$ | $2$ |\n| --- | --- | --- | --- |\n| $P(X = x_i)$ | $3k^2$ | $2k^2$ | $k^2 + k$ |",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{7}{9}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{5}{9}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{10}{9}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{13}{9}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The probabilities for $X = 0, 1, 2$ are $3k^2, 2k^2$ and $k^2 + k$, whose sum $6k^2 + k = 1$ gives $k = \\frac{1}{3}$. They become $\\frac{3}{9}, \\frac{2}{9}$ and $\\frac{4}{9}$. The mean is $\\frac{2}{9} + \\frac{8}{9} = \\frac{10}{9}$."
+  },
+  {
+    "qNum": 40,
+    "subject": "MATHS",
+    "chapterEn": "Random Variables & Probability Distributions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the difference of mean and variance of a binomial distribution $B(n, p)$ is $\\frac{4}{7}$ and their product is $\\frac{20}{7}$, then $P(X = 1) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\left(\\frac{5}{7}\\right)^6$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2\\left(\\frac{5}{7}\\right)^6$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2\\left(\\frac{3}{4}\\right)^6$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\left(\\frac{3}{4}\\right)^6$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "With mean $m$ and variance $v$, $m - v = \\frac{4}{7}$ and $mv = \\frac{20}{7}$ give $7v^2 + 4v - 20 = 0$, so $v = \\frac{10}{7}$ and $m = 2$. Then $q = \\frac{v}{m} = \\frac{5}{7}, p = \\frac{2}{7}$ and $n = 7$. So $P(X = 1) = 7 \\cdot \\frac{2}{7}\\left(\\frac{5}{7}\\right)^6 = 2\\left(\\frac{5}{7}\\right)^6$."
+  },
+  {
+    "qNum": 41,
+    "subject": "MATHS",
+    "chapterEn": "Locus",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the distance of a variable point $P$ from a fixed point $(3, -4)$ is $\\frac{2}{3}$ times the distance of $P$ from a fixed line $x - y + 2 = 0$ and the locus of that point $P$ is $ax^2 + 4xy + by^2 - 62x + 80y + c = 0$ then $2c =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$31ab$"
+      },
+      {
+        "id": "b",
+        "textEn": "$31(a + b)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$7ab$"
+      },
+      {
+        "id": "d",
+        "textEn": "$7(a + b)$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The condition is $9[(x - 3)^2 + (y + 4)^2] = 4 \\cdot \\frac{(x - y + 2)^2}{2}$. Expanding, $9x^2 + 9y^2 - 54x + 72y + 225 = 2x^2 + 2y^2 - 4xy + 8x - 8y + 8$, i.e. $7x^2 + 4xy + 7y^2 - 62x + 80y + 217 = 0$. So $a = b = 7, c = 217$ and $2c = 434 = 31(a + b)$."
+  },
+  {
+    "qNum": 42,
+    "subject": "MATHS",
+    "chapterEn": "Transformation of Axes",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When axes are rotated through an angle $\\theta$ about the origin in positive direction, if the equation $3x^2 + \\sqrt{3}xy - 5 = 0$ is transformed to the form $ax^2 + by^2 = 10$ then $ab =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$6$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-3$"
+      },
+      {
+        "id": "c",
+        "textEn": "$4$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-12$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Multiply by $2$ to get $6x^2 + 2\\sqrt{3}xy = 10$. Under rotation of axes $a + b$ and $ab - h^2$ are invariant, so $ab = 6 \\times 0 - (\\sqrt{3})^2 = -3$."
+  },
+  {
+    "qNum": 43,
+    "subject": "MATHS",
+    "chapterEn": "Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two straight lines are drawn parallel to the straight line $L \\equiv 5x - 12y - 13 = 0$ which are at a distance of $13$ units from the origin. Among these lines, if $ax + by + c = 0$ is the line which is closest to the given line $L = 0$ then $\\frac{a - 2b + c}{a + b} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$140$"
+      },
+      {
+        "id": "c",
+        "textEn": "$20$"
+      },
+      {
+        "id": "d",
+        "textEn": "$1$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The parallel lines at distance $13$ from the origin are $5x - 12y \\pm 169 = 0$. Their distances from $L$ are $\\frac{156}{13} = 12$ for $5x - 12y - 169 = 0$ and $\\frac{182}{13} = 14$ for the other, so the closer line has $a = 5, b = -12, c = -169$. Then $\\frac{5 + 24 - 169}{-7} = 20$."
+  },
+  {
+    "qNum": 44,
+    "subject": "MATHS",
+    "chapterEn": "Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $x + y - 2 = 0$ and $2x - y - 1 = 0$ represent two adjacent sides of a parallelogram and $x + 4y - 14 = 0$ represents one of its diagonals then one of the vertices of the parallelogram is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\left(0, \\frac{7}{2}\\right)$"
+      },
+      {
+        "id": "b",
+        "textEn": "$(-2, 3)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(-1, 6)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$(2, -4)$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The two sides meet at the vertex $A(1, 1)$, which is not on the given diagonal, so the diagonal joins the other ends $B$ and $D$. It meets $x + y = 2$ at $B(-2, 4)$ and $2x - y = 1$ at $D(2, 3)$. The fourth vertex is $C = B + D - A = (-1, 6)$."
+  },
+  {
+    "qNum": 45,
+    "subject": "MATHS",
+    "chapterEn": "Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the point $M$ is the foot of the perpendicular drawn from the point $P(0, 9)$ to the straight line $2x - 5y + 16 = 0$ and $Q = (12, 8)$ then the orthocentre of $\\Delta MPQ$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(2, 4)$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\left(6, \\frac{17}{2}\\right)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(7, 6)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\left(\\frac{14}{3}, 7\\right)$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The foot of the perpendicular is $M = (0, 9) - \\frac{-29}{29}(2, -5) = (2, 4)$. $Q$ also lies on the line, since $24 - 40 + 16 = 0$, so $\\angle PMQ = 90^\\circ$. The orthocentre of a right triangle is the right-angle vertex, $(2, 4)$."
+  },
+  {
+    "qNum": 46,
+    "subject": "MATHS",
+    "chapterEn": "Pair of Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the pair of lines joining the origin to the points of intersection of the curve $2x^2 - 5xy - 3y^2 - 10x + 27y - 8 = 0$ and the straight line $ax + y = 1$ are perpendicular to each other and if '$a$' is not an integer, then $a =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{9}{4}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-\\frac{9}{4}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-\\frac{3}{2}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Homogenise using $ax + y = 1$, giving $2x^2 - 5xy - 3y^2 + (-10x + 27y)(ax + y) - 8(ax + y)^2 = 0$. Perpendicular lines need the coefficients of $x^2$ and $y^2$ to add to zero, so $(2 - 10a - 8a^2) + 16 = 0$, i.e. $4a^2 + 5a - 9 = 0$. This gives $a = 1$ or $-\\frac{9}{4}$, and the non-integer value is $-\\frac{9}{4}$."
+  },
+  {
+    "qNum": 47,
+    "subject": "MATHS",
+    "chapterEn": "Circles",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The parametric equations of a circle passing through origin are given by $x = -g + 5\\cos\\theta$ and $y = -f + 5\\sin\\theta$. If the straight line passing through origin with slope $-\\frac{4}{3}$ is the diameter of this circle, then the sum of the intercepts made by this circle on the coordinate axes is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$14$"
+      },
+      {
+        "id": "b",
+        "textEn": "$7$"
+      },
+      {
+        "id": "c",
+        "textEn": "$10$"
+      },
+      {
+        "id": "d",
+        "textEn": "$11$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The circle has centre $(-g, -f)$ and radius $5$, and passes through the origin, so $g^2 + f^2 = 25$ and $c = 0$. The centre lies on $y = -\\frac{4}{3}x$, so $f = -\\frac{4g}{3}$, giving $g^2 = 9$ and $f^2 = 16$. The intercepts are $2|g| = 6$ and $2|f| = 8$, whose sum is $14$."
+  },
+  {
+    "qNum": 48,
+    "subject": "MATHS",
+    "chapterEn": "Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the length of the chord $x + y - 1 = 0$ of the circle $x^2 + y^2 - 6x + 2fy - 2 = 0$ ($f > 0$) is $\\frac{6\\sqrt{7}}{\\sqrt{2}}$, then the length of the intercept made by this circle on Y-axis is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3\\sqrt{3}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$12\\sqrt{3}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$6\\sqrt{3}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4\\sqrt{3}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The centre is $(3, -f)$ and $r^2 = 11 + f^2$. Half the chord squared is $\\frac{63}{2}$ and the distance squared from the centre to the chord is $\\frac{(2 - f)^2}{2}$, so $11 + f^2 = \\frac{(2 - f)^2}{2} + \\frac{63}{2}$, i.e. $f^2 + 4f - 45 = 0$ and $f = 5$. The Y-intercept is $2\\sqrt{f^2 - c} = 2\\sqrt{27} = 6\\sqrt{3}$."
+  },
+  {
+    "qNum": 49,
+    "subject": "MATHS",
+    "chapterEn": "Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the straight line $x + by + 1 = 0$ is a polar with respect to the circle $x^2 + y^2 - 8x + 10y - 8 = 0$, but not a tangent and not a chord then all the values of $b$ lie in the interval",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(-\\infty, -1)$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\left(-\\infty, -\\frac{4}{3}\\right) \\cup \\left(-\\frac{3}{4}, \\infty\\right)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(-1, 7)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\left(-\\frac{4}{3}, -\\frac{3}{4}\\right)$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The line must not meet the circle, so its distance from the centre $(4, -5)$ must exceed the radius $7$. This gives $(5 - 5b)^2 > 49(1 + b^2)$, i.e. $24b^2 + 50b + 24 < 0$, or $(4b + 3)(3b + 4) < 0$. Hence $b \\in \\left(-\\frac{4}{3}, -\\frac{3}{4}\\right)$."
+  },
+  {
+    "qNum": 50,
+    "subject": "MATHS",
+    "chapterEn": "Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the equation of a transverse common tangent drawn to the circles $x^2 + y^2 - 2x - 10y + 1 = 0$ and $x^2 + y^2 + 8x + 14y + 1 = 0$ is $5x + by + c = 0$ then $b + c =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$17$"
+      },
+      {
+        "id": "b",
+        "textEn": "$7$"
+      },
+      {
+        "id": "c",
+        "textEn": "$12$"
+      },
+      {
+        "id": "d",
+        "textEn": "$24$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The centres are $(1, 5)$ and $(-4, -7)$ with radii $5$ and $8$, and the distance between them is $13$, so the circles touch externally. The only transverse common tangent is perpendicular to the line of centres (direction $(5, 12)$) at the point of contact $\\left(-\\frac{12}{13}, \\frac{5}{13}\\right)$. That line is $5x + 12y = 0$, so $b + c = 12$."
+  },
+  {
+    "qNum": 51,
+    "subject": "MATHS",
+    "chapterEn": "System of Circles",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the circles $x^2 + y^2 - 10x + 8y + 5 = 0$ and $x^2 + y^2 + 6x - 4y + c = 0$ cut each other orthogonally, then the sum of radii of these circles is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$14$"
+      },
+      {
+        "id": "b",
+        "textEn": "$10$"
+      },
+      {
+        "id": "c",
+        "textEn": "$12$"
+      },
+      {
+        "id": "d",
+        "textEn": "$9$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Orthogonality requires $2g_1 g_2 + 2f_1 f_2 = c_1 + c_2$, i.e. $2(-5)(3) + 2(4)(-2) = 5 + c$, so $c = -51$. The radii are $\\sqrt{25 + 16 - 5} = 6$ and $\\sqrt{9 + 4 + 51} = 8$. Their sum is $14$."
+  },
+  {
+    "qNum": 52,
+    "subject": "MATHS",
+    "chapterEn": "System of Circles",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The length of the common chord of the circles $x^2 + y^2 - 8x - 6y - 11 = 0$ and $x^2 + y^2 - 6x + 8y + 9 = 0$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\sqrt{42}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$7$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{13}{2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\sqrt{46}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Subtracting the equations gives the common chord $x + 7y + 10 = 0$. The first circle has centre $(4, 3)$ and $r^2 = 36$, and its distance from the chord is $\\frac{35}{\\sqrt{50}} = \\frac{7}{\\sqrt{2}}$. The chord length is $2\\sqrt{36 - \\frac{49}{2}} = 2\\sqrt{\\frac{23}{2}} = \\sqrt{46}$."
+  },
+  {
+    "qNum": 53,
+    "subject": "MATHS",
+    "chapterEn": "Parabola",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the length of a focal chord drawn to the parabola $y^2 = 64x$ is $289$ and the angle made by this focal chord with positive X-axis measured in positive direction is an acute angle then the slope of the focal chord is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{2}{5}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{5}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{15}{8}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{8}{15}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "A focal chord inclined at $\\theta$ to the axis has length $4a\\operatorname{cosec}^2\\theta$, with $4a = 64$. So $\\sin^2\\theta = \\frac{64}{289}$ and $\\sin\\theta = \\frac{8}{17}$. For acute $\\theta$, the slope is $\\tan\\theta = \\frac{8}{15}$."
+  },
+  {
+    "qNum": 54,
+    "subject": "MATHS",
+    "chapterEn": "Parabola",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Let a tangent $L_1$ with slope $m$ drawn to the parabola $y^2 = 8x$ be perpendicular to a normal $L_2$ drawn to the parabola $y^2 = 12x$. If $m = 1$ and the point of intersection of $L_1$ and $L_2$ is $(\\alpha, \\beta)$ then $\\alpha + \\beta =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$9$"
+      },
+      {
+        "id": "b",
+        "textEn": "$3$"
+      },
+      {
+        "id": "c",
+        "textEn": "$6$"
+      },
+      {
+        "id": "d",
+        "textEn": "$12$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The tangent to $y^2 = 8x$ with slope $1$ is $y = x + 2$. The normal to $y^2 = 12x$ with slope $-1$ is $y = mx - 2am - am^3 = -x + 6 + 3 = -x + 9$. They meet at $\\left(\\frac{7}{2}, \\frac{11}{2}\\right)$, so $\\alpha + \\beta = 9$."
+  },
+  {
+    "qNum": 55,
+    "subject": "MATHS",
+    "chapterEn": "Ellipse",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the major axis of an ellipse is parallel to X-axis and the ratio of the lengths of its latus rectum and minor axis is $2 : 3$, then the ratio of distances from its centre to its focus and directrix is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$5 : 9$"
+      },
+      {
+        "id": "b",
+        "textEn": "$4 : 5$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3 : 5$"
+      },
+      {
+        "id": "d",
+        "textEn": "$5 : 8$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "$\\frac{2b^2/a}{2b} = \\frac{b}{a} = \\frac{2}{3}$, so $e^2 = 1 - \\frac{4}{9} = \\frac{5}{9}$. The distances from the centre to a focus and to a directrix are $ae$ and $\\frac{a}{e}$, whose ratio is $e^2 = \\frac{5}{9}$, i.e. $5 : 9$."
+  },
+  {
+    "qNum": 56,
+    "subject": "MATHS",
+    "chapterEn": "Ellipse",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "For the ellipse $\\frac{x^2}{36} + \\frac{y^2}{25} = 1$, the straight line $2x + y - 5 = 0$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "a tangent"
+      },
+      {
+        "id": "b",
+        "textEn": "a normal"
+      },
+      {
+        "id": "c",
+        "textEn": "a focal chord"
+      },
+      {
+        "id": "d",
+        "textEn": "a chord not passing through its foci"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "For $y = -2x + 5, c^2 = 25 < a^2 m^2 + b^2 = 144 + 25$, so the line cuts the ellipse and is a chord, not a tangent. The foci are $(\\pm\\sqrt{11}, 0)$, and $2(\\pm\\sqrt{11}) - 5 \\neq 0$, so it does not pass through a focus. Comparing with the normal $\\frac{6x}{\\cos t} - \\frac{5y}{\\sin t} = 11$ would need $\\sec t = \\frac{11}{15}$, which is impossible, so it is not a normal either."
+  },
+  {
+    "qNum": 57,
+    "subject": "MATHS",
+    "chapterEn": "Hyperbola",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Let $\\frac{3}{2}$ be the eccentricity of the conjugate hyperbola of a hyperbola $H$ and one of the foci of $H$ lie on the straight line $x + y - 3 = 0$. If the transverse and conjugate axes of $H$ are along X, Y-axes respectively then the length of the latus rectum of $H$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{4}{\\sqrt{5}}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{8}{\\sqrt{5}}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{10}{3}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{5}{3}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "For conjugate hyperbolas $\\frac{1}{e^2} + \\frac{1}{e'^2} = 1$, so $\\frac{1}{e^2} = 1 - \\frac{4}{9}$ and $e^2 = \\frac{9}{5}$. A focus on the X-axis lying on $x + y = 3$ is $(3, 0)$, so $ae = 3, a = \\sqrt{5}$ and $b^2 = a^2(e^2 - 1) = 4$. The latus rectum is $\\frac{2b^2}{a} = \\frac{8}{\\sqrt{5}}$."
+  },
+  {
+    "qNum": 58,
+    "subject": "MATHS",
+    "chapterEn": "3D Geometry",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the points $(\\alpha, 4, 2), (6, \\beta, -1)$ and $(8, -\\beta, -7)$ are collinear, then $\\alpha + \\beta =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$4$"
+      },
+      {
+        "id": "b",
+        "textEn": "$3$"
+      },
+      {
+        "id": "c",
+        "textEn": "$7$"
+      },
+      {
+        "id": "d",
+        "textEn": "$6$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "From the $z$-coordinates, the vector from the second point to the third, $(2, -2\\beta, -6)$, is twice the vector from the first to the second, $(6 - \\alpha, \\beta - 4, -3)$. So $6 - \\alpha = 1$ and $\\beta - 4 = -\\beta$, giving $\\alpha = 5$ and $\\beta = 2$. Hence $\\alpha + \\beta = 7$."
+  },
+  {
+    "qNum": 59,
+    "subject": "MATHS",
+    "chapterEn": "3D Geometry",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Let $A = (2, 0, 3), B = (0, 1, 4)$ and $C = (5, 6, 0)$ be three points. If $L_1$ and $L_2$ are the lines bisecting the angles between $AB$ and $AC$, then the direction ratios of a line perpendicular to both $L_1$ and $L_2$ are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(3, 1, 2)$"
+      },
+      {
+        "id": "b",
+        "textEn": "$(1, 5, 2)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(3, 1, 5)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$(1, 3, 5)$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Both bisectors lie in the plane of $AB$ and $AC$, so a line perpendicular to both is along the normal to that plane. With $\\overline{AB} = (-2, 1, 1)$ and $\\overline{AC} = (3, 6, -3)$, $\\overline{AB} \\times \\overline{AC} = (-9, -3, -15)$. So the direction ratios are $(3, 1, 5)$."
+  },
+  {
+    "qNum": 60,
+    "subject": "MATHS",
+    "chapterEn": "3D Geometry (Planes)",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The straight line joining the points $(2, -2, 1)$ and $(-2, 1, -1)$ is perpendicular to the plane $\\pi_1$ which passes through the point $(1, 1, 1)$ and the equation of $\\pi_1$ is $ax + by + cz + d = 0$ (G.C.D of $a, b, c, d = 1$). If $(b, c, d)$ are the direction ratios of a perpendicular drawn to the plane $\\pi_2$ which passes through the point $(1, 2, 3)$, then the equation of $\\pi_2$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3x - 2y + 3z - 8 = 0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$3x - 2y + 3z + 8 = 0$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3x + 2y + 3z + 8 = 0$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3x + 2y + 3z - 8 = 0$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The normal of $\\pi_1$ is along $(-4, 3, -2)$, so $\\pi_1$ is $-4x + 3y - 2z + 3 = 0$ (through $(1, 1, 1)$), giving $(b, c, d) = (3, -2, 3)$. Then $\\pi_2$ is $3(x - 1) - 2(y - 2) + 3(z - 3) = 0$. That is $3x - 2y + 3z - 8 = 0$ (the opposite signs give the same plane)."
+  },
+  {
+    "qNum": 61,
+    "subject": "MATHS",
+    "chapterEn": "Limits",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $a$ and $b$ are non-negative real numbers and $\\lim_{x \\to 0} \\frac{e^{ax} - \\cos bx}{1 - \\cos x} = 4$, then $\\lim_{x \\to a} \\frac{\\sin(bx - ab)}{(x - a)} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2$"
+      },
+      {
+        "id": "c",
+        "textEn": "$4$"
+      },
+      {
+        "id": "d",
+        "textEn": "$8$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The numerator is $ax + \\frac{(a^2 + b^2)x^2}{2} + \\dots$ and the denominator is $\\frac{x^2}{2} + \\dots$, so a finite limit needs $a = 0$, and then the limit is $b^2 = 4$, so $b = 2$. The required limit is $\\lim_{x \\to a} \\frac{\\sin b(x - a)}{x - a} = b = 2$."
+  },
+  {
+    "qNum": 62,
+    "subject": "MATHS",
+    "chapterEn": "Continuity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the function $f(x) = \\begin{cases} \\frac{\\sin x - \\tan x}{x^3}, & \\text{if } -\\frac{\\pi}{2} < x < 0 \\\\ a, & \\text{if } x = 0 \\\\ \\frac{\\sin(b - 3)x + \\sin bx}{\\sin x}, & \\text{if } 0 < x < \\frac{\\pi}{2} \\end{cases}$ is continuous in $\\left(-\\frac{\\pi}{2}, \\frac{\\pi}{2}\\right)$, then $a + 2b =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{3}{2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{5}{4}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Since $\\sin x - \\tan x = -\\frac{x^3}{2} + \\dots$, the left limit is $-\\frac{1}{2}$, so $a = -\\frac{1}{2}$. The right limit is $(b - 3) + b = 2b - 3$, and continuity gives $2b - 3 = -\\frac{1}{2}$, so $2b = \\frac{5}{2}$. Hence $a + 2b = 2$."
+  },
+  {
+    "qNum": 63,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $y = \\operatorname{Tan}^{-1}\\left(\\frac{\\sqrt{1 + 9x^2} - 1}{3x}\\right)$ then $\\left(\\frac{dy}{dx}\\right)_{x = \\frac{1}{3}} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{2}{3}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{1}{3}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{3}{4}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1}{2}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Put $3x = \\tan\\theta$; then $\\frac{\\sec\\theta - 1}{\\tan\\theta} = \\tan\\frac{\\theta}{2}$, so $y = \\frac{1}{2}\\operatorname{Tan}^{-1}(3x)$. Then $\\frac{dy}{dx} = \\frac{3}{2(1 + 9x^2)}$, which at $x = \\frac{1}{3}$ is $\\frac{3}{4}$."
+  },
+  {
+    "qNum": 64,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $f(x) = (\\log x)^{\\sin x}, x > e$, then $f'(\\pi) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\log\\pi$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-\\log\\pi$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\log(\\log\\pi)$"
+      },
+      {
+        "id": "d",
+        "textEn": "$-\\log(\\log\\pi)$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Logarithmic differentiation gives $f'(x) = f(x)\\left[\\cos x\\log(\\log x) + \\frac{\\sin x}{x\\log x}\\right]$. At $x = \\pi, \\sin\\pi = 0$ so $f(\\pi) = 1$, and $\\cos\\pi = -1$. Hence $f'(\\pi) = -\\log(\\log\\pi)$."
+  },
+  {
+    "qNum": 65,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $y = \\left(x + \\sqrt{x^2 + 1}\\right)^5$ then $25y =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(x^2 + 1)y_2 - xy_1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$(x^2 + 1)y_2 + xy_1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(x^2 + 1)y_2 - 2xy_1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$(x^2 + 1)y_2 + 2xy_1$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Differentiating, $y_1 = \\frac{5y}{\\sqrt{x^2 + 1}}$, so $(x^2 + 1)y_1^2 = 25y^2$. Differentiating again and dividing by $2y_1$ gives $(x^2 + 1)y_2 + xy_1 = 25y$."
+  },
+  {
+    "qNum": 66,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $y = \\operatorname{Sin}^{-1}\\left(\\frac{1 - \\cos 2x}{1 + \\sin^4 x}\\right)$ then $\\frac{dy}{dx} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{2\\cos 2x}{1 + \\sin^4 x}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{2\\sin 2x}{1 + \\sin^4 x}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{2\\cos 2x}{1 + \\sin^8 x}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{2\\sin 2x}{1 + \\sin^8 x}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Since $1 - \\cos 2x = 2\\sin^2 x$, the argument is $\\frac{2t}{1 + t^2}$ with $t = \\sin^2 x \\le 1$, so $y = 2\\operatorname{Tan}^{-1}(\\sin^2 x)$. Then $\\frac{dy}{dx} = \\frac{2 \\cdot 2\\sin x\\cos x}{1 + \\sin^4 x} = \\frac{2\\sin 2x}{1 + \\sin^4 x}$."
+  },
+  {
+    "qNum": 67,
+    "subject": "MATHS",
+    "chapterEn": "Errors & Approximations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Approximate volume of a cone whose semi vertical angle is $\\operatorname{Tan}^{-1}(3)$ and base radius is $15.001$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(375.025)\\pi$"
+      },
+      {
+        "id": "b",
+        "textEn": "$(325.025)\\pi$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(375.075)\\pi$"
+      },
+      {
+        "id": "d",
+        "textEn": "$(325.075)\\pi$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$\\tan\\alpha = \\frac{r}{h} = 3$, so $h = \\frac{r}{3}$ and $V = \\frac{\\pi r^3}{9}$. At $r = 15, V = 375\\pi$ and $\\frac{dV}{dr} = \\frac{\\pi r^2}{3} = 75\\pi$. With $\\Delta r = 0.001, V \\approx 375\\pi + 0.075\\pi = (375.075)\\pi$."
+  },
+  {
+    "qNum": 68,
+    "subject": "MATHS",
+    "chapterEn": "Tangents & Normals",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the parabola $y^2 = 9x$ cuts the ellipse $\\frac{x^2}{9} + \\frac{y^2}{b} = 1$ orthogonally, then the length of the latus rectum of the given parabola is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$2b$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{b}{2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$b$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{b}{3}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "At a common point the slopes are $\\frac{9}{2y}$ for the parabola and $-\\frac{bx}{9y}$ for the ellipse. Their product is $-\\frac{bx}{2y^2} = -\\frac{bx}{18x} = -\\frac{b}{18}$, which must equal $-1$, so $b = 18$. The latus rectum of the parabola is $9 = \\frac{b}{2}$."
+  },
+  {
+    "qNum": 69,
+    "subject": "MATHS",
+    "chapterEn": "Maxima & Minima (Monotonicity)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $f(x) = x e^{x^2 - 2x - 3}$ is a real valued function, then $f$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "a monotonically decreasing function"
+      },
+      {
+        "id": "b",
+        "textEn": "an increasing function in the interval $(-1, 3)$ and decreasing function in the interval $(-\\infty, -1) \\cup (3, \\infty)$"
+      },
+      {
+        "id": "c",
+        "textEn": "a monotonically increasing function"
+      },
+      {
+        "id": "d",
+        "textEn": "a decreasing function in the interval $(-1, 3)$ and increasing function in the interval $(-\\infty, -1) \\cup (3, \\infty)$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$f'(x) = e^{x^2 - 2x - 3}(1 + 2x^2 - 2x)$. The quadratic $2x^2 - 2x + 1$ has discriminant $4 - 8 < 0$, so it is always positive. Hence $f'(x) > 0$ everywhere and $f$ is monotonically increasing."
+  },
+  {
+    "qNum": 70,
+    "subject": "MATHS",
+    "chapterEn": "Maxima & Minima",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The local minimum value of the function $f(x) = 2x - 3\\operatorname{Tan}^{-1} x$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3\\operatorname{Tan}^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right) - \\sqrt{2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\sqrt{2} - 3\\operatorname{Tan}^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3\\operatorname{Tan}^{-1}(\\sqrt{2}) - \\frac{1}{\\sqrt{2}}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1}{\\sqrt{2}} - 3\\operatorname{Tan}^{-1}(\\sqrt{2})$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$f'(x) = 2 - \\frac{3}{1 + x^2} = 0$ gives $x = \\pm\\frac{1}{\\sqrt{2}}$, and $f''(x) = \\frac{6x}{(1 + x^2)^2}$ is positive at $x = \\frac{1}{\\sqrt{2}}$. So the local minimum value is $f\\left(\\frac{1}{\\sqrt{2}}\\right) = \\sqrt{2} - 3\\operatorname{Tan}^{-1}\\left(\\frac{1}{\\sqrt{2}}\\right)$."
+  },
+  {
+    "qNum": 71,
+    "subject": "MATHS",
+    "chapterEn": "Mean Value Theorems",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $f(x) = x^3 - 10x^2 + 31x - 30$ is a real valued function, then the number of values of $c$ as stated in Rolle's theorem, that lie in the interval $(2, 5)$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$f(x) = (x - 2)(x - 3)(x - 5)$, so $f(2) = f(5) = 0$. $f'(x) = 3x^2 - 20x + 31 = 0$ gives $x = \\frac{10 \\pm \\sqrt{7}}{3}$, about $2.45$ and $4.22$. Both lie in $(2, 5)$, so there are $2$ values of $c$."
+  },
+  {
+    "qNum": 72,
+    "subject": "MATHS",
+    "chapterEn": "Indefinite Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "$\\int \\frac{\\tan 2x}{\\cos^4 x} \\, dx =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\tan^2 x - \\log(1 - \\tan^2 x)^2 + c$"
+      },
+      {
+        "id": "b",
+        "textEn": "$-\\tan^2 x - \\log(1 - \\tan^2 x)^2 + c$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-\\tan^2 x + \\log(1 - \\tan^2 x) + c$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\tan^2 x + \\log(1 - \\tan^2 x) + c$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "With $t = \\tan x$, $\\frac{dx}{\\cos^4 x} = (1 + t^2)\\,dt$ and $\\tan 2x = \\frac{2t}{1 - t^2}$, so the integral is $\\int \\frac{2t(1 + t^2)}{1 - t^2}\\,dt$. Putting $u = t^2$, this is $\\int \\frac{1 + u}{1 - u}\\,du = \\int \\left(-1 + \\frac{2}{1 - u}\\right)du = -u - 2\\log|1 - u|$. So the integral is $-\\tan^2 x - \\log(1 - \\tan^2 x)^2 + c$."
+  },
+  {
+    "qNum": 73,
+    "subject": "MATHS",
+    "chapterEn": "Indefinite Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\int \\frac{e^x + 3}{\\sqrt{e^x + 4}} \\, dx = 2\\sqrt{e^x + 4} + \\frac{3}{2}\\log\\left|\\frac{f(x) - 2}{f(x) + 2}\\right| + c$ and $f(0) = \\sqrt{5}$, then $f(\\log_e 5) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\sqrt{5}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\sqrt{7}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Put $t = \\sqrt{e^x + 4}$, so $dx = \\frac{2t\\,dt}{t^2 - 4}$ and the integral becomes $\\int \\frac{2(t^2 - 1)}{t^2 - 4}\\,dt = 2t + \\frac{3}{2}\\log\\left|\\frac{t - 2}{t + 2}\\right| + c$. So $f(x) = \\sqrt{e^x + 4}$, consistent with $f(0) = \\sqrt{5}$. Then $f(\\log_e 5) = \\sqrt{9} = 3$."
+  },
+  {
+    "qNum": 74,
+    "subject": "MATHS",
+    "chapterEn": "Indefinite Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $\\int \\frac{2^x}{x}(1 + (\\log 2)\\log x^x)\\,dx = f(x) + c$ and $f(1) = 0$ then $f(e) =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2^e$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{2^e}{e}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2^{e - 1}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Since $\\log x^x = x\\log x$, the integrand is $\\frac{2^x}{x} + 2^x\\log 2\\log x$, which is the derivative of $2^x\\log x$. So $f(x) = 2^x\\log x + C$, and $f(1) = 0$ gives $C = 0$. Hence $f(e) = 2^e$."
+  },
+  {
+    "qNum": 75,
+    "subject": "MATHS",
+    "chapterEn": "Indefinite Integration",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "$\\int \\frac{dx}{10\\cos^2 x + \\cos 2x + 5} =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{1}{4}\\operatorname{Tan}^{-1}\\left(\\frac{\\tan x}{2}\\right) + c$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{1}{8}\\operatorname{Tan}^{-1}\\left(\\frac{\\tan x}{2}\\right) + c$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{1}{4}\\operatorname{Tan}^{-1}\\left(\\frac{\\tan x}{5}\\right) + c$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1}{8}\\operatorname{Tan}^{-1}\\left(\\frac{\\tan x}{5}\\right) + c$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The denominator is $12\\cos^2 x + 4$. Dividing by $\\cos^2 x$ and putting $t = \\tan x$, the integral is $\\int \\frac{dt}{12 + 4(1 + t^2)} = \\frac{1}{4}\\int \\frac{dt}{4 + t^2}$. This equals $\\frac{1}{8}\\operatorname{Tan}^{-1}\\left(\\frac{\\tan x}{2}\\right) + c$."
+  },
+  {
+    "qNum": 76,
+    "subject": "MATHS",
+    "chapterEn": "Definite Integration",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $[x]$ denotes the greatest integer function, then $\\int_0^5 [x - 2]\\,dx =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "$[x - 2] = [x] - 2$, so the integral is $\\int_0^5 [x]\\,dx - 10$. The first part is $0 + 1 + 2 + 3 + 4 = 10$, so the value is $0$."
+  },
+  {
+    "qNum": 77,
+    "subject": "MATHS",
+    "chapterEn": "Definite Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "$\\int_0^2 x^3(4 - x^2)^{\\frac{5}{2}}\\,dx =$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{256}{63}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{2048}{63}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{512}{63}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1024}{63}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Put $x = 2\\sin\\theta$; the integral becomes $\\int_0^{\\pi/2} 8\\sin^3\\theta \\cdot 32\\cos^5\\theta \\cdot 2\\cos\\theta\\,d\\theta = 512\\int_0^{\\pi/2} \\sin^3\\theta\\cos^6\\theta\\,d\\theta$. By the reduction formula, $\\int_0^{\\pi/2} \\sin^3\\theta\\cos^6\\theta\\,d\\theta = \\frac{2 \\cdot 5 \\cdot 3 \\cdot 1}{9 \\cdot 7 \\cdot 5 \\cdot 3 \\cdot 1} = \\frac{2}{63}$. So the value is $\\frac{1024}{63}$."
+  },
+  {
+    "qNum": 78,
+    "subject": "MATHS",
+    "chapterEn": "Areas under Curves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Area of the region bounded by the curves $y = 2^x, y^2 = 4x$ and the lines $x = \\frac{1}{2}, x = 1$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{2 - \\sqrt{2}}{\\log 2} - \\frac{4 - \\sqrt{2}}{3}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{4 - \\sqrt{2}}{3} - \\frac{2 - \\sqrt{2}}{\\log 2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{4 + \\sqrt{2}}{3} - \\frac{2 - \\sqrt{2}}{\\log 2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{2 - \\sqrt{2}}{\\log 2} - \\frac{4 + \\sqrt{2}}{3}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The curves $y = 2\\sqrt{x}$ and $y = 2^x$ meet at $x = \\frac{1}{2}$ and $x = 1$, and $2\\sqrt{x}$ is above in between. The area is $\\int_{1/2}^1 (2\\sqrt{x} - 2^x)\\,dx = \\frac{4}{3}\\left(1 - \\frac{1}{2\\sqrt{2}}\\right) - \\frac{2 - \\sqrt{2}}{\\log 2}$. Since $\\frac{4}{3}\\left(1 - \\frac{\\sqrt{2}}{4}\\right) = \\frac{4 - \\sqrt{2}}{3}$, this is option b."
+  },
+  {
+    "qNum": 79,
+    "subject": "MATHS",
+    "chapterEn": "Differential Equations",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The differential equation corresponding to the family of curves $y = \\log_e(ax + 3)$, where $a$ is an arbitrary constant is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$x\\frac{dy}{dx} + 3e^{-x} = 1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$x\\frac{dy}{dx} + 3e^y = 1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$x\\frac{dy}{dx} + 3e^{-y} = 1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$x\\frac{dy}{dx} + 3e^x = 1$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$e^y = ax + 3$, so $a = \\frac{e^y - 3}{x}$. Differentiating, $e^y\\frac{dy}{dx} = a = \\frac{e^y - 3}{x}$, so $x\\frac{dy}{dx} = 1 - 3e^{-y}$. That is $x\\frac{dy}{dx} + 3e^{-y} = 1$."
+  },
+  {
+    "qNum": 80,
+    "subject": "MATHS",
+    "chapterEn": "Differential Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The general solution of the differential equation $x^3 dx - xy^2 dy + y^3 dx = 0$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$y^3 = 3x^4 + cx$"
+      },
+      {
+        "id": "b",
+        "textEn": "$y^3 = x^3\\log|x| + c$"
+      },
+      {
+        "id": "c",
+        "textEn": "$e^{\\left(\\frac{y^3}{x^3}\\right)} = cx^3$"
+      },
+      {
+        "id": "d",
+        "textEn": "$y^3 = \\log(cx)^3$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The equation is $\\frac{dy}{dx} = \\frac{x^3 + y^3}{xy^2}$, which is homogeneous; put $y = vx$. Then $v + x\\frac{dv}{dx} = \\frac{1}{v^2} + v$, so $v^2\\,dv = \\frac{dx}{x}$ and $\\frac{v^3}{3} = \\log x + k$. Hence $\\frac{y^3}{x^3} = 3\\log x + 3k$, i.e. $e^{\\left(\\frac{y^3}{x^3}\\right)} = cx^3$."
+  },
+  {
+    "qNum": 81,
+    "subject": "PHYSICS",
+    "chapterEn": "Physical World",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The correct statement regarding fundamental forces in nature is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Electromagnetic force acts over large distances"
+      },
+      {
+        "id": "b",
+        "textEn": "Electromagnetic force needs an intervening medium"
+      },
+      {
+        "id": "c",
+        "textEn": "Strong nuclear force is a repulsive force"
+      },
+      {
+        "id": "d",
+        "textEn": "Strong nuclear force is a long-range force"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The electromagnetic force follows an inverse square law, so it acts over large distances, and it does not need any medium (it acts even through vacuum). The strong nuclear force is mainly attractive and is a very short-range force, acting only over nuclear distances of a few fermi."
+  },
+  {
+    "qNum": 82,
+    "subject": "PHYSICS",
+    "chapterEn": "Units & Measurements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If mass $M$, pressure $P$ and velocity $V$ are taken as fundamental quantities, then the dimensional formula of surface tension is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$[M^{\\frac{2}{3}} P^{\\frac{2}{3}} V^{\\frac{1}{3}}]$"
+      },
+      {
+        "id": "b",
+        "textEn": "$[M^{\\frac{1}{3}} P^{\\frac{1}{3}} V^{\\frac{2}{3}}]$"
+      },
+      {
+        "id": "c",
+        "textEn": "$[M^{\\frac{1}{3}} P^{\\frac{2}{3}} V^{\\frac{2}{3}}]$"
+      },
+      {
+        "id": "d",
+        "textEn": "$[M^{\\frac{2}{3}} P^{\\frac{1}{3}} V^{\\frac{2}{3}}]$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Surface tension has dimensions $[\\text{MT}^{-2}]$; write it as $M^a P^b V^c$ with $P = [\\text{ML}^{-1}\\text{T}^{-2}]$ and $V = [\\text{LT}^{-1}]$. Matching powers gives $a + b = 1, -b + c = 0$ and $-2b - c = -2$. So $b = c = \\frac{2}{3}$ and $a = \\frac{1}{3}$."
+  },
+  {
+    "qNum": 83,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "For a body thrown vertically upwards from the ground, if the time interval between the two instances when the body is at a height of $60\\text{ m}$ is $4\\text{ s}$, then the maximum height reached by the body is (Acceleration due to gravity $= 10\\text{ m s}^{-2}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$150\\text{ m}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$90\\text{ m}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$120\\text{ m}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$80\\text{ m}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The two times satisfy $t_1 + t_2 = \\frac{2u}{g}$ and $t_1 t_2 = \\frac{2h}{g} = 12$. Then $(t_2 - t_1)^2 = \\frac{u^2}{25} - 48 = 16$, so $u = 40\\text{ m s}^{-1}$. The maximum height is $\\frac{u^2}{2g} = 80\\text{ m}$."
+  },
+  {
+    "qNum": 84,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Plane",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A stone of mass $10\\text{ g}$ is attached to a string of length $80\\text{ cm}$ and is rotated in a horizontal circle at height of '$h$' from the ground with a centripetal acceleration of $125\\text{ m s}^{-2}$. At a moment the string breaks and the stone strikes the ground at a horizontal distance of $10\\text{ m}$. Then the value of '$h$' is (Acceleration due to gravity $= 10\\text{ m s}^{-2}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$10\\text{ m}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$5\\text{ m}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$15\\text{ m}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$20\\text{ m}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$v^2 = ar = 125 \\times 0.8 = 100$, so the stone leaves horizontally at $v = 10\\text{ m s}^{-1}$. Covering $10\\text{ m}$ takes $1\\text{ s}$. So $h = \\frac{1}{2}gt^2 = 5\\text{ m}$."
+  },
+  {
+    "qNum": 85,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A block slides down a rough inclined plane with a constant velocity $9.8\\text{ m s}^{-1}$. The coefficient of kinetic friction between the block and the surface is $\\frac{1}{\\sqrt{3}}$. If the block is pushed up along the inclined plane from bottom of the plane with a velocity $9.8\\text{ m s}^{-1}$, then the distance travelled by the block before coming to rest is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$9.80\\text{ m}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2.45\\text{ m}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$14.75\\text{ m}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4.90\\text{ m}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Sliding down at constant velocity means $\\tan\\theta = \\mu = \\frac{1}{\\sqrt{3}}$, so $\\theta = 30^\\circ$. Going up, the retardation is $g(\\sin\\theta + \\mu\\cos\\theta) = g\\left(\\frac{1}{2} + \\frac{1}{2}\\right) = g$. The distance is $\\frac{v^2}{2g} = \\frac{9.8^2}{19.6} = 4.9\\text{ m}$."
+  },
+  {
+    "qNum": 86,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy & Power",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The force acting on a particle in x-direction is $(3 + 2x)\\text{ N}$, where '$x$' is displacement of the particle in metre. The work to be done in displacing the particle from $x = 1.5\\text{ m}$ to $x = 3.5\\text{ m}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$24\\text{ J}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$32\\text{ J}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$16\\text{ J}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$8\\text{ J}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$W = \\int_{1.5}^{3.5} (3 + 2x)\\,dx = [3x + x^2]_{1.5}^{3.5}$. This is $3 \\times 2 + (12.25 - 2.25) = 16\\text{ J}$."
+  },
+  {
+    "qNum": 87,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy & Power (Collisions)",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A ball of mass $5\\text{ kg}$ moving with a kinetic energy of $90\\text{ J}$ collides head-on with another ball of mass $4\\text{ kg}$ at rest. If the relative velocity of separation between the two balls after collision is $3\\text{ m s}^{-1}$, then the loss of kinetic energy due to the collision is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$30\\text{ J}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$60\\text{ J}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$90\\text{ J}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$45\\text{ J}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The initial speed is $\\sqrt{\\frac{2 \\times 90}{5}} = 6\\text{ m s}^{-1}$, so the momentum is $30$. With $5v_1 + 4v_2 = 30$ and $v_2 - v_1 = 3$, $v_1 = 2$ and $v_2 = 5\\text{ m s}^{-1}$. The final kinetic energy is $10 + 50 = 60\\text{ J}$, so the loss is $30\\text{ J}$."
+  },
+  {
+    "qNum": 88,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles & Rotational Motion",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Four particles P, Q, R and S of masses $m, m, m$ and $2m$ respectively are kept at the four corners of a square of side $\\sqrt{2}\\text{ m}$. The distance of centre of mass of the system of particles from the particle S is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1.2\\text{ m}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$0.8\\text{ m}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$0.6\\text{ m}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$0.4\\text{ m}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Take S at the origin and the square along the axes; the other three corners are $(\\sqrt{2}, 0), (\\sqrt{2}, \\sqrt{2})$ and $(0, \\sqrt{2})$, each with mass $m$. The centre of mass is $\\frac{m(2\\sqrt{2}, 2\\sqrt{2})}{5m} = \\left(\\frac{2\\sqrt{2}}{5}, \\frac{2\\sqrt{2}}{5}\\right)$. Its distance from S is $\\frac{2\\sqrt{2}}{5} \\times \\sqrt{2} = 0.8\\text{ m}$."
+  },
+  {
+    "qNum": 89,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles & Rotational Motion",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A wire of length $L$ and mass $100\\text{ g}$ is bent in the form of a circular ring. If the moment of inertia of the ring about its diameter is $98 \\times 10^{-5}\\text{ kg m}^2$, then the value of $L$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$176\\text{ cm}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$88\\text{ cm}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$44\\text{ cm}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$22\\text{ cm}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "About a diameter, $I = \\frac{MR^2}{2}$, so $\\frac{0.1 R^2}{2} = 98 \\times 10^{-5}$ and $R^2 = 1.96 \\times 10^{-2}$, i.e. $R = 0.14\\text{ m}$. Then $L = 2\\pi R = 2 \\times \\frac{22}{7} \\times 0.14 = 0.88\\text{ m} = 88\\text{ cm}$."
+  },
+  {
+    "qNum": 90,
+    "subject": "PHYSICS",
+    "chapterEn": "Oscillations",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two particles A and B are executing simple harmonic motion with amplitudes $10\\text{ cm}$ and $20\\text{ cm}$ respectively. If the time periods of two particles A and B are $8\\text{ s}$ and $12\\text{ s}$ respectively, then the ratio of the times taken by the particles A and B to complete $\\frac{1}{8}^{\\text{th}}$ oscillation starting from their extreme positions is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1 : 2$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1 : 1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3 : 4$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2 : 3$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "One eighth of an oscillation takes $\\frac{T}{8}$, independent of the amplitude. So the times are $1\\text{ s}$ and $1.5\\text{ s}$, in the ratio $8 : 12 = 2 : 3$."
+  },
+  {
+    "qNum": 91,
+    "subject": "PHYSICS",
+    "chapterEn": "Gravitation",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The energy required to project a body of mass $2\\text{ kg}$ so that it escapes from the gravitational influence of the earth is (Acceleration due to gravity on the surface of the earth $= 10\\text{ m s}^{-2}$ and the radius of the earth $= 6400\\text{ km}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$96 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$32 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$128 \\times 10^6\\text{ J}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$64 \\times 10^6\\text{ J}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The energy needed equals the magnitude of the gravitational potential energy at the surface, $\\frac{GMm}{R} = mgR$. This is $2 \\times 10 \\times 6.4 \\times 10^6 = 128 \\times 10^6\\text{ J}$."
+  },
+  {
+    "qNum": 92,
+    "subject": "PHYSICS",
+    "chapterEn": "Mechanical Properties of Solids",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When a load is attached at the midpoint of a steel bar A of length $80\\text{ cm}$, breadth $2.5\\text{ cm}$ and thickness $2\\text{ mm}$, it sags by $1.2\\text{ mm}$. If the same load is attached at the midpoint of another steel bar B of length $120\\text{ cm}$, breadth $3\\text{ cm}$ and thickness $3\\text{ mm}$, the bar B sags by (In both the cases, the bars are supported at the two ends)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0.18\\text{ cm}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$0.10\\text{ cm}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$0.12\\text{ cm}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$0.15\\text{ cm}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The sag of a beam supported at the ends is $\\delta = \\frac{WL^3}{4Ybd^3}$. So $\\frac{\\delta_B}{\\delta_A} = \\left(\\frac{120}{80}\\right)^3 \\times \\frac{2.5}{3} \\times \\left(\\frac{2}{3}\\right)^3 = 1 \\times \\frac{5}{6}$. Hence $\\delta_B = 1.2 \\times \\frac{5}{6} = 1.0\\text{ mm} = 0.10\\text{ cm}$."
+  },
+  {
+    "qNum": 93,
+    "subject": "PHYSICS",
+    "chapterEn": "Mechanical Properties of Fluids",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the apparent weight of a cube of mass $400\\text{ g}$ immersed in water is $3.36\\text{ N}$, then the density of the material of the cube (in $\\text{kg m}^{-3}$) is (Acceleration due to gravity $= 10\\text{ m s}^{-2}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$8350$"
+      },
+      {
+        "id": "b",
+        "textEn": "$9250$"
+      },
+      {
+        "id": "c",
+        "textEn": "$7500$"
+      },
+      {
+        "id": "d",
+        "textEn": "$6250$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The true weight is $4\\text{ N}$, so the buoyant force is $4 - 3.36 = 0.64\\text{ N}$ and the volume is $\\frac{0.64}{1000 \\times 10} = 6.4 \\times 10^{-5}\\text{ m}^3$. The density is $\\frac{0.4}{6.4 \\times 10^{-5}} = 6250\\text{ kg m}^{-3}$."
+  },
+  {
+    "qNum": 94,
+    "subject": "PHYSICS",
+    "chapterEn": "Mechanical Properties of Fluids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A liquid of density $800\\text{ kg m}^{-3}$ rises $4\\text{ cm}$ in a capillary tube of inner radius $0.2\\text{ mm}$. The capillary tube is dipped vertically in the liquid and the angle of contact between the capillary tube and the liquid is $0^\\circ$. The excess pressure inside the spherical drop of diameter $2\\text{ cm}$ of the same liquid is (Acceleration due to gravity $= 10\\text{ m s}^{-2}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$9.6\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$12.8\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$6.4\\text{ N m}^{-2}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$3.2\\text{ N m}^{-2}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "From capillary rise, $T = \\frac{hr\\rho g}{2} = \\frac{0.04 \\times 2 \\times 10^{-4} \\times 800 \\times 10}{2} = 0.032\\text{ N m}^{-1}$. For a drop of radius $0.01\\text{ m}$, the excess pressure is $\\frac{2T}{R} = \\frac{0.064}{0.01} = 6.4\\text{ N m}^{-2}$."
+  },
+  {
+    "qNum": 95,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermal Properties of Matter",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the numerical value of the temperature of a body on Fahrenheit scale is $80$ more than its numerical value on Celsius scale, then the temperature of the body is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$120^\\circ\\text{F}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$120^\\circ\\text{C}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$60^\\circ\\text{F}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$60^\\circ\\text{C}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "With $F = \\frac{9C}{5} + 32$ and $F = C + 80$, we get $\\frac{4C}{5} = 48$, so $C = 60$. The temperature is $60^\\circ\\text{C}$ (which is $140^\\circ\\text{F}$)."
+  },
+  {
+    "qNum": 96,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermal Properties of Matter",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If $t_1$ is time taken for a body to cool from temperature of $80^\\circ\\text{C}$ to $75^\\circ\\text{C}$ and $t_2$ is time taken to cool from $75^\\circ\\text{C}$ to $70^\\circ\\text{C}$, then $t_1 : t_2 =$ (Temperature of surroundings $= 30^\\circ\\text{C}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$19 : 21$"
+      },
+      {
+        "id": "b",
+        "textEn": "$17 : 19$"
+      },
+      {
+        "id": "c",
+        "textEn": "$7 : 9$"
+      },
+      {
+        "id": "d",
+        "textEn": "$9 : 11$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "By Newton's law of cooling (average form), the time for a fixed drop is inversely proportional to the average excess temperature. The excess temperatures are $77.5 - 30 = 47.5$ and $72.5 - 30 = 42.5$. So $t_1 : t_2 = 42.5 : 47.5 = 17 : 19$."
+  },
+  {
+    "qNum": 97,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermodynamics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When $70\\text{ J}$ of heat is supplied to a rigid diatomic gas at a constant pressure $P$, the change in the volume of the gas is $\\Delta V$. If the same amount of heat is supplied to a monoatomic gas at the same constant pressure $P$, then the change in volume of the monoatomic gas is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1.4\\Delta V$"
+      },
+      {
+        "id": "b",
+        "textEn": "$0.7\\Delta V$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2.1\\Delta V$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2.8\\Delta V$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "At constant pressure $P\\Delta V = nR\\Delta T = \\frac{R}{C_p} Q$. For the diatomic gas this is $\\frac{2}{7} Q$ and for the monoatomic gas $\\frac{2}{5} Q$. So the new change in volume is $\\frac{7}{5}\\Delta V = 1.4\\Delta V$."
+  },
+  {
+    "qNum": 98,
+    "subject": "PHYSICS",
+    "chapterEn": "Kinetic Theory of Gases",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The ratio of rms speeds of helium gas molecules at a temperature of $127^\\circ\\text{C}$ and oxygen gas molecules at a temperature of $527^\\circ\\text{C}$ is (Molar masses of helium and oxygen gases are $4$ and $32$ respectively)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\sqrt{2} : 1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$4 : 1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2 : 1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\sqrt{8} : 1$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$v_{\\text{rms}} \\propto \\sqrt{\\frac{T}{M}}$. For helium $\\frac{400}{4} = 100$ and for oxygen $\\frac{800}{32} = 25$. The ratio is $\\sqrt{\\frac{100}{25}} = 2$, i.e. $2 : 1$."
+  },
+  {
+    "qNum": 99,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A wire of length $1.2\\text{ m}$ is subjected to a tension of $240\\text{ N}$. If the frequencies of two successive modes of vibration of the wire are $200\\text{ Hz}$ and $250\\text{ Hz}$, then the mass of the wire is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$10\\text{ g}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$20\\text{ g}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$30\\text{ g}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$40\\text{ g}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Successive harmonics differ by the fundamental, so $f_1 = 50\\text{ Hz} = \\frac{1}{2L}\\sqrt{\\frac{T}{\\mu}}$. Then $\\sqrt{\\frac{240}{\\mu}} = 120$, so $\\mu = \\frac{1}{60}\\text{ kg m}^{-1}$. The mass is $\\frac{1.2}{60} = 0.02\\text{ kg} = 20\\text{ g}$."
+  },
+  {
+    "qNum": 100,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves (Doppler Effect)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two observers A and B are moving towards a stationary source of sound with speeds $0.8V_o$ and $0.6V_o$ respectively, where $V_o$ is the speed of sound in air. The ratio of the frequencies of the sound heard by the observers A and B is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$4 : 3$"
+      },
+      {
+        "id": "b",
+        "textEn": "$9 : 8$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1 : 1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2 : 3$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "For an observer approaching a stationary source, $f' = f\\left(1 + \\frac{v}{V_o}\\right)$. So the frequencies are $1.8f$ and $1.6f$, in the ratio $9 : 8$."
+  },
+  {
+    "qNum": 101,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two plane mirrors A and B are placed parallel to each other with a separation of $2\\text{ m}$ between them. If an object is placed in between the two mirrors at a distance of $60\\text{ cm}$ from the mirror B, then the distance of the second nearest image seen in mirror B from mirror A is (The reflecting surfaces of the two mirrors face each other)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3.4\\text{ m}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$5.4\\text{ m}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2.6\\text{ m}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$4.6\\text{ m}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The object is $140\\text{ cm}$ from A. The nearest image in B is $60\\text{ cm}$ behind B. The next image in B is the reflection of A's first image, which is $140 + 200 = 340\\text{ cm}$ from B, so it lies $340\\text{ cm}$ behind B, i.e. $340 + 200 = 540\\text{ cm} = 5.4\\text{ m}$ from A."
+  },
+  {
+    "qNum": 102,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics (Optical Instruments)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the length of a compound microscope is $100\\text{ cm}$ and the focal length of its objective is $5\\text{ cm}$, then the difference between the magnifications of the microscope when the final image forms at infinity and at near point is (Least distance of distinct vision $= 25\\text{ cm}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$24$"
+      },
+      {
+        "id": "b",
+        "textEn": "$15$"
+      },
+      {
+        "id": "c",
+        "textEn": "$12$"
+      },
+      {
+        "id": "d",
+        "textEn": "$20$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Using the standard approximations, $M_\\infty = \\frac{L}{f_o} \\cdot \\frac{D}{f_e}$ and $M_D = \\frac{L}{f_o}\\left(1 + \\frac{D}{f_e}\\right)$. Their difference is $\\frac{L}{f_o} = \\frac{100}{5} = 20$."
+  },
+  {
+    "qNum": 103,
+    "subject": "PHYSICS",
+    "chapterEn": "Wave Optics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In Young's double slit experiment, if the distance between the first dark fringe and the second bright fringe on the same side of the central maximum is $1.5\\text{ mm}$, then the distance between first dark fringe on one side and the second bright fringe on the other side of the central maximum is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$2.5\\text{ mm}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1.5\\text{ mm}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$3.0\\text{ mm}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2.0\\text{ mm}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The first dark fringe is at $0.5\\beta$ and the second bright fringe at $2\\beta$, so $1.5\\beta = 1.5\\text{ mm}$ and $\\beta = 1\\text{ mm}$. On opposite sides the distance is $0.5\\beta + 2\\beta = 2.5\\text{ mm}$."
+  },
+  {
+    "qNum": 104,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges & Fields",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Two metallic spherical shells A and B of radii $3\\text{ cm}$ and $4\\text{ cm}$ are given electric charges $20\\ \\mu\\text{C}$ and $40\\ \\mu\\text{C}$ respectively. If the shells are arranged concentrically, then the ratio of the surface charge densities on the outer surfaces of the shells A and B is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$4 : 27$"
+      },
+      {
+        "id": "b",
+        "textEn": "$4 : 3$"
+      },
+      {
+        "id": "c",
+        "textEn": "$16 : 9$"
+      },
+      {
+        "id": "d",
+        "textEn": "$16 : 27$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The inner shell A keeps $20\\ \\mu\\text{C}$ on its outer surface; it induces $-20\\ \\mu\\text{C}$ on the inner surface of B, so B's outer surface carries $40 + 20 = 60\\ \\mu\\text{C}$. The ratio of surface densities is $\\frac{20/(4\\pi \\cdot 9)}{60/(4\\pi \\cdot 16)} = \\frac{20 \\times 16}{9 \\times 60} = \\frac{16}{27}$."
+  },
+  {
+    "qNum": 105,
+    "subject": "PHYSICS",
+    "chapterEn": "Electrostatic Potential & Capacitance",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The ratio of the energies stored in capacitors A, B and C when connected in parallel to a dc supply is $1 : 2 : 3$. When they are connected in series to the same dc supply, if the energy stored in capacitor C is $75\\text{ mJ}$, then the energy stored in capacitor A is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$150\\text{ mJ}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$25\\text{ mJ}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$225\\text{ mJ}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$75\\text{ mJ}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "In parallel, $U = \\frac{1}{2}CV^2 \\propto C$, so the capacitances are in the ratio $1 : 2 : 3$. In series the charge is common and $U = \\frac{Q^2}{2C} \\propto \\frac{1}{C}$. So $U_A = 3 U_C = 225\\text{ mJ}$."
+  },
+  {
+    "qNum": 106,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The potential difference between the ends of a wire at all temperatures is constant and is $240\\text{ V}$. When the temperature of the wire is increased from $0^\\circ\\text{C}$ to $1000^\\circ\\text{C}$, its resistance increases by $25\\ \\Omega$. If the temperature coefficient of resistance of the material of the wire is $1.25 \\times 10^{-4}\\ ^\\circ\\text{C}^{-1}$, then the current through the wire at $0^\\circ\\text{C}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0.6\\text{ A}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$1.2\\text{ A}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1.8\\text{ A}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2.4\\text{ A}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The increase is $R_0\\alpha\\Delta T = R_0 \\times 1.25 \\times 10^{-4} \\times 1000 = 0.125 R_0 = 25\\ \\Omega$, so $R_0 = 200\\ \\Omega$. The current at $0^\\circ\\text{C}$ is $\\frac{240}{200} = 1.2\\text{ A}$."
+  },
+  {
+    "qNum": 107,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When two resistors are connected in the two gaps of a meter bridge, the balancing point is obtained at $25\\text{ cm}$ from the left end of the bridge wire. When a $48\\ \\Omega$ resistor is connected in series to the smaller of the two resistors, the balancing point is obtained at $75\\text{ cm}$ from the left end of the bridge wire. Then the initial values of the resistors connected in the left and right gaps of the bridge are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$18\\ \\Omega, 54\\ \\Omega$"
+      },
+      {
+        "id": "b",
+        "textEn": "$6\\ \\Omega, 18\\ \\Omega$"
+      },
+      {
+        "id": "c",
+        "textEn": "$12\\ \\Omega, 36\\ \\Omega$"
+      },
+      {
+        "id": "d",
+        "textEn": "$24\\ \\Omega, 72\\ \\Omega$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Initially $\\frac{P}{Q} = \\frac{25}{75} = \\frac{1}{3}$, so the left resistor $P$ is smaller. After adding $48\\ \\Omega$ to it, $\\frac{P + 48}{Q} = \\frac{75}{25} = 3$, so $P + 48 = 9P$. Hence $P = 6\\ \\Omega$ and $Q = 18\\ \\Omega$."
+  },
+  {
+    "qNum": 108,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges & Magnetism",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When a $15\\ \\Omega$ resistor is connected in parallel to a galvanometer, its deflection becomes one-fourth. Then the resistance of the galvanometer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$45\\ \\Omega$"
+      },
+      {
+        "id": "b",
+        "textEn": "$60\\ \\Omega$"
+      },
+      {
+        "id": "c",
+        "textEn": "$15\\ \\Omega$"
+      },
+      {
+        "id": "d",
+        "textEn": "$30\\ \\Omega$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "With a shunt $S$, the galvanometer current is $\\frac{IS}{G + S} = \\frac{I}{4}$. So $G + S = 4S$ and $G = 3S = 45\\ \\Omega$."
+  },
+  {
+    "qNum": 109,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges & Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A circular coil of radius $10\\text{ cm}$ is carrying a current. From the centre of the coil, the distance of a point on its axis where $\\frac{dB}{dx}$ becomes maximum is ($\\frac{dB}{dx}$ is the change in magnetic field with distance $x$ from the centre of the coil)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$40\\text{ cm}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$20\\text{ cm}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$10\\text{ cm}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$5\\text{ cm}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "On the axis $B \\propto (R^2 + x^2)^{-3/2}$. The magnitude of $\\frac{dB}{dx}$ is greatest where $\\frac{d^2 B}{dx^2} = 0$, which gives $4x^2 = R^2$. So $x = \\frac{R}{2} = 5\\text{ cm}$."
+  },
+  {
+    "qNum": 110,
+    "subject": "PHYSICS",
+    "chapterEn": "Magnetism & Matter",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A magnetic dipole is suspended in a region where two uniform magnetic fields are inclined at $75^\\circ$ with each other. In stable equilibrium, if the dipole makes an angle of $30^\\circ$ with the direction of one field of $10\\sqrt{2}\\text{ mT}$, then the value of the second magnetic field is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$20\\sqrt{2}\\text{ mT}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$10\\sqrt{2}\\text{ mT}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$10\\text{ mT}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$20\\text{ mT}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "In equilibrium the torques of the two fields cancel, and the dipole makes $30^\\circ$ with the first field and $45^\\circ$ with the second. So $B_1\\sin 30^\\circ = B_2\\sin 45^\\circ$, i.e. $10\\sqrt{2} \\times \\frac{1}{2} = \\frac{B_2}{\\sqrt{2}}$. Hence $B_2 = 10\\text{ mT}$."
+  },
+  {
+    "qNum": 111,
+    "subject": "PHYSICS",
+    "chapterEn": "Electromagnetic Induction",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In the given figure, the directions of induced current in a square loop as it enters and leaves a uniform magnetic field respectively are\n[Diagram: A square wire loop moving to the right into a rectangular region of uniform magnetic field directed into the page (represented by crosses 'x').]",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Counter clockwise, Clockwise"
+      },
+      {
+        "id": "b",
+        "textEn": "Clockwise, Counter clockwise"
+      },
+      {
+        "id": "c",
+        "textEn": "Counter clockwise, Counter clockwise"
+      },
+      {
+        "id": "d",
+        "textEn": "Clockwise, Clockwise"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "In the figure the field is directed into the page. As the loop enters, the inward flux increases, so by Lenz's law the induced current creates an outward field and flows counter clockwise. As it leaves, the inward flux decreases, so the induced current flows clockwise."
+  },
+  {
+    "qNum": 112,
+    "subject": "PHYSICS",
+    "chapterEn": "Alternating Current",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "For an LCR series circuit at resonance, the incorrect statement is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Power factor becomes one"
+      },
+      {
+        "id": "b",
+        "textEn": "The phase angle between voltages across resistor and source is $90^\\circ$"
+      },
+      {
+        "id": "c",
+        "textEn": "Power dissipation is maximum"
+      },
+      {
+        "id": "d",
+        "textEn": "Impedance is minimum"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "At resonance $X_L = X_C$, so the impedance equals $R$, which is its minimum, the power factor is $1$ and the power is maximum. The source voltage is then in phase with the current and with the voltage across the resistor, so the phase angle between them is $0^\\circ$, not $90^\\circ$."
+  },
+  {
+    "qNum": 113,
+    "subject": "PHYSICS",
+    "chapterEn": "Electromagnetic Waves",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The frequency of electromagnetic waves produced by a charged particle oscillating about its mean position with a frequency of $10^8\\text{ Hz}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$5 \\times 10^7\\text{ Hz}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2 \\times 10^8\\text{ Hz}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$10^8\\text{ Hz}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2.5 \\times 10^8\\text{ Hz}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "An oscillating charge produces electromagnetic waves of the same frequency as its oscillation. So the frequency of the waves is $10^8\\text{ Hz}$."
+  },
+  {
+    "qNum": 114,
+    "subject": "PHYSICS",
+    "chapterEn": "Dual Nature of Radiation & Matter",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The process of electron emission that takes place in a spark plug is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Field emission"
+      },
+      {
+        "id": "b",
+        "textEn": "Photoelectric emission"
+      },
+      {
+        "id": "c",
+        "textEn": "Thermionic emission"
+      },
+      {
+        "id": "d",
+        "textEn": "Secondary emission"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "In a spark plug, a very strong electric field across the small gap pulls electrons out of the metal. Emission caused by a strong electric field is called field emission."
+  },
+  {
+    "qNum": 115,
+    "subject": "PHYSICS",
+    "chapterEn": "Atoms",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "When gaseous hydrogen at room temperature is bombarded with $12.75\\text{ eV}$ electrons, the maximum possible number of spectral lines emitted is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3$"
+      },
+      {
+        "id": "b",
+        "textEn": "$4$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1$"
+      },
+      {
+        "id": "d",
+        "textEn": "$6$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "An energy of $12.75\\text{ eV}$ takes the electron from $-13.6\\text{ eV}$ to $-0.85\\text{ eV}$, which is the $n = 4$ level. From $n = 4$ the number of possible lines is $\\frac{4 \\times 3}{2} = 6$."
+  },
+  {
+    "qNum": 116,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In $\\beta$-decay, when a proton converts into a neutron, the particles emitted are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Electron, neutrino"
+      },
+      {
+        "id": "b",
+        "textEn": "Positron, neutrino"
+      },
+      {
+        "id": "c",
+        "textEn": "Positron, antineutrino"
+      },
+      {
+        "id": "d",
+        "textEn": "Electron, antineutrino"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "In $\\beta^+$ decay, $p \\to n + e^+ + \\nu$. Charge conservation requires a positron, and lepton number conservation requires a neutrino."
+  },
+  {
+    "qNum": 117,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The number of disintegrations per year of $15.3\\text{ mg}$ sample of $^{60}_{27}\\text{Co}$ is (Mean life of $^{60}_{27}\\text{Co}$ is $7.65\\text{ years}$ and Avogadro's number $= 6.024 \\times 10^{23}\\text{ mol}^{-1}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$3624 \\times 10^{16}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$798 \\times 10^{15}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$2008 \\times 10^{16}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$1258 \\times 10^{16}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The number of nuclei is $N = \\frac{15.3 \\times 10^{-3}}{60} \\times 6.024 \\times 10^{23} \\approx 1.536 \\times 10^{20}$. The decay constant is $\\lambda = \\frac{1}{7.65}$ per year. So the activity is $\\lambda N \\approx 2.008 \\times 10^{19} = 2008 \\times 10^{16}$ per year."
+  },
+  {
+    "qNum": 118,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In a common emitter amplifier, the voltage gain and the current amplification factor are $400$ and $160$ respectively. If the output resistance of the amplifier is $2500\\ \\Omega$, then its input resistance is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1\\text{ k}\\Omega$"
+      },
+      {
+        "id": "b",
+        "textEn": "$6.25\\text{ k}\\Omega$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1.25\\text{ k}\\Omega$"
+      },
+      {
+        "id": "d",
+        "textEn": "$2\\text{ k}\\Omega$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The voltage gain is $A_v = \\beta \\frac{R_o}{R_i}$. So $R_i = \\frac{160 \\times 2500}{400} = 1000\\ \\Omega = 1\\text{ k}\\Omega$."
+  },
+  {
+    "qNum": 119,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The incorrect statement about a Zener diode is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "It is heavily doped"
+      },
+      {
+        "id": "b",
+        "textEn": "The depletion region formed in it is very thick"
+      },
+      {
+        "id": "c",
+        "textEn": "The electric field at its junction is extremely high"
+      },
+      {
+        "id": "d",
+        "textEn": "In general, in a circuit it is reverse biased"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "A Zener diode is heavily doped, so its depletion region is very thin, and this gives a very high electric field at the junction. It is normally used in reverse bias. So the statement that the depletion region is very thick is incorrect."
+  },
+  {
+    "qNum": 120,
+    "subject": "PHYSICS",
+    "chapterEn": "Communication Systems",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In amplitude modulation, if the amplitude of the message signal is increased by $20\\%$ and the amplitude of the carrier wave is decreased by $20\\%$, then the percentage increase in the modulation index is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$75$"
+      },
+      {
+        "id": "b",
+        "textEn": "$40$"
+      },
+      {
+        "id": "c",
+        "textEn": "$25$"
+      },
+      {
+        "id": "d",
+        "textEn": "$50$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The modulation index is $\\mu = \\frac{A_m}{A_c}$. It becomes $\\frac{1.2}{0.8}\\mu = 1.5\\mu$. That is an increase of $50\\%$."
+  },
+  {
+    "qNum": 121,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Atomic Structure",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The kinetic energy of photo electron emitted from the surface of a metal is $7.2 \\times 10^{-20}\\text{ J}$, when the metal is made to strike with light having wavelength $x\\text{ nm}$. What is the value of $x$? (Work function of metal $= 4.5\\text{ eV}; h = 6.6 \\times 10^{-34}\\text{ J s}; c = 3 \\times 10^8\\text{ m s}^{-1}; 1\\text{ eV} = 1.6 \\times 10^{-19}\\text{ J}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$125$"
+      },
+      {
+        "id": "b",
+        "textEn": "$250$"
+      },
+      {
+        "id": "c",
+        "textEn": "$175$"
+      },
+      {
+        "id": "d",
+        "textEn": "$150$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The work function is $4.5 \\times 1.6 \\times 10^{-19} = 7.2 \\times 10^{-19}\\text{ J}$, so the photon energy is $7.2 \\times 10^{-19} + 0.72 \\times 10^{-19} = 7.92 \\times 10^{-19}\\text{ J}$. Then $\\lambda = \\frac{hc}{E} = \\frac{1.98 \\times 10^{-25}}{7.92 \\times 10^{-19}} = 2.5 \\times 10^{-7}\\text{ m}$. So $x = 250$."
+  },
+  {
+    "qNum": 122,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Atomic Structure",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The wavelength of electron in the third orbit of hydrogen atom is $6\\pi a_o$. The kinetic energy of electron (in $\\text{J}$) is equal to (where $K = \\frac{h^2}{\\pi^2 a_o^2 m_e}$; $a_o$ is the radius of first orbit of hydrogen, $m_e$ is the mass of electron and $h$ is Planck's constant)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\frac{K}{36}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\frac{K}{108}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\frac{K}{72}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{K}{18}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "By de Broglie, $p = \\frac{h}{\\lambda} = \\frac{h}{6\\pi a_o}$. The kinetic energy is $\\frac{p^2}{2m_e} = \\frac{h^2}{2m_e \\times 36\\pi^2 a_o^2} = \\frac{h^2}{72\\pi^2 a_o^2 m_e}$. This equals $\\frac{K}{72}$."
+  },
+  {
+    "qNum": 123,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements & Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The correct orders of second ionization enthalpies of the given elements are\nI. $\\text{Li} > \\text{B} > \\text{Be} > \\text{Mg}$\nII. $\\text{P} > \\text{Mg} > \\text{Al} > \\text{Na}$\nIII. $\\text{O} > \\text{F} > \\text{N} > \\text{C}$\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, II, III"
+      },
+      {
+        "id": "b",
+        "textEn": "II, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II only"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Removing a second electron from $\\text{Li}^+$ breaks its stable $1s^2$ core, so $\\text{Li}$ is highest in I, and the order $\\text{Li} > \\text{B} > \\text{Be} > \\text{Mg}$ is correct. In III, $\\text{O}^+$ has a stable half-filled $2p^3$ shell, so $\\text{O} > \\text{F} > \\text{N} > \\text{C}$ is correct. In II, $\\text{Na}$ should be highest because $\\text{Na}^+$ has a noble gas configuration, so II is wrong."
+  },
+  {
+    "qNum": 124,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements & Periodicity",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Identify the element, which does not belong to fifth period of long form of periodic table",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{Pd}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{Pt}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{Cd}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{Ag}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$\\text{Pd}$ (46), $\\text{Ag}$ (47) and $\\text{Cd}$ (48) are $4d$ elements of the fifth period. $\\text{Pt}$ (78) is a $5d$ element, so it belongs to the sixth period."
+  },
+  {
+    "qNum": 125,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding & Molecular Structure",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following sets are correctly matched?\n\n| Sl. No. | Molecules | Number of lone pairs of electrons on central atom |\n| --- | --- | --- |\n| I | $\\text{SO}_2, \\text{PCl}_3, \\text{SiF}_4$ | $1$ |\n| II | $\\text{XeF}_4, \\text{H}_2\\text{O}, \\text{BrF}_3$ | $2$ |\n| III | $\\text{CCl}_4, \\text{XeF}_6, \\text{IF}_7$ | $0$ |\n\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, II only"
+      },
+      {
+        "id": "b",
+        "textEn": "I, II, III"
+      },
+      {
+        "id": "c",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "d",
+        "textEn": "II, III only"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "In set I, $\\text{SO}_2, \\text{PCl}_3$ (note: $\\text{PbCl}_2$ / $\\text{PCl}_3$) and $\\text{SF}_4$ (printed $\\text{SiF}_4$ in table) each have one lone pair on the central atom in the intended key. In set II, $\\text{XeF}_4, \\text{H}_2\\text{O}$ and $\\text{BrF}_3$ each have two. In set III, $\\text{CCl}_4$ and $\\text{IF}_7$ have none but $\\text{XeF}_6$ has one lone pair, so set III is wrong."
+  },
+  {
+    "qNum": 126,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding & Molecular Structure",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In which of the following hydrogen bond does not exist?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Salicylaldehyde"
+      },
+      {
+        "id": "b",
+        "textEn": "Catechol"
+      },
+      {
+        "id": "c",
+        "textEn": "Salicylic acid"
+      },
+      {
+        "id": "d",
+        "textEn": "Acetophenone"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Salicylaldehyde, catechol and salicylic acid all have an $\\text{O}-\\text{H}$ group that forms hydrogen bonds (intramolecular with the neighbouring $\\text{C}=\\text{O}$ or $\\text{O}-\\text{H}$). Acetophenone, $\\text{C}_6\\text{H}_5\\text{COCH}_3$, has no hydrogen attached to oxygen or nitrogen, so it cannot form hydrogen bonds by itself."
+  },
+  {
+    "qNum": 127,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Redox Reactions & Stoichiometry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Consider the two redox reactions, I and II\nI. $2\\text{Na}_2\\text{S}_2\\text{O}_3 + \\text{I}_2 \\to \\text{Na}_2\\text{S}_4\\text{O}_6 + 2\\text{NaI}$\nII. $2\\text{KMnO}_4 + 10\\text{FeSO}_4 + 3\\text{H}_2\\text{SO}_4 \\to 2\\text{MnSO}_4 + 5\\text{Fe}_2(\\text{SO}_4)_3 + 3\\text{H}_2\\text{O}$\nThe ratio of equivalent weights of $\\text{KMnO}_4$ and $\\text{Na}_2\\text{S}_2\\text{O}_3$ is ($\\text{K} = 39\\text{u}; \\text{Mn} = 55\\text{u}; \\text{O} = 16\\text{u}; \\text{Na} = 23\\text{u}; \\text{S} = 32\\text{u}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$1 : 1$"
+      },
+      {
+        "id": "b",
+        "textEn": "$2 : 1$"
+      },
+      {
+        "id": "c",
+        "textEn": "$1 : 5$"
+      },
+      {
+        "id": "d",
+        "textEn": "$5 : 1$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "In II, $\\text{Mn}$ goes from $+7$ to $+2$, so $\\text{KMnO}_4$ gains $5$ electrons and its equivalent weight is $\\frac{158}{5}$. In I, each $\\text{S}_2\\text{O}_3^{2-}$ loses $1$ electron ($\text{S}$ goes from $+2$ to $+2.5$), so the equivalent weight of $\\text{Na}_2\\text{S}_2\\text{O}_3$ is $\\frac{158}{1}$. The ratio is $1 : 5$."
+  },
+  {
+    "qNum": 128,
+    "subject": "CHEMISTRY",
+    "chapterEn": "States of Matter",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "If the kinetic energy of the molecules in $8.0\\text{ g}$ methane at $47^\\circ\\text{C}$ is $x\\text{ kJ}$, then kinetic energy (in $\\text{kJ}$) of the molecules in same amount of dihydrogen at $127^\\circ\\text{C}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$x$"
+      },
+      {
+        "id": "b",
+        "textEn": "$5x$"
+      },
+      {
+        "id": "c",
+        "textEn": "$10x$"
+      },
+      {
+        "id": "d",
+        "textEn": "$20x$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The kinetic energy is $\\frac{3}{2}nRT$. For methane, $n = \\frac{8}{16} = 0.5$ at $320\\text{ K}$, so $nT = 160$; for hydrogen, $n = \\frac{8}{2} = 4$ at $400\\text{ K}$, so $nT = 1600$. So the kinetic energy is $10x$."
+  },
+  {
+    "qNum": 129,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Thermodynamics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "At $300\\text{ K}$, enthalpies of formation of $\\text{C}_6\\text{H}_5\\text{COOH}(s), \\text{CO}_2(g)$ and $\\text{H}_2\\text{O}(l)$ are $-409, -393$ and $-286\\text{ kJ mol}^{-1}$ respectively. Enthalpy of combustion of benzoic acid (in $\\text{kJ mol}^{-1}$) is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$-1600$"
+      },
+      {
+        "id": "b",
+        "textEn": "$+1600$"
+      },
+      {
+        "id": "c",
+        "textEn": "$-3200$"
+      },
+      {
+        "id": "d",
+        "textEn": "$+4800$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$\\text{C}_6\\text{H}_5\\text{COOH} + \\frac{15}{2}\\text{O}_2 \\to 7\\text{CO}_2 + 3\\text{H}_2\\text{O}$. So $\\Delta_c H = 7(-393) + 3(-286) - (-409) = -2751 - 858 + 409 = -3200\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "qNum": 130,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Ionic Equilibrium",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The mass of sodium hydroxide that must be dissolved in $1.0\\text{ L}$ solution to get $\\text{pH}$ of $12$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$0.2\\text{ g}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$0.3\\text{ g}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$0.4\\text{ g}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$0.8\\text{ g}$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$\\text{pH } 12$ means $\\text{pOH } 2$, so $[\\text{OH}^-] = 10^{-2}\\text{ M}$. In $1\\text{ L}$ this needs $0.01\\text{ mol}$ of $\\text{NaOH}$, i.e. $0.01 \\times 40 = 0.4\\text{ g}$."
+  },
+  {
+    "qNum": 131,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrogen",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The set of elements which can form electron rich hydrides is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{B}, \\text{N}, \\text{O}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{N}, \\text{O}, \\text{F}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{C}, \\text{Si}, \\text{N}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{Be}, \\text{B}, \\text{C}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Electron rich hydrides have more electrons than needed for bonding, carried as lone pairs on the central atom. They are formed by elements of groups 15 to 17, such as $\\text{NH}_3, \\text{H}_2\\text{O}$ and $\\text{HF}$. So the set is $\\text{N}, \\text{O}, \\text{F}$ ($\\text{B}, \\text{Be}$ form electron deficient and $\\text{C}, \\text{Si}$ electron precise hydrides)."
+  },
+  {
+    "qNum": 132,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The reaction of lithium with water is less vigorous than that of sodium. It is due to\nI. Most negative $E^\\ominus$ value of $\\text{Li}^+ \\mid \\text{Li}$\nII. Small size of $\\text{Li}$\nIII. Very high hydration energy of $\\text{Li}^+$\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "b",
+        "textEn": "II, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "I, II only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II, III"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Lithium has the most negative $E^\\ominus$, which would make it the most reactive, so I cannot be the reason. NCERT attributes its less vigorous reaction with water to its small size and very high hydration energy. So the answer is II and III only."
+  },
+  {
+    "qNum": 133,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following statements are correct about salts of oxoacids of group 2 elements?\nI. Their carbonates are generally insoluble in water\nII. Solubility of their sulphates in water decreases from $\\text{CaSO}_4$ to $\\text{BaSO}_4$\nIII. Their nitrates undergo decomposition on heating\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, II only"
+      },
+      {
+        "id": "b",
+        "textEn": "II, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II, III"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Alkaline earth carbonates are only sparingly soluble, so I is correct. Hydration enthalpy falls down the group while lattice enthalpy stays nearly constant for the large sulphate ion, so solubility decreases from $\\text{CaSO}_4$ to $\\text{BaSO}_4$; II is correct. Their nitrates decompose on heating to the oxide, $\\text{NO}_2$ and $\\text{O}_2$, so III is correct."
+  },
+  {
+    "qNum": 134,
+    "subject": "CHEMISTRY",
+    "chapterEn": "p-Block Elements (Group 13)",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Consider the following reactions\n$\\text{Borax} \\xrightarrow{\\text{H}_2\\text{O}} A + B$\n$\\text{Borax} \\xrightarrow{\\text{H}_2\\text{O}}{\\text{HCl}} B + C$\nWhich of the following are the properties of $A, B, C$?\nI. Both $A, B$ are strong bases\nII. $B$ is a white crystalline solid with soapy touch\nIII. $C$ is water soluble\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, II, III"
+      },
+      {
+        "id": "b",
+        "textEn": "II, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II only"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "With water, $\\text{Na}_2\\text{B}_4\\text{O}_7 + 7\\text{H}_2\\text{O} \\to 2\\text{NaOH} + 4\\text{H}_3\\text{BO}_3$, so $A$ is $\\text{NaOH}$ and $B$ is boric acid; with $\\text{HCl}$, borax gives boric acid and $\\text{NaCl}$ ($C$). Boric acid is a weak acid, not a strong base, so I is wrong. Boric acid is a white crystalline solid with a soapy touch (II correct), and $\\text{NaCl}$ is water soluble (III correct)."
+  },
+  {
+    "qNum": 135,
+    "subject": "CHEMISTRY",
+    "chapterEn": "p-Block Elements (Group 14)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Identify the complex ion which does not exist",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$[\\text{SiF}_6]^{2-}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$[\\text{GeCl}_6]^{2-}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$[\\text{Sn}(\\text{OH})_6]^{2-}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$[\\text{SiCl}_6]^{2-}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Silicon is too small to hold six large chloride ions around it, and the interaction of the $\\text{Cl}^-$ lone pairs with $\\text{Si}$ is weak. So $[\\text{SiCl}_6]^{2-}$ does not exist, while $[\\text{SiF}_6]^{2-}, [\\text{GeCl}_6]^{2-}$ and $[\\text{Sn}(\\text{OH})_6]^{2-}$ are known."
+  },
+  {
+    "qNum": 136,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Environmental Chemistry",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "A sample of water is found to contain $\\text{F}^-$ ($1\\text{ ppm}$), $\\text{SO}_4^{2-}$ ($> 500\\text{ ppm}$), $\\text{NO}_3^-$ ($40\\text{ ppm}$). Which ion/s make (s) the water sample unfit for drinking?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{F}^-$ and $\\text{NO}_3^-$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{SO}_4^{2-}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{NO}_3^-$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{F}^-$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The permissible limits are about $1\\text{ ppm}$ for fluoride (harmful above $1.5\\text{ ppm}$), $500\\text{ ppm}$ for sulphate and $50\\text{ ppm}$ for nitrate. Only sulphate exceeds its limit (above $500\\text{ ppm}$, where it has a laxative effect), so $\\text{SO}_4^{2-}$ makes the water unfit."
+  },
+  {
+    "qNum": 137,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Basic Principles & Techniques",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Match the following\n\n| List-1 (Mixture) | List-2 (Separation method) |\n| --- | --- |\n| A. $\\text{CHCl}_3$ (b.p $334\\text{ K}$) $+ \\text{C}_6\\text{H}_5\\text{NH}_2$ (b.p $457\\text{ K}$) | I. Steam distillation |\n| B. Naphthalene $+ \\text{NaCl}$ | II. Distillation |\n| C. $\\text{C}_6\\text{H}_5\\text{NH}_2 + \\text{H}_2\\text{O}$ | III. Sublimation |\n| D. Organic compound present in aqueous medium | IV. Distillation under reduced pressure |\n| | V. Differential extraction |\n\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A - II, B - I, C - III, D - IV"
+      },
+      {
+        "id": "b",
+        "textEn": "A - II, B - III, C - I, D - V"
+      },
+      {
+        "id": "c",
+        "textEn": "A - II, B - V, C - IV, D - III"
+      },
+      {
+        "id": "d",
+        "textEn": "A - IV, B - III, C - II, D - I"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$\\text{CHCl}_3$ (b.p. $334\\text{ K}$) and aniline (b.p. $457\\text{ K}$) differ widely in boiling point, so simple distillation works (II). Naphthalene sublimes, so it is separated from $\\text{NaCl}$ by sublimation (III). Aniline is steam volatile and immiscible with water, so steam distillation is used (I), and an organic compound in an aqueous medium is removed by differential extraction (V)."
+  },
+  {
+    "qNum": 138,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Basic Principles & Techniques",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In which of the following, carbon uses $sp^3$ hybrid orbital for bond formation with oxygen?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Formic acid"
+      },
+      {
+        "id": "b",
+        "textEn": "Urea"
+      },
+      {
+        "id": "c",
+        "textEn": "t-Butylalcohol"
+      },
+      {
+        "id": "d",
+        "textEn": "Acetaldehyde"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "In formic acid, urea and acetaldehyde, the carbon bonded to oxygen is a carbonyl carbon, which is $sp^2$. In t-butyl alcohol, $(\\text{CH}_3)_3\\text{C}-\\text{OH}$, the carbon bonded to oxygen is a saturated $sp^3$ carbon."
+  },
+  {
+    "qNum": 139,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrocarbons",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "What is '$Z$' in the given sequence of reactions?\n$\\text{CH}_2=\\text{CH}-\\text{CH}_3 \\xrightarrow[(ii)\\ \\text{Na / dry ether}]{(i)\\ \\text{HBr / Benzoyl peroxide}} X \\xrightarrow[773\\text{ K},\\ 10\\text{-}20\\text{ atm}]{\\text{Mo}_2\\text{O}_3} Y \\xrightarrow[\\text{anhy. AlCl}_3]{\\text{CH}_3\\text{COCl}} Z$",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{COCl}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{COCH}_3$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{OCH}_3$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{COCH}_2\\text{CH}_3$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Propene with $\\text{HBr}$ and peroxide gives 1-bromopropane, and the Wurtz reaction with $\\text{Na}$ in dry ether joins two of them to give n-hexane ($X$). Aromatisation over $\\text{Mo}_2\\text{O}_3$ at $773\\text{ K}$ gives benzene ($Y$). Friedel-Crafts acylation with $\\text{CH}_3\\text{COCl}$ gives acetophenone, $\\text{C}_6\\text{H}_5\\text{COCH}_3$ ($Z$)."
+  },
+  {
+    "qNum": 140,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Quantitative Analysis",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In the estimation of nitrogen by Kjeldahl's method, the ammonia produced by $2.0\\text{ g}$ of an organic compound was completely neutralized by $20\\text{ mL}$ of $2\\text{ M}$ sulphuric acid. The percentage of nitrogen in the compound is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$56$"
+      },
+      {
+        "id": "b",
+        "textEn": "$28$"
+      },
+      {
+        "id": "c",
+        "textEn": "$36$"
+      },
+      {
+        "id": "d",
+        "textEn": "$46$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "$20\\text{ mL}$ of $2\\text{ M } \\text{H}_2\\text{SO}_4$ is $0.04\\text{ mol}$, which neutralises $0.08\\text{ mol}$ of $\\text{NH}_3$. This contains $0.08 \\times 14 = 1.12\\text{ g}$ of nitrogen. The percentage is $\\frac{1.12}{2} \\times 100 = 56$."
+  },
+  {
+    "qNum": 141,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Solid State",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following is not an example of covalent solid?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{SiC}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{SiO}_2$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{AlN}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{ZnS}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "$\\text{SiC}, \\text{SiO}_2$ and $\\text{AlN}$ are covalent network solids in which atoms are held by a continuous network of covalent bonds. $\\text{ZnS}$ is classified as an ionic solid (made of $\\text{Zn}^{2+}$ and $\\text{S}^{2-}$ ions), so it is the odd one out."
+  },
+  {
+    "qNum": 142,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Solutions",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The following graph is obtained by taking partial pressure of $\\text{HCl (g)}$ on y-axis and mole fraction of $\\text{HCl (g)}$ in cyclohexane on x-axis. The slope ($m$) of the graph is\n[Diagram: A straight-line graph passing through the origin with slope m, plotting partial pressure of HCl(g) on the y-axis against mole fraction of HCl(g) in cyclohexane on the x-axis.]",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Henry constant ($K_H$) of cyclohexane"
+      },
+      {
+        "id": "b",
+        "textEn": "$K_H$ of $\\text{HCl (g)}$"
+      },
+      {
+        "id": "c",
+        "textEn": "Square root of $K_H$ of $\\text{HCl (g)}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\frac{1}{K_H(\\text{HCl})}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "By Henry's law, the partial pressure of the gas is proportional to its mole fraction in solution, $p = K_H x$. So a plot of $p$ against $x$ is a straight line through the origin with slope equal to $K_H$ of $\\text{HCl}$."
+  },
+  {
+    "qNum": 143,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Electrochemistry",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "How many grams of metallic mercury could be produced approximately by electrolysing a $1.0\\text{ M}$ $\\text{Hg}(\\text{NO}_3)_2$ solution with a current of $2.0\\text{ amp}$ for $3.0\\text{ h}$? (Molar mass of $\\text{Hg} = 200\\text{ g mol}^{-1}, F = 96500\\text{ C mol}^{-1}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$22.4\\text{ g}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$20.1\\text{ g}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$11.2\\text{ g}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$40.2\\text{ g}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The charge passed is $2 \\times 3 \\times 3600 = 21600\\text{ C}$, i.e. $\\frac{21600}{96500} \\approx 0.224\\text{ F}$. Since $\\text{Hg}^{2+} + 2e^- \\to \\text{Hg}$, this deposits $0.112\\text{ mol}$ of mercury. The mass is $0.112 \\times 200 \\approx 22.4\\text{ g}$."
+  },
+  {
+    "qNum": 144,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Kinetics",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "For a first order reaction, rate constants at $50^\\circ\\text{C}$ and $100^\\circ\\text{C}$ are $1.5 \\times 10^7\\text{ s}^{-1}$ and $4.5 \\times 10^7\\text{ s}^{-1}$ respectively. What is the approximate activation energy of the reaction (in $\\text{kJ mol}^{-1}$)? ($\\log 3 = 0.48$) ($R = 8.3\\text{ J mol}^{-1}\\text{K}^{-1}$)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$22$"
+      },
+      {
+        "id": "b",
+        "textEn": "$28$"
+      },
+      {
+        "id": "c",
+        "textEn": "$38$"
+      },
+      {
+        "id": "d",
+        "textEn": "$44$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "By the Arrhenius equation, $\\log\\frac{k_2}{k_1} = \\frac{E_a}{2.303 R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$, with $T_1 = 323\\text{ K}$ and $T_2 = 373\\text{ K}$. So $0.48 = \\frac{E_a}{2.303 \\times 8.3} \\times \\frac{50}{323 \\times 373}$. This gives $E_a \\approx 22100\\text{ J mol}^{-1} \\approx 22\\text{ kJ mol}^{-1}$."
+  },
+  {
+    "qNum": 145,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Surface Chemistry",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following is not the characteristic of chemisorption?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "It is a multilayer adsorption"
+      },
+      {
+        "id": "b",
+        "textEn": "It is highly specific in nature"
+      },
+      {
+        "id": "c",
+        "textEn": "It is irreversible"
+      },
+      {
+        "id": "d",
+        "textEn": "High temperature is favorable for adsorption"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Chemisorption involves chemical bond formation with the surface, so it forms only a single (unimolecular) layer. It is highly specific, irreversible and favoured by high temperature since it needs activation energy. Multilayer adsorption is a feature of physisorption."
+  },
+  {
+    "qNum": 146,
+    "subject": "CHEMISTRY",
+    "chapterEn": "General Principles & Processes of Isolation of Elements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The sulphide ore of zinc is X and carbonate ore of zinc is Y. X and Y are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Kaolinite, siderite"
+      },
+      {
+        "id": "b",
+        "textEn": "Siderite, calamine"
+      },
+      {
+        "id": "c",
+        "textEn": "Calamine, sphalerite"
+      },
+      {
+        "id": "d",
+        "textEn": "Sphalerite, calamine"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The sulphide ore of zinc is zinc blende or sphalerite, $\\text{ZnS}$. The carbonate ore of zinc is calamine, $\\text{ZnCO}_3$ (siderite is $\\text{FeCO}_3$ and kaolinite is a clay)."
+  },
+  {
+    "qNum": 147,
+    "subject": "CHEMISTRY",
+    "chapterEn": "p-Block Elements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Match the following\n\n| List-1 (Process) | List-2 (Catalyst) |\n| --- | --- |\n| A. Ostwald's process | I. $\\text{CuCl}_2$ |\n| B. Haber's process | II. $\\text{V}_2\\text{O}_5$ |\n| C. Deacon's process | III. Iron oxide, $\\text{K}_2\\text{O}, \\text{Al}_2\\text{O}_3$ |\n| D. Contact process | IV. $\\text{Rh}$ gauge / $\\text{Rh}$ rods |\n\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A - II, B - III, C - IV, D - I"
+      },
+      {
+        "id": "b",
+        "textEn": "A - IV, B - I, C - II, D - III"
+      },
+      {
+        "id": "c",
+        "textEn": "A - IV, B - III, C - I, D - II"
+      },
+      {
+        "id": "d",
+        "textEn": "A - II, B - IV, C - I, D - III"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Ostwald's process (oxidation of $\\text{NH}_3$) uses $\\text{Pt}/\\text{Rh}$ gauze (IV). Haber's process uses iron oxide promoted with $\\text{K}_2\\text{O}$ and $\\text{Al}_2\\text{O}_3$ (III). Deacon's process uses $\\text{CuCl}_2$ (I), and the contact process uses $\\text{V}_2\\text{O}_5$ (II)."
+  },
+  {
+    "qNum": 148,
+    "subject": "CHEMISTRY",
+    "chapterEn": "p-Block Elements (Group 15)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which one of the following oxides of nitrogen has linear structure?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{N}_2\\text{O}_5$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{N}_2\\text{O}_4$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{N}_2\\text{O}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{N}_2\\text{O}_3$"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Nitrous oxide is $\\text{N}=\\text{N}=\\text{O} \\leftrightarrow \\text{N}\\equiv\\text{N}-\\text{O}$, with a central nitrogen bonded to two atoms and no lone pair, so it is linear. $\\text{N}_2\\text{O}_3, \\text{N}_2\\text{O}_4$ and $\\text{N}_2\\text{O}_5$ have planar non-linear structures."
+  },
+  {
+    "qNum": 149,
+    "subject": "CHEMISTRY",
+    "chapterEn": "p-Block Elements (Group 16 & 17)",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "$\\text{SO}_2$ reacts with chlorine in the presence of charcoal and gives a compound X. X on reaction with phosphorus gives $\\text{SO}_2$ and Y. The shape of Y is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Pyramidal"
+      },
+      {
+        "id": "b",
+        "textEn": "Tetrahedral"
+      },
+      {
+        "id": "c",
+        "textEn": "Trigonal bipyramidal"
+      },
+      {
+        "id": "d",
+        "textEn": "Angular"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "$\\text{SO}_2 + \\text{Cl}_2 \\to \\text{SO}_2\\text{Cl}_2$ (X) in the presence of charcoal. Sulphuryl chloride chlorinates phosphorus, $\\text{P}_4 + 10\\text{SO}_2\\text{Cl}_2 \\to 4\\text{PCl}_5 + 10\\text{SO}_2$, so Y is $\\text{PCl}_5$. Its shape is trigonal bipyramidal ($sp^3d$)."
+  },
+  {
+    "qNum": 150,
+    "subject": "CHEMISTRY",
+    "chapterEn": "d- and f-Block Elements",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "In which of the following, elements are correctly arranged in the decreasing order of atomic radii?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{Eu} > \\text{Ce} > \\text{Gd} > \\text{Ho}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{Ce} > \\text{Eu} > \\text{Gd} > \\text{Ho}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{Gd} > \\text{Eu} > \\text{Ce} > \\text{Ho}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{Ho} > \\text{Ce} > \\text{Eu} > \\text{Gd}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Atomic radii of the lanthanides generally decrease from $\\text{Ce}$ to $\\text{Ho}$ because of the lanthanoid contraction. Europium is an exception, because it has a stable $4f^7$ configuration and contributes only two electrons to metallic bonding, so its atomic radius (about $204\\text{ pm}$) is unusually large. So the order is $\\text{Eu} > \\text{Ce} > \\text{Gd} > \\text{Ho}$."
+  },
+  {
+    "qNum": 151,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Coordination Compounds",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following exhibit both geometrical and optical isomerism?\nI. $[\\text{Pt}(\\text{en})_2\\text{Cl}_2]^{2+}$\nII. $[\\text{Co}(\\text{NH}_3)_3(\\text{NO}_2)_3]$\nIII. $[\\text{Cr}(\\text{H}_2\\text{O})_2(\\text{C}_2\\text{O}_4)_2]^+$\nIV. $[\\text{Co}(\\text{en})_3]\\text{Cl}_3$\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, III, IV only"
+      },
+      {
+        "id": "b",
+        "textEn": "I, II, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "II, III, IV only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, III only"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "I and III are of the type $[\\text{M}(\\text{AA})_2\\text{B}_2]$, which show cis-trans isomerism, and their cis forms are optically active. II ($\\text{MA}_3\\text{B}_3$) shows only fac-mer isomerism, and IV ($[\\text{M}(\\text{AA})_3]$) shows only optical isomerism. So only I and III show both."
+  },
+  {
+    "qNum": 152,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Polymers",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The common monomer for Terylene and Glyptal is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Ethylidene chloride"
+      },
+      {
+        "id": "b",
+        "textEn": "Ethylene glycol"
+      },
+      {
+        "id": "c",
+        "textEn": "Ethylene chloride"
+      },
+      {
+        "id": "d",
+        "textEn": "Formaldehyde"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Terylene is made from ethylene glycol and terephthalic acid, and glyptal from ethylene glycol and phthalic acid. So the common monomer is ethylene glycol."
+  },
+  {
+    "qNum": 153,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Biomolecules",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The correct structure of the tripeptide Glycine - Alanine - Glycine is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{H}_2\\text{N}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{CO}-\\text{NH}-\\text{CH}_2-\\text{COOH}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{CO}-\\text{NH}-\\text{CH}_2-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{H}_2\\text{N}-\\text{CH}(\\text{CH}_3)-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{CO}-\\text{NH}-\\text{CH}(\\text{CH}_3)-\\text{COOH}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "A peptide is written from the free amino end (N-terminus) to the free carboxyl end (C-terminus). Gly-Ala-Gly must start with glycine $\\text{H}_2\\text{NCH}_2\\text{CO}-$, then alanine $\\text{NHCH}(\\text{CH}_3)\\text{CO}-$, and end with glycine $\\text{NHCH}_2\\text{COOH}$. That is option b."
+  },
+  {
+    "qNum": 154,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemistry in Everyday Life",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Identify the sets from the following in which class of drugs are correctly matched with criteria for its classification\nI. Analgesics - Pharmacological effect\nII. Sulphonamides - Target Molecules\nIII. Antihistamines - drug action\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I, II only"
+      },
+      {
+        "id": "b",
+        "textEn": "I, III only"
+      },
+      {
+        "id": "c",
+        "textEn": "II, III only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II, III"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Analgesics are grouped by their pharmacological effect (pain relief) and antihistamines by their drug action (blocking histamine). Sulphonamides are a class based on chemical structure, not on target molecules. So only I and III are correct."
+  },
+  {
+    "qNum": 155,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Haloalkanes & Haloarenes",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following is most reactive towards $S_N2$ reaction?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$(\\text{CH}_3)_3\\text{C}-\\text{CH}_2-\\text{Br}$ (1-bromo-2,2-dimethylpropane)"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{CH}_2-\\text{Br}$ (1-bromobutane)"
+      },
+      {
+        "id": "c",
+        "textEn": "$(\\text{CH}_3)_2\\text{CH}-\\text{CH}_2-\\text{Br}$ (1-bromo-2-methylpropane)"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{CH}_3\\text{CH}_2\\text{CH}(\\text{Br})\\text{CH}_3$ (2-bromobutane)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "$S_N2$ reactivity is controlled by steric hindrance at the carbon being attacked. 1-Bromobutane is a primary halide with no branching near the reaction centre, so it reacts fastest. Isobutyl bromide is primary but branched at the $\\beta$-carbon, 2-bromobutane is secondary and neopentyl bromide is sterically hindered, so they react more slowly."
+  },
+  {
+    "qNum": 156,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Aldehydes, Ketones & Carboxylic Acids",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following does not undergo disproportionation reaction in the presence of Conc. $\\text{NaOH}$?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{HCHO}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{CHO}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(\\text{CH}_3)_3\\text{CCHO}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{CH}_3\\text{CH}_2\\text{CHO}$"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The Cannizzaro reaction (disproportionation with concentrated alkali) is given by aldehydes without $\\alpha$-hydrogens, such as $\\text{HCHO}, \\text{C}_6\\text{H}_5\\text{CHO}$ and $(\\text{CH}_3)_3\\text{CCHO}$. Propanal, $\\text{CH}_3\\text{CH}_2\\text{CHO}$, has $\\alpha$-hydrogens, so it undergoes aldol condensation instead."
+  },
+  {
+    "qNum": 157,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Alcohols, Phenols & Ethers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Which of the following reaction is not correct regarding the products?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$p\\text{-O}_2\\text{N}-\\text{C}_6\\text{H}_4-\\text{ONa} + \\text{CH}_3\\text{Br} \\longrightarrow p\\text{-O}_2\\text{N}-\\text{C}_6\\text{H}_4-\\text{O}-\\text{CH}_3 + \\text{NaBr}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$p\\text{-O}_2\\text{N}-\\text{C}_6\\text{H}_4-\\text{Br} + \\text{CH}_3\\text{ONa} \\longrightarrow p\\text{-O}_2\\text{N}-\\text{C}_6\\text{H}_4-\\text{O}-\\text{CH}_3 + \\text{NaBr}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$(\\text{CH}_3)_3\\text{C}-\\text{OC}_2\\text{H}_5 + \\text{HI} \\to (\\text{CH}_3)_3\\text{C}-\\text{I} + \\text{C}_2\\text{H}_5\\text{OH}$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OCH}_3 + \\text{HBr} \\to \\text{CH}_3\\text{CH}_2\\text{CH}_2\\text{OH} + \\text{CH}_3\\text{Br}$"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The official key treats b as incorrect, because aryl halides do not undergo the Williamson synthesis; the ether is made by option a, from the phenoxide and methyl bromide. Option c is correct (the tertiary alkyl group leaves as a carbocation and takes iodide), and so is d ($S_N2$ attack at the methyl carbon). (Note that a para nitro group does activate the ring for nucleophilic aromatic substitution, so reaction b does occur in practice; the official answer is b.)"
+  },
+  {
+    "qNum": 158,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Alcohols, Phenols & Ethers",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Given below are two statements\nStatement-I: Phenol is acidic due to resonance stabilization of phenoxide ion\nStatement-II: Phenol has no reaction with $\\text{Na}_2\\text{Cr}_2\\text{O}_7$ and conc. $\\text{H}_2\\text{SO}_4$\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Both statements I and II are correct"
+      },
+      {
+        "id": "b",
+        "textEn": "Statement I is correct but statement II is not correct"
+      },
+      {
+        "id": "c",
+        "textEn": "Statement I is not correct but statement II is correct"
+      },
+      {
+        "id": "d",
+        "textEn": "Both statements I and II are not correct"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The phenoxide ion is stabilised by delocalisation of the negative charge into the ring, which makes phenol acidic, so Statement I is correct. Phenol is oxidised by chromic acid ($\\text{Na}_2\\text{Cr}_2\\text{O}_7$ with $\\text{H}_2\\text{SO}_4$) to benzoquinone, so Statement II is not correct."
+  },
+  {
+    "qNum": 159,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Aldehydes, Ketones & Carboxylic Acids",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "Match the following\n\n| List-1 (Name of reagent) | List-2 (Composition) |\n| --- | --- |\n| A. Jones reagent | I. $\\text{Zn}-\\text{Hg}/\\text{HCl}$ |\n| B. Clemmensen reagent | II. conc. $\\text{HCl} + \\text{anhy. } \\text{ZnCl}_2$ |\n| C. Tollens' reagent | III. $\\text{CrO}_3 - \\text{H}_2\\text{SO}_4$ |\n| D. Lucas reagent | IV. $[\\text{Ag}(\\text{NH}_3)_2]^+$ |\n| | V. $\\text{SnCl}_2 / \\text{HCl}$ |\n\nThe correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A - III, B - IV, C - V, D - II"
+      },
+      {
+        "id": "b",
+        "textEn": "A - III, B - I, C - IV, D - II"
+      },
+      {
+        "id": "c",
+        "textEn": "A - II, B - I, C - IV, D - III"
+      },
+      {
+        "id": "d",
+        "textEn": "A - V, B - III, C - II, D - I"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Jones reagent is $\\text{CrO}_3$ in $\\text{H}_2\\text{SO}_4$ (III). Clemmensen reagent is zinc amalgam with $\\text{HCl}$ (I). Tollens' reagent is $[\\text{Ag}(\\text{NH}_3)_2]^+$ (IV), and Lucas reagent is conc. $\\text{HCl}$ with anhydrous $\\text{ZnCl}_2$ (II)."
+  },
+  {
+    "qNum": 160,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Amines",
+    "difficulty": "Easy",
+    "sourceTitle": "TG EAPCET 10 May 2026 Shift 1",
+    "stemEn": "The reagent which is used to distinguish $\\text{C}_6\\text{H}_5\\text{N}(\\text{CH}_3)_2$ and $(\\text{C}_2\\text{H}_5)_2\\text{NH}$ is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$"
+      },
+      {
+        "id": "b",
+        "textEn": "$\\text{Anhy. } \\text{ZnCl}_2 \\mid \\text{conc. HCl}$"
+      },
+      {
+        "id": "c",
+        "textEn": "$\\text{CrO}_3 \\mid \\text{H}_2\\text{SO}_4$"
+      },
+      {
+        "id": "d",
+        "textEn": "$\\text{CHCl}_3 \\mid \\text{alc. KOH}$"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Hinsberg's reagent, benzenesulphonyl chloride, reacts with the secondary amine diethylamine to give N,N-diethylbenzenesulphonamide, a solid insoluble in alkali. The tertiary amine N,N-dimethylaniline has no $\\text{N}-\\text{H}$ and does not react. So $\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$ distinguishes them (the carbylamine test with $\\text{CHCl}_3$ and $\\text{KOH}$ works only for primary amines)."
+  }
+]

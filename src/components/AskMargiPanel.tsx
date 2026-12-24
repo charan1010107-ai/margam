@@ -2,17 +2,21 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Send, Sparkles } from "lucide-react";
 import type { Locale } from "@/lib/i18n";
 import { MargiVoicePlayer } from "@/components/MargiVoicePlayer";
+import { MathText } from "@/components/MathText";
 
 interface AskMargiPanelProps {
   locale: Locale;
   suppressed?: boolean;
+  questionId?: string;
+  selectedOptionId?: string;
 }
 
 interface AskResponse {
   reply: string;
+  provider?: "groq" | "gemini";
   actionLabel: string | null;
   actionHref: string | null;
   citation: {
@@ -43,25 +47,45 @@ const QUICK_QUESTIONS_TE = [
 export function AskMargiPanel({
   locale,
   suppressed = false,
+  questionId,
+  selectedOptionId,
 }: AskMargiPanelProps) {
   const [answer, setAnswer] = useState<AskResponse | null>(null);
   const [loading, setLoading] = useState(false);
+  const [customPrompt, setCustomPrompt] = useState("");
 
   if (suppressed) return null;
 
-  const prompts = locale === "te" ? QUICK_QUESTIONS_TE : QUICK_QUESTIONS_EN;
+  const prompts = questionId
+    ? [
+        locale === "te"
+          ? "ఈ ప్రశ్నను వివరంగా వివరించండి"
+          : "Explain this question in detail",
+        ...(locale === "te" ? QUICK_QUESTIONS_TE : QUICK_QUESTIONS_EN),
+      ]
+    : locale === "te"
+      ? QUICK_QUESTIONS_TE
+      : QUICK_QUESTIONS_EN;
 
   const ask = async (question: string) => {
+    const trimmed = question.trim();
+    if (!trimmed) return;
     setLoading(true);
     try {
       const res = await fetch("/api/margi/ask", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ question, locale }),
+        body: JSON.stringify({
+          question: trimmed,
+          locale,
+          ...(questionId ? { questionId } : {}),
+          ...(selectedOptionId ? { selectedOptionId } : {}),
+        }),
       });
       if (res.ok) {
         const data = (await res.json()) as AskResponse;
         setAnswer(data);
+        setCustomPrompt("");
       }
     } finally {
       setLoading(false);
@@ -97,8 +121,47 @@ export function AskMargiPanel({
         ))}
       </div>
 
+      <form
+        onSubmit={(e) => {
+          e.preventDefault();
+          void ask(customPrompt);
+        }}
+        className="mt-3 flex gap-2"
+      >
+        <input
+          type="text"
+          value={customPrompt}
+          onChange={(e) => setCustomPrompt(e.target.value)}
+          placeholder={
+            locale === "te"
+              ? "ఈ ప్రశ్న గురించి అడగండి…"
+              : "Ask about this question, formula, or concept…"
+          }
+          aria-label="Ask Margi"
+          className="min-h-[38px] flex-1 rounded-full border border-[var(--border-rule)] bg-[var(--bg-paper)] px-3.5 text-xs text-[var(--ink-primary)] outline-none focus:border-[#111315]"
+        />
+        <button
+          type="submit"
+          disabled={loading || !customPrompt.trim()}
+          aria-label="Send question to Margi"
+          className="inline-flex min-h-[38px] items-center justify-center rounded-full bg-[#111315] px-3.5 text-xs font-semibold text-white disabled:opacity-45"
+        >
+          <Send className="h-3.5 w-3.5" aria-hidden="true" />
+        </button>
+      </form>
+
+      {loading && (
+        <p className="mt-3 flex items-center gap-1.5 text-xs text-[#2E740E]">
+          <Sparkles className="h-3.5 w-3.5 animate-pulse" aria-hidden="true" />
+          <span>Thinking…</span>
+        </p>
+      )}
+
       {answer && (
-        <div className="mt-4 space-y-3">
+        <div className="mt-4 space-y-3 rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-paper)] p-3.5">
+          <div className="whitespace-pre-line text-xs leading-relaxed text-[var(--ink-primary)]">
+            <MathText text={answer.reply} />
+          </div>
           <MargiVoicePlayer
             text={answer.reply}
             locale={locale}

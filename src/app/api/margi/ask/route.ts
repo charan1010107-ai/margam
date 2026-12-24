@@ -4,9 +4,13 @@ import { getRuntimeDb, withStudentContext } from "@/lib/db";
 import { isSampleAllowed } from "@/lib/env";
 import { getVerifiedSession } from "@/lib/security";
 
+import { askAiTutor } from "@/lib/ai-tutor";
+
 const askSchema = z.object({
-  question: z.string().trim().min(1).max(200),
+  question: z.string().trim().min(1).max(600),
   locale: z.enum(["en", "te"]).default("en"),
+  questionId: z.string().trim().min(1).optional(),
+  selectedOptionId: z.string().trim().min(1).optional(),
 });
 
 type Intent =
@@ -47,7 +51,7 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Invalid question." }, { status: 400 });
   }
 
-  const { question, locale } = parsed.data;
+  const { question, locale, questionId, selectedOptionId } = parsed.data;
   const intent = matchIntent(question);
 
   const profile = await withStudentContext(session.userId, async (tx) => {
@@ -57,6 +61,86 @@ export async function POST(request: Request) {
   });
 
   const namePrefix = profile?.nickname ? `${profile.nickname}, ` : "";
+
+  // AI-powered detailed question breakdown when a questionId is in context
+  if (questionId && (intent === "why_wrong" || intent === "unknown")) {
+    const qContext = await withStudentContext(session.userId, async (tx) => {
+      const q = await tx.question.findUnique({
+        where: { id: questionId },
+        include: { answerKey: true },
+      });
+      if (!q) return null;
+      const dailySub = await tx.dailySubmission.findFirst({
+        where: {
+          userId: session.userId,
+          assignment: { questionId: q.id },
+        },
+        select: { selectedOptionId: true, isCorrect: true },
+        orderBy: { submittedAt: "desc" },
+      });
+      return { q, dailySub };
+    });
+
+    if (qContext) {
+      const { q, dailySub } = qContext;
+      const opts = Array.isArray(q.optionsJson)
+        ? (q.optionsJson as Array<{ id: string; textEn: string; textTe: string }>)
+        : [];
+      const optsText = opts
+        .map((o, idx) => `${String.fromCharCode(65 + idx)}. ${o.textEn}`)
+        .join("\n");
+      const hasSubmitted = Boolean(dailySub);
+      const chosenId = dailySub?.selectedOptionId ?? selectedOptionId ?? null;
+      const chosenIdx = chosenId ? opts.findIndex((o) => o.id === chosenId) : -1;
+      const chosenLabel =
+        chosenIdx >= 0 ? `${String.fromCharCode(65 + chosenIdx)} (${opts[chosenIdx]?.textEn})` : "None";
+
+      const correctId = q.answerKey?.correctOptionId ?? null;
+      const correctIdx = correctId ? opts.findIndex((o) => o.id === correctId) : -1;
+      const correctLabel =
+        correctIdx >= 0 ? `${String.fromCharCode(65 + correctIdx)} (${opts[correctIdx]?.textEn})` : "";
+
+      const systemPrompt =
+        locale === "te"
+          ? "You are Margi, an expert TS/AP EAPCET tutor. Explain clearly in simple Telugu with English technical terms and LaTeX math ($...$)."
+          : "You are Margi, an expert TS/AP EAPCET tutor for Engineering (Maths, Physics, Chemistry). Be concise, crystal-clear, and use inline LaTeX ($...$) for all formulas.";
+
+      const userPrompt = hasSubmitted
+        ? [
+            `Student asks: "${question}"`,
+            `Subject: ${q.subject} | Chapter: ${q.chapterEn} | Source: ${q.sourceTitle}`,
+            `Question: ${q.stemEn}`,
+            `Options:\n${optsText}`,
+            `Student chose: ${chosenLabel} (${dailySub?.isCorrect ? "Correct" : "Incorrect"})`,
+            `Official Correct Answer: ${correctLabel}`,
+            `Official Solution Note: ${q.answerKey?.explanationEn ?? ""}`,
+            `Provide: 1) Core Concept & Formula, 2) Step-by-step solution, 3) Why the student's pick (if wrong) or common trap fails, and 4) Quick EAPCET exam tip.`,
+          ].join("\n\n")
+        : [
+            `Student asks (before submitting): "${question}"`,
+            `Subject: ${q.subject} | Chapter: ${q.chapterEn} | Source: ${q.sourceTitle}`,
+            `Question: ${q.stemEn}`,
+            `Options:\n${optsText}`,
+            `IMPORTANT: Do NOT reveal which option (A/B/C/D) is correct yet! Give only the relevant formula/concept and a helpful hint to solve it.`,
+          ].join("\n\n");
+
+      const ai = await askAiTutor({ systemPrompt, userPrompt, maxTokens: 900 });
+      if (ai) {
+        return NextResponse.json({
+          intent,
+          reply: ai.text,
+          provider: ai.provider,
+          actionLabel: locale === "te" ? "చాప్టర్ ప్రాక్టీస్ చేయండి" : "Practice this chapter",
+          actionHref: "/tests",
+          citation: {
+            sourceTitle: q.sourceTitle,
+            officialNoticePage: q.sourceUrl,
+            verifiedAt: q.verifiedAt.toISOString().slice(0, 10),
+          },
+        });
+      }
+    }
+  }
 
   if (intent === "study_next") {
     const firstSub = profile?.dailySubjects?.[0] ?? "MATHS";
@@ -175,6 +259,27 @@ export async function POST(request: Request) {
       actionHref: "/explore",
       citation: null,
     });
+  }
+
+  if (intent === "unknown") {
+    const ai = await askAiTutor({
+      systemPrompt:
+        locale === "te"
+          ? "You are Margi, an expert TS/AP EAPCET tutor. Answer clearly in Telugu/English with $...$ math."
+          : "You are Margi, an expert TS/AP EAPCET tutor (Maths, Physics, Chemistry). Give clear, accurate, concise explanations with $...$ LaTeX.",
+      userPrompt: question,
+      maxTokens: 700,
+    });
+    if (ai) {
+      return NextResponse.json({
+        intent: "ai_tutor",
+        reply: ai.text,
+        provider: ai.provider,
+        actionLabel: null,
+        actionHref: null,
+        citation: null,
+      });
+    }
   }
 
   return NextResponse.json({

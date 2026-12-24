@@ -18,6 +18,14 @@ export interface ResultQuestionReview {
   isCorrect: boolean;
   explanation: string;
   bookmarked: boolean;
+  sourceTitle?: string;
+  timeSpentSeconds?: number;
+}
+
+function formatSec(seconds: number): string {
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return m > 0 ? `${m}m ${s}s` : `${s}s`;
 }
 
 interface AttemptResultViewProps {
@@ -159,6 +167,89 @@ export function AttemptResultView({
         </div>
       </dl>
 
+      {/* Optional Time-Sink Detector & Speed Analyser */}
+      {(() => {
+        const timed = reviews
+          .map((r, idx) => ({ ...r, qNum: idx + 1, sec: r.timeSpentSeconds ?? 0 }))
+          .filter((r) => r.sec > 0);
+        if (timed.length === 0) return null;
+        const avgSec = Math.round(
+          timed.reduce((sum, r) => sum + r.sec, 0) / timed.length
+        );
+        const timeSinks = timed
+          .filter((r) => r.sec >= 90)
+          .sort((a, b) => b.sec - a.sec)
+          .slice(0, 5);
+        const slowest = [...timed].sort((a, b) => b.sec - a.sec).slice(0, 5);
+        return (
+          <section
+            aria-labelledby="time-sink-heading"
+            className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm"
+          >
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <h2
+                  id="time-sink-heading"
+                  className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+                >
+                  Time-Sink Detector &amp; Speed Analyser
+                </h2>
+                <p className="text-xs text-[var(--ink-secondary)]">
+                  EAPCET pace target: ~67s/question • Questions &ge; 90s are flagged as time-sinks
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2 text-xs font-semibold">
+                <span className="rounded-full bg-[#EDFBE2] px-3 py-1 text-[#2E740E]">
+                  Avg pace: {formatSec(avgSec)}/Q
+                </span>
+                <span
+                  className={`rounded-full px-3 py-1 ${
+                    timeSinks.length > 0
+                      ? "bg-[var(--error-bg)] text-[var(--error-rust)]"
+                      : "bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                  }`}
+                >
+                  {timeSinks.length} Time-Sink{timeSinks.length === 1 ? "" : "s"} (&ge;90s)
+                </span>
+              </div>
+            </div>
+            <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-5">
+              {slowest.map((item) => (
+                <div
+                  key={item.questionId}
+                  className={`rounded-2xl border p-3 text-xs ${
+                    item.sec >= 90 && !item.isCorrect
+                      ? "border-[var(--error-rust)]/40 bg-[var(--error-bg)]/50"
+                      : "border-[var(--border-rule)] bg-[var(--bg-paper)]"
+                  }`}
+                >
+                  <div className="flex items-center justify-between font-semibold">
+                    <span>Q{item.qNum} • {item.subject}</span>
+                    <span className="font-mono text-[#111315]">{formatSec(item.sec)}</span>
+                  </div>
+                  <p className="mt-1 truncate text-[var(--ink-muted)]">{item.chapter}</p>
+                  <p
+                    className={`mt-1 font-semibold ${
+                      item.selectedOptionId === null
+                        ? "text-[var(--ink-muted)]"
+                        : item.isCorrect
+                          ? "text-[#2E740E]"
+                          : "text-[var(--error-rust)]"
+                    }`}
+                  >
+                    {item.selectedOptionId === null
+                      ? "Skipped"
+                      : item.isCorrect
+                        ? "Correct"
+                        : "Incorrect (Time-Sink)"}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </section>
+        );
+      })()}
+
       {/* Topic Breakdown */}
       <section aria-labelledby="topic-heading">
         <h2
@@ -219,10 +310,10 @@ export function AttemptResultView({
                 type="button"
                 aria-pressed={filter === code}
                 onClick={() => setFilter(code)}
-                className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-semibold ${
+                className={`min-h-[38px] rounded-full border px-4 text-xs font-semibold transition-colors ${
                   filter === code
-                    ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
-                    : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-primary)]"
+                    ? "border-[#111315] bg-[#111315] text-white"
+                    : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:border-[var(--border-strong)]"
                 }`}
               >
                 {label}
@@ -238,10 +329,26 @@ export function AttemptResultView({
               className="rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5"
             >
               <div className="flex flex-wrap items-center justify-between gap-2">
-                <div className="flex items-center gap-2 text-xs font-semibold">
+                <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
                   <span>
                     Q{idx + 1} • {r.subject} • {r.chapter}
                   </span>
+                  {r.sourceTitle && (
+                    <span className="inline-flex items-center rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E] ring-1 ring-[#3B8B16]/20">
+                      {r.sourceTitle}
+                    </span>
+                  )}
+                  {(r.timeSpentSeconds ?? 0) > 0 && (
+                    <span
+                      className={`inline-flex items-center rounded-full px-2.5 py-0.5 font-mono text-[11px] font-semibold ${
+                        (r.timeSpentSeconds ?? 0) >= 90
+                          ? "bg-[var(--error-bg)] text-[var(--error-rust)]"
+                          : "bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                      }`}
+                    >
+                      {formatSec(r.timeSpentSeconds ?? 0)}
+                    </span>
+                  )}
                   {r.selectedOptionId === null ? (
                     <span className="text-[var(--ink-muted)]">Skipped</span>
                   ) : r.isCorrect ? (
@@ -257,26 +364,73 @@ export function AttemptResultView({
                   )}
                 </div>
 
-                <button
-                  type="button"
-                  onClick={() => handleBookmark(r.questionId)}
-                  aria-pressed={r.bookmarked}
-                  className="inline-flex min-h-[36px] items-center gap-1 rounded-lg border border-[var(--border-rule)] px-3 text-xs font-medium"
-                >
-                  <Bookmark
-                    className={`h-3.5 w-3.5 ${
+                <div className="flex flex-wrap items-center gap-2">
+                  <Link
+                    href={`/playlists?subject=${encodeURIComponent(r.subject)}&chapter=${encodeURIComponent(r.chapter)}`}
+                    className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3 text-xs font-semibold text-[#2E740E] hover:bg-[#EDFBE2]"
+                  >
+                    Watch chapter video →
+                  </Link>
+                  <button
+                    type="button"
+                    onClick={() => handleBookmark(r.questionId)}
+                    aria-pressed={r.bookmarked}
+                    className={`inline-flex min-h-[36px] items-center gap-1 rounded-full border px-3 text-xs font-semibold ${
                       r.bookmarked
-                        ? "fill-[var(--accent-forest)] text-[var(--accent-forest)]"
-                        : ""
+                        ? "border-[#111315] bg-[#111315] text-white"
+                        : "border-[var(--border-rule)] text-[var(--ink-primary)]"
                     }`}
-                    aria-hidden="true"
-                  />
-                  <span>{r.bookmarked ? "Saved" : "Save for revision"}</span>
-                </button>
+                  >
+                    <Bookmark
+                      className={`h-3.5 w-3.5 ${
+                        r.bookmarked ? "fill-white text-white" : ""
+                      }`}
+                      aria-hidden="true"
+                    />
+                    <span>{r.bookmarked ? "Saved to Flashcards" : "Save to Flashcards"}</span>
+                  </button>
+                </div>
               </div>
 
               <div className="mt-3 text-base text-[var(--ink-primary)]">
                 <MathText text={r.stem} />
+              </div>
+
+              <div className="mt-4 grid gap-2 sm:grid-cols-2">
+                {r.options.map((opt, optIdx) => {
+                  const isCorrectOpt = opt.id === r.correctOptionId;
+                  const isChosenOpt = opt.id === r.selectedOptionId;
+                  const isWrongChosen = isChosenOpt && !isCorrectOpt;
+                  return (
+                    <div
+                      key={opt.id}
+                      className={`flex items-start gap-2.5 rounded-xl border px-3.5 py-2.5 text-sm ${
+                        isCorrectOpt
+                          ? "border-[#3B8B16] bg-[#EDFBE2]/80 text-[#111315]"
+                          : isWrongChosen
+                            ? "border-[var(--error-rust)] bg-[var(--error-bg)] text-[#111315]"
+                            : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                      }`}
+                    >
+                      <span className="font-mono text-xs font-bold">
+                        {String.fromCharCode(65 + optIdx)}.
+                      </span>
+                      <span className="flex-1">
+                        <MathText text={opt.text} />
+                      </span>
+                      {isCorrectOpt && (
+                        <span className="shrink-0 rounded-full bg-[#3B8B16] px-2 py-0.5 text-[10px] font-semibold text-white">
+                          Answer
+                        </span>
+                      )}
+                      {isWrongChosen && (
+                        <span className="shrink-0 rounded-full bg-[var(--error-rust)] px-2 py-0.5 text-[10px] font-semibold text-white">
+                          Your pick
+                        </span>
+                      )}
+                    </div>
+                  );
+                })}
               </div>
 
               <div className="mt-3 rounded-xl bg-[var(--bg-paper)] p-3.5 text-sm">

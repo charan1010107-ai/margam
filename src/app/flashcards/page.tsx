@@ -8,6 +8,7 @@ import {
   FlashcardsView,
   type FlashcardDeckItem,
   type ReviewHistoryItem,
+  type SavedMistakeCard,
 } from "@/components/flashcards/FlashcardsView";
 
 export const dynamic = "force-dynamic";
@@ -23,32 +24,51 @@ export default async function FlashcardsPage() {
   const now = new Date();
 
   const data = await withStudentContext(session.userId, async (tx) => {
-    const profile = await tx.studentProfile.findUnique({
-      where: { userId: session.userId },
-      select: { preferredLocale: true },
-    });
-    const locale = profile?.preferredLocale ?? "en";
-
-    const rawDecks = await tx.flashcardDeck.findMany({
-      where: {
-        status: "PUBLISHED",
-        ...(allowSamples ? {} : { isSample: false }),
-      },
-      include: {
-        cards: {
-          where: {
-            status: "PUBLISHED",
-            ...(allowSamples ? {} : { isSample: false }),
-          },
-          include: {
-            schedules: {
-              where: { userId: session.userId },
+    const [profile, rawDecks, rawLogs, rawBookmarks] = await Promise.all([
+      tx.studentProfile.findUnique({
+        where: { userId: session.userId },
+        select: { preferredLocale: true },
+      }),
+      tx.flashcardDeck.findMany({
+        where: {
+          status: "PUBLISHED",
+          ...(allowSamples ? {} : { isSample: false }),
+        },
+        include: {
+          cards: {
+            where: {
+              status: "PUBLISHED",
+              ...(allowSamples ? {} : { isSample: false }),
+            },
+            include: {
+              schedules: {
+                where: { userId: session.userId },
+              },
             },
           },
         },
-      },
-      orderBy: [{ subject: "asc" }, { createdAt: "asc" }],
-    });
+        orderBy: [{ subject: "asc" }, { createdAt: "asc" }],
+      }),
+      tx.flashcardReviewLog.findMany({
+        where: { userId: session.userId },
+        include: {
+          card: { select: { frontEn: true, frontTe: true } },
+        },
+        orderBy: { reviewedAt: "desc" },
+        take: 10,
+      }),
+      tx.questionBookmark.findMany({
+        where: { userId: session.userId },
+        include: {
+          question: {
+            include: { answerKey: true },
+          },
+        },
+        orderBy: { createdAt: "desc" },
+        take: 40,
+      }),
+    ]);
+    const locale = profile?.preferredLocale ?? "en";
 
     const decks: FlashcardDeckItem[] = rawDecks.map((d) => {
       const cards = d.cards.map((c) => {
@@ -87,15 +107,6 @@ export default async function FlashcardsPage() {
       };
     });
 
-    const rawLogs = await tx.flashcardReviewLog.findMany({
-      where: { userId: session.userId },
-      include: {
-        card: { select: { frontEn: true, frontTe: true } },
-      },
-      orderBy: { reviewedAt: "desc" },
-      take: 10,
-    });
-
     const recentLogs: ReviewHistoryItem[] = rawLogs.map((l) => ({
       id: l.id,
       cardFront: locale === "te" ? l.card.frontTe : l.card.frontEn,
@@ -104,14 +115,48 @@ export default async function FlashcardsPage() {
       dueAfter: l.dueAfter.toISOString(),
     }));
 
-    return { locale, decks, recentLogs };
+    const savedMistakes: SavedMistakeCard[] = rawBookmarks
+      .filter((b) => b.question && b.question.answerKey)
+      .map((b) => {
+        const q = b.question;
+        const opts = Array.isArray(q.optionsJson)
+          ? (q.optionsJson as Array<{ id: string; textEn: string; textTe: string }>)
+          : [];
+        const correctIdx = opts.findIndex(
+          (o) => o.id === q.answerKey!.correctOptionId
+        );
+        const correctOpt = correctIdx >= 0 ? opts[correctIdx] : null;
+        const answerLabel = correctOpt
+          ? `${String.fromCharCode(65 + correctIdx)}. ${
+              locale === "te" ? correctOpt.textTe : correctOpt.textEn
+            }`
+          : q.answerKey!.correctOptionId.toUpperCase();
+        return {
+          questionId: q.id,
+          subject: q.subject,
+          chapter: locale === "te" ? q.chapterTe : q.chapterEn,
+          sourceTitle: q.sourceTitle,
+          stem: locale === "te" ? q.stemTe : q.stemEn,
+          answer: answerLabel,
+          explanation:
+            locale === "te"
+              ? q.answerKey!.explanationTe
+              : q.answerKey!.explanationEn,
+        };
+      });
+
+    return { locale, decks, recentLogs, savedMistakes };
   });
 
   const dict = getDictionary(data.locale);
 
   return (
     <AppShell locale={data.locale} dict={dict}>
-      <FlashcardsView decks={data.decks} recentLogs={data.recentLogs} />
+      <FlashcardsView
+        decks={data.decks}
+        recentLogs={data.recentLogs}
+        savedMistakes={data.savedMistakes}
+      />
     </AppShell>
   );
 }

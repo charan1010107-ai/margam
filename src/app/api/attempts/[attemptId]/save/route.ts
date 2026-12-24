@@ -9,6 +9,7 @@ const saveSchema = z.object({
   selectedOptionId: z.string().nullable(),
   markedForReview: z.boolean(),
   visited: z.boolean().default(true),
+  timeSpentSeconds: z.number().int().min(0).max(10800).optional(),
   expectedRevision: z.number().int().min(1),
 });
 
@@ -89,6 +90,9 @@ export async function PATCH(
           selectedOptionId: parsed.data.selectedOptionId,
           markedForReview: parsed.data.markedForReview,
           visited: parsed.data.visited,
+          ...(parsed.data.timeSpentSeconds !== undefined
+            ? { timeSpentSeconds: parsed.data.timeSpentSeconds }
+            : {}),
         },
       });
 

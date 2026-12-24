@@ -68,6 +68,8 @@ export async function POST(request: Request) {
       const countsBySubject = testDef.blueprintJson as Record<string, number>;
       const questionOrder: QuestionOrderItem[] = [];
 
+      const isShiftPaper = testDef.externalId.startsWith("tg-eapcet-2026-shift-");
+
       for (const [subjKey, needed] of Object.entries(countsBySubject)) {
         const subject = subjKey as Subject;
         const pool = await tx.question.findMany({
@@ -75,6 +77,7 @@ export async function POST(request: Request) {
             status: "PUBLISHED",
             subject,
             ...(testDef.chapterId ? { chapterId: testDef.chapterId } : {}),
+            ...(isShiftPaper ? { sourceTitle: testDef.titleEn } : {}),
             ...(allowSamples ? {} : { isSample: false }),
           },
           select: {
@@ -85,7 +88,8 @@ export async function POST(request: Request) {
             chapterEn: true,
             chapterTe: true,
           },
-          take: needed * 2,
+          ...(isShiftPaper ? { orderBy: { externalId: "asc" as const } } : {}),
+          take: isShiftPaper ? needed : needed * 2,
         });
 
         if (pool.length < needed) {
@@ -95,7 +99,9 @@ export async function POST(request: Request) {
           };
         }
 
-        const picked = shuffleArray(pool).slice(0, needed);
+        const picked = isShiftPaper
+          ? pool.slice(0, needed)
+          : shuffleArray(pool).slice(0, needed);
         for (const q of picked) {
           questionOrder.push({
             questionId: q.id,

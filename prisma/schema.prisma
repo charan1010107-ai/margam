@@ -430,6 +430,7 @@ model AttemptResponse {
   selectedOptionId String?     @map("selected_option_id")
   markedForReview  Boolean     @default(false) @map("marked_for_review")
   visited          Boolean     @default(false)
+  timeSpentSeconds Int         @default(0) @map("time_spent_seconds")
   updatedAt        DateTime    @updatedAt @map("updated_at")
 
   @@unique([attemptId, questionId])

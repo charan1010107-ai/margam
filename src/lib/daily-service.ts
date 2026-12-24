@@ -28,6 +28,37 @@ export interface DailyAssignmentView {
   } | null;
 }
 
+export function getTargetDifficulty(
+  correctCount: number,
+  totalCount: number
+): "Easy" | "Moderate" | "Hard" {
+  if (totalCount === 0) return "Easy";
+  const accuracy = correctCount / totalCount;
+  if (accuracy < 0.5) return "Easy";
+  if (accuracy <= 0.8) return "Moderate";
+  return "Hard";
+}
+
+export function pickAdaptiveQuestion<
+  T extends { id: string; difficulty: string },
+>(
+  candidates: T[],
+  usedIds: Set<string>,
+  correctCount: number,
+  totalCount: number
+): T | null {
+  if (candidates.length === 0) return null;
+  const target = getTargetDifficulty(correctCount, totalCount).toLowerCase();
+  const unused = candidates.filter((c) => !usedIds.has(c.id));
+  const pool = unused.length > 0 ? unused : candidates;
+  return (
+    pool.find((c) => c.difficulty.toLowerCase() === target) ??
+    pool[0] ??
+    candidates[0] ??
+    null
+  );
+}
+
 export async function getOrCreateDailyAssignments(
   tx: Prisma.TransactionClient,
   params: {
@@ -67,28 +98,39 @@ export async function getOrCreateDailyAssignments(
     });
 
     if (!assignment) {
-      // Find previously assigned question IDs to prefer least recently used
-      const past = await tx.dailyAssignment.findMany({
-        where: { userId, subject },
-        orderBy: { createdAt: "desc" },
-        select: { questionId: true },
-        take: 100,
-      });
+      const [past, recentSubs, candidates] = await Promise.all([
+        tx.dailyAssignment.findMany({
+          where: { userId, subject },
+          orderBy: { createdAt: "desc" },
+          select: { questionId: true },
+          take: 100,
+        }),
+        tx.dailySubmission.findMany({
+          where: { userId, assignment: { subject } },
+          orderBy: { submittedAt: "desc" },
+          select: { isCorrect: true },
+          take: 20,
+        }),
+        tx.question.findMany({
+          where: {
+            status: "PUBLISHED",
+            subject,
+            examTags: { has: examTarget },
+            ...(allowSamples ? {} : { isSample: false }),
+          },
+          orderBy: { createdAt: "asc" },
+          take: 100,
+        }),
+      ]);
       const usedSet = new Set(past.map((p) => p.questionId));
+      const correctCount = recentSubs.filter((s) => s.isCorrect).length;
 
-      const candidates = await tx.question.findMany({
-        where: {
-          status: "PUBLISHED",
-          subject,
-          examTags: { has: examTarget },
-          ...(allowSamples ? {} : { isSample: false }),
-        },
-        orderBy: { createdAt: "asc" },
-        take: 50,
-      });
-
-      const chosen =
-        candidates.find((c) => !usedSet.has(c.id)) ?? candidates[0] ?? null;
+      const chosen = pickAdaptiveQuestion(
+        candidates,
+        usedSet,
+        correctCount,
+        recentSubs.length
+      );
 
       if (!chosen) {
         results.push({

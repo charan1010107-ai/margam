@@ -947,9 +947,16 @@ export function DashboardView({
           {active?.available && active.question ? (
             <div>
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-muted)]">
-                <span className="font-medium text-[var(--ink-secondary)]">
-                  {active.question.chapter} • {active.question.difficulty}
-                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="font-medium text-[var(--ink-secondary)]">
+                    {active.question.chapter} • {active.question.difficulty}
+                  </span>
+                  {active.question.sourceTitle && (
+                    <span className="inline-flex items-center rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E] ring-1 ring-[#3B8B16]/20">
+                      {active.question.sourceTitle}
+                    </span>
+                  )}
+                </div>
                 <div className="flex items-center gap-1">
                   <button
                     type="button"
@@ -1155,6 +1162,22 @@ export function DashboardView({
                         : "Incorrect"}
                     </p>
                   )}
+                  {!active.submission.isCorrect && (() => {
+                    const correctIdx = active.question.options.findIndex(
+                      (o) => o.id === active.submission?.correctOptionId
+                    );
+                    const correctOpt =
+                      correctIdx >= 0 ? active.question.options[correctIdx] : null;
+                    if (!correctOpt) return null;
+                    return (
+                      <div className="mt-2.5 rounded-xl border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3.5 py-2.5 text-sm text-[#111315]">
+                        <span className="font-semibold text-[#2E740E]">
+                          Correct answer: {String.fromCharCode(65 + correctIdx)}.{" "}
+                        </span>
+                        <MathText text={correctOpt.text} />
+                      </div>
+                    );
+                  })()}
                   <div className="mt-2 text-sm leading-relaxed text-[var(--ink-primary)]">
                     <MathText text={active.submission.explanation} />
                   </div>
@@ -1162,6 +1185,43 @@ export function DashboardView({
                     Source: {active.question.sourceTitle} • Checked{" "}
                     {active.question.verifiedAt.slice(0, 10)}
                   </p>
+                  <div className="mt-3 flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={() => handleBookmark(active.question!.id)}
+                      className={`inline-flex min-h-[34px] items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition-colors ${
+                        active.question.bookmarked
+                          ? "border-[#111315] bg-[#111315] text-white"
+                          : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-primary)] hover:border-[#111315]"
+                      }`}
+                    >
+                      <Bookmark
+                        className={`h-3.5 w-3.5 ${
+                          active.question.bookmarked ? "fill-white text-white" : ""
+                        }`}
+                        aria-hidden="true"
+                      />
+                      <span>
+                        {active.question.bookmarked
+                          ? "Saved to Flashcards"
+                          : "Save to Flashcards"}
+                      </span>
+                    </button>
+                    {active.question.bookmarked && (
+                      <Link
+                        href="/flashcards"
+                        className="text-xs font-semibold text-[#2E740E] hover:underline"
+                      >
+                        Open Flashcards →
+                      </Link>
+                    )}
+                    <Link
+                      href={`/playlists?subject=${encodeURIComponent(active.subject)}&chapter=${encodeURIComponent(active.question.chapter)}`}
+                      className="inline-flex min-h-[34px] items-center gap-1 rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3 text-xs font-semibold text-[#2E740E] hover:bg-[#EDFBE2]"
+                    >
+                      <span>Watch chapter video →</span>
+                    </Link>
+                  </div>
                 </div>
               )}
             </div>
@@ -1177,7 +1237,16 @@ export function DashboardView({
 
           {/* Ask Margi Coach Draft Box at bottom of spotlight rail */}
           <div className="mt-6 border-t border-[var(--border-rule)] pt-5">
-            <AskMargiPanel locale={locale} />
+            <AskMargiPanel
+              locale={locale}
+              questionId={active?.question?.id}
+              selectedOptionId={
+                active?.assignmentId
+                  ? (selectedByAssign[active.assignmentId] ??
+                    active.submission?.selectedOptionId)
+                  : undefined
+              }
+            />
           </div>
         </div>
       </aside>

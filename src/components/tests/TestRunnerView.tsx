@@ -19,11 +19,13 @@ export interface RunnerQuestionItem {
   subject: "MATHS" | "PHYSICS" | "CHEMISTRY";
   chapter: string;
   difficulty: string;
+  sourceTitle?: string;
   stem: string;
   options: Array<{ id: string; text: string }>;
   selectedOptionId: string | null;
   markedForReview: boolean;
   visited: boolean;
+  timeSpentSeconds?: number;
 }
 
 interface TestRunnerViewProps {
@@ -64,6 +66,12 @@ export function TestRunnerView({
   const [saveError, setSaveError] = useState<string | null>(null);
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
+  const [trackTime, setTrackTime] = useState(true);
+  const timeByQRef = useRef<Record<string, number>>(
+    Object.fromEntries(
+      initialQuestions.map((q) => [q.questionId, q.timeSpentSeconds ?? 0])
+    )
+  );
 
   const currentQ = questions[currentIndex]!;
   const subjects = Array.from(new Set(questions.map((q) => q.subject)));
@@ -82,6 +90,23 @@ export function TestRunnerView({
   const handleFinalize = useCallback(async () => {
     setSubmitting(true);
     try {
+      if (trackTime) {
+        const q = questions[currentIndex];
+        if (q) {
+          await fetch(`/api/attempts/${attemptId}/save`, {
+            method: "PATCH",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+              questionId: q.questionId,
+              selectedOptionId: q.selectedOptionId,
+              markedForReview: q.markedForReview,
+              visited: true,
+              timeSpentSeconds: timeByQRef.current[q.questionId] ?? 0,
+              expectedRevision: revision,
+            }),
+          }).catch(() => {});
+        }
+      }
       const res = await fetch(`/api/attempts/${attemptId}/submit`, {
         method: "POST",
       });
@@ -92,11 +117,17 @@ export function TestRunnerView({
     } finally {
       setSubmitting(false);
     }
-  }, [attemptId, router]);
+  }, [attemptId, currentIndex, questions, revision, router, trackTime]);
 
-  // Server-anchored countdown timer
+  // Server-anchored countdown timer + optional per-question time tracker
   useEffect(() => {
     const timer = setInterval(() => {
+      if (trackTime) {
+        const activeId = questions[currentIndex]?.questionId;
+        if (activeId) {
+          timeByQRef.current[activeId] = (timeByQRef.current[activeId] ?? 0) + 1;
+        }
+      }
       setRemaining((r) => {
         if (r <= 1) {
           clearInterval(timer);
@@ -107,7 +138,7 @@ export function TestRunnerView({
       });
     }, 1000);
     return () => clearInterval(timer);
-  }, [handleFinalize]);
+  }, [currentIndex, handleFinalize, questions, trackTime]);
 
   const persistChange = async (
     questionId: string,
@@ -125,6 +156,9 @@ export function TestRunnerView({
           selectedOptionId,
           markedForReview,
           visited: true,
+          ...(trackTime
+            ? { timeSpentSeconds: timeByQRef.current[questionId] ?? 0 }
+            : {}),
           expectedRevision: revision,
         }),
       });
@@ -222,7 +256,21 @@ export function TestRunnerView({
             </p>
           </div>
 
-          <div className="flex items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-3">
+            <button
+              type="button"
+              aria-pressed={trackTime}
+              onClick={() => setTrackTime((t) => !t)}
+              title="Optional: track seconds spent per question for Time-Sink analysis"
+              className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3 text-xs font-semibold transition-colors ${
+                trackTime
+                  ? "border-[#3B8B16]/30 bg-[#EDFBE2] text-[#2E740E]"
+                  : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-muted)]"
+              }`}
+            >
+              <span>Time/Q: {trackTime ? "On" : "Off"}</span>
+            </button>
+
             <div className="inline-flex items-center gap-1.5 rounded-xl border border-[var(--border-strong)] bg-[var(--bg-paper)] px-3 py-1.5 font-mono text-sm font-semibold tabular-nums text-[var(--ink-primary)]">
               <Clock className="h-4 w-4 text-[var(--accent-forest)]" aria-hidden="true" />
               <span>{formatTimer(remaining)}</span>
@@ -263,8 +311,8 @@ export function TestRunnerView({
                   onClick={() => firstIdx >= 0 && goTo(firstIdx)}
                   className={`min-h-[38px] rounded-lg px-3 text-xs font-semibold ${
                     isCurrentSub
-                      ? "bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
-                      : "bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                      ? "bg-[#111315] text-white"
+                      : "bg-[var(--bg-paper)] text-[var(--ink-secondary)] hover:bg-[#EDFBE2]/60"
                   }`}
                 >
                   {sub}
@@ -277,9 +325,16 @@ export function TestRunnerView({
             <span className="font-semibold text-[var(--ink-primary)]">
               Question {currentIndex + 1} of {questions.length}
             </span>
-            <span>
-              {currentQ.chapter} • {currentQ.difficulty}
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              {currentQ.sourceTitle && (
+                <span className="inline-flex items-center rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E] ring-1 ring-[#3B8B16]/20">
+                  {currentQ.sourceTitle}
+                </span>
+              )}
+              <span>
+                {currentQ.chapter} • {currentQ.difficulty}
+              </span>
+            </div>
           </div>
 
           <div className="mt-4 text-lg leading-relaxed text-[var(--ink-primary)]">
@@ -293,10 +348,10 @@ export function TestRunnerView({
               return (
                 <label
                   key={opt.id}
-                  className={`flex min-h-[50px] cursor-pointer items-center gap-3.5 rounded-xl border px-4 py-3 text-base ${
+                  className={`flex min-h-[50px] cursor-pointer items-center gap-3.5 rounded-2xl border px-4 py-3 text-base transition-all ${
                     chosen
-                      ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)]"
-                      : "border-[var(--border-rule)] bg-[var(--bg-paper)]"
+                      ? "border-[#111315] bg-[#111315] text-white"
+                      : "border-[var(--border-rule)] bg-[var(--bg-paper)] hover:border-[var(--border-strong)]"
                   }`}
                 >
                   <input
@@ -309,10 +364,18 @@ export function TestRunnerView({
                     }
                     className="h-4 w-4 accent-[var(--accent-forest)]"
                   />
-                  <span className="font-mono text-sm font-semibold text-[var(--ink-muted)]">
+                  <span
+                    className={`font-mono text-sm font-semibold ${
+                      chosen ? "text-white/75" : "text-[var(--ink-muted)]"
+                    }`}
+                  >
                     {String.fromCharCode(65 + idx)}.
                   </span>
-                  <span className="flex-1 text-[var(--ink-primary)]">
+                  <span
+                    className={`flex-1 ${
+                      chosen ? "text-white" : "text-[var(--ink-primary)]"
+                    }`}
+                  >
                     <MathText text={opt.text} />
                   </span>
                 </label>

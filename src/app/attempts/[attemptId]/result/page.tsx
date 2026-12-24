@@ -82,6 +82,7 @@ export default async function AttemptResultPage({
           questionId: q.id,
           subject: q.subject,
           chapter: locale === "te" ? q.chapterTe : q.chapterEn,
+          sourceTitle: q.sourceTitle,
           stem: locale === "te" ? q.stemTe : q.stemEn,
           options: optionsRaw.map((o) => ({
             id: o.id,
@@ -95,6 +96,7 @@ export default async function AttemptResultPage({
               ? q.answerKey.explanationTe
               : q.answerKey.explanationEn,
           bookmarked: bmSet.has(q.id),
+          timeSpentSeconds: resp?.timeSpentSeconds ?? 0,
         };
       })
       .filter((x): x is ResultQuestionReview => x !== null);

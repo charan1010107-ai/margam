@@ -12,36 +12,48 @@ import {
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Playlists" };
 
-export default async function PlaylistsPage() {
+export default async function PlaylistsPage({
+  searchParams,
+}: {
+  searchParams: Promise<{ subject?: string; chapter?: string }>;
+}) {
   const session = await getVerifiedSession();
   if (!session) {
     redirect("/login?returnTo=%2Fplaylists");
   }
 
+  const sp = await searchParams;
+  const initialSubject =
+    sp.subject === "MATHS" || sp.subject === "PHYSICS" || sp.subject === "CHEMISTRY"
+      ? sp.subject
+      : "ALL";
+  const initialSearch = sp.chapter?.trim() ?? "";
+
   const allowSamples = isSampleAllowed();
 
   const data = await withStudentContext(session.userId, async (tx) => {
-    const profile = await tx.studentProfile.findUnique({
-      where: { userId: session.userId },
-      select: { preferredLocale: true, consentStatus: true },
-    });
+    const [profile, raw] = await Promise.all([
+      tx.studentProfile.findUnique({
+        where: { userId: session.userId },
+        select: { preferredLocale: true, consentStatus: true },
+      }),
+      tx.playlist.findMany({
+        where: {
+          status: "PUBLISHED",
+          ...(allowSamples ? {} : { isSample: false }),
+        },
+        include: {
+          progress: {
+            where: { userId: session.userId },
+          },
+        },
+        orderBy: [{ subject: "asc" }, { createdAt: "asc" }],
+      }),
+    ]);
     const locale = profile?.preferredLocale ?? "en";
     const consentActive =
       profile?.consentStatus === "NOT_REQUIRED" ||
       profile?.consentStatus === "APPROVED";
-
-    const raw = await tx.playlist.findMany({
-      where: {
-        status: "PUBLISHED",
-        ...(allowSamples ? {} : { isSample: false }),
-      },
-      include: {
-        progress: {
-          where: { userId: session.userId },
-        },
-      },
-      orderBy: [{ subject: "asc" }, { createdAt: "asc" }],
-    });
 
     const playlists: PlaylistItem[] = raw.map((p) => {
       const prog = p.progress[0] ?? null;
@@ -75,6 +87,8 @@ export default async function PlaylistsPage() {
       <PlaylistsView
         playlists={data.playlists}
         consentActive={data.consentActive}
+        initialSubject={initialSubject}
+        initialSearch={initialSearch}
       />
     </AppShell>
   );

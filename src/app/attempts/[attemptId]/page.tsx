@@ -74,6 +74,7 @@ export default async function AttemptRunnerPage({
         difficulty: true,
         stemEn: true,
         stemTe: true,
+        sourceTitle: true,
         optionsJson: true,
       },
     });
@@ -82,7 +83,7 @@ export default async function AttemptRunnerPage({
     const respMap = new Map(attempt.responses.map((r) => [r.questionId, r]));
 
     const runnerQuestions: RunnerQuestionItem[] = order
-      .map((item) => {
+      .map((item): RunnerQuestionItem | null => {
         const q = qMap.get(item.questionId);
         if (!q) return null;
         const resp = respMap.get(item.questionId);
@@ -98,6 +99,7 @@ export default async function AttemptRunnerPage({
           subject: q.subject,
           chapter: locale === "te" ? q.chapterTe : q.chapterEn,
           difficulty: q.difficulty,
+          sourceTitle: q.sourceTitle,
           stem: locale === "te" ? q.stemTe : q.stemEn,
           options: optionsRaw.map((o) => ({
             id: o.id,
@@ -106,6 +108,7 @@ export default async function AttemptRunnerPage({
           selectedOptionId: resp?.selectedOptionId ?? null,
           markedForReview: resp?.markedForReview ?? false,
           visited: resp?.visited ?? false,
+          timeSpentSeconds: resp?.timeSpentSeconds ?? 0,
         };
       })
       .filter((x): x is RunnerQuestionItem => x !== null);

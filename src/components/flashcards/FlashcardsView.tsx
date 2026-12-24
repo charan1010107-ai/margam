@@ -40,9 +40,20 @@ export interface ReviewHistoryItem {
   dueAfter: string;
 }
 
+export interface SavedMistakeCard {
+  questionId: string;
+  subject: string;
+  chapter: string;
+  sourceTitle: string;
+  stem: string;
+  answer: string;
+  explanation: string;
+}
+
 interface FlashcardsViewProps {
   decks: FlashcardDeckItem[];
   recentLogs: ReviewHistoryItem[];
+  savedMistakes?: SavedMistakeCard[];
 }
 
 const RATING_LABELS: Array<{ rating: 1 | 2 | 3 | 4; label: string; keyHint: string }> = [
@@ -55,8 +66,11 @@ const RATING_LABELS: Array<{ rating: 1 | 2 | 3 | 4; label: string; keyHint: stri
 export function FlashcardsView({
   decks: initialDecks,
   recentLogs: initialLogs,
+  savedMistakes: initialSavedMistakes = [],
 }: FlashcardsViewProps) {
   const [decks, setDecks] = useState(initialDecks);
+  const [savedMistakes, setSavedMistakes] = useState(initialSavedMistakes);
+  const [flippedMistakeIds, setFlippedMistakeIds] = useState<Record<string, boolean>>({});
   const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
   const [revealed, setRevealed] = useState(false);
   const [submitting, setSubmitting] = useState(false);
@@ -415,6 +429,99 @@ export function FlashcardsView({
             </div>
           ))}
         </div>
+      )}
+
+      {savedMistakes.length > 0 && (
+        <section aria-labelledby="saved-mistakes-heading" className="space-y-4">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <h2
+                id="saved-mistakes-heading"
+                className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+              >
+                Saved PYQ Mistakes &amp; Bookmarks ({savedMistakes.length})
+              </h2>
+              <p className="text-xs text-[var(--ink-secondary)]">
+                Questions saved from Daily Quiz &amp; Mock Tests — flip to revise or watch the chapter lesson.
+              </p>
+            </div>
+          </div>
+          <div className="grid gap-4 md:grid-cols-2">
+            {savedMistakes.map((m) => {
+              const isFlipped = Boolean(flippedMistakeIds[m.questionId]);
+              return (
+                <article
+                  key={m.questionId}
+                  className="flex flex-col justify-between rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm"
+                >
+                  <div>
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E]">
+                        {m.subject} • {m.chapter}
+                      </span>
+                      <span className="text-[11px] text-[var(--ink-muted)]">
+                        {m.sourceTitle}
+                      </span>
+                    </div>
+                    <div className="mt-3 text-sm leading-relaxed text-[var(--ink-primary)]">
+                      <MathText text={m.stem} />
+                    </div>
+                    {isFlipped && (
+                      <div className="mt-3 space-y-2 rounded-2xl border border-[#3B8B16]/25 bg-[#EDFBE2]/65 p-3.5 text-xs">
+                        <p className="font-semibold text-[#2E740E]">
+                          Answer: <MathText text={m.answer} />
+                        </p>
+                        <div className="text-[var(--ink-primary)]">
+                          <MathText text={m.explanation} />
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                  <div className="mt-4 flex flex-wrap items-center justify-between gap-2 border-t border-[var(--border-rule)] pt-3">
+                    <div className="flex flex-wrap gap-2">
+                      <button
+                        type="button"
+                        onClick={() =>
+                          setFlippedMistakeIds((prev) => ({
+                            ...prev,
+                            [m.questionId]: !isFlipped,
+                          }))
+                        }
+                        className="rounded-full bg-[#111315] px-3.5 py-1.5 text-xs font-semibold text-white"
+                      >
+                        {isFlipped ? "Hide answer" : "Flip answer"}
+                      </button>
+                      <Link
+                        href={`/playlists?subject=${encodeURIComponent(m.subject)}&chapter=${encodeURIComponent(m.chapter)}`}
+                        className="rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3 py-1.5 text-xs font-semibold text-[#2E740E] hover:bg-[#EDFBE2]"
+                      >
+                        Watch video →
+                      </Link>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={async () => {
+                        const res = await fetch("/api/daily/bookmark", {
+                          method: "POST",
+                          headers: { "Content-Type": "application/json" },
+                          body: JSON.stringify({ questionId: m.questionId }),
+                        });
+                        if (res.ok) {
+                          setSavedMistakes((prev) =>
+                            prev.filter((x) => x.questionId !== m.questionId)
+                          );
+                        }
+                      }}
+                      className="text-xs font-medium text-[var(--ink-muted)] hover:text-[var(--error-rust)]"
+                    >
+                      Remove
+                    </button>
+                  </div>
+                </article>
+              );
+            })}
+          </div>
+        </section>
       )}
 
       {logs.length > 0 && (

@@ -12,6 +12,8 @@ import {
   ChevronDown,
   ChevronRight,
   BookOpen,
+  Sparkles,
+  Trophy,
 } from "lucide-react";
 
 export interface CatalogTestItem {
@@ -50,9 +52,19 @@ export interface PreviousAttemptItem {
   startedAt: string;
 }
 
+export interface ChapterWeightageItem {
+  chapterId: string;
+  chapter: string;
+  subject: "MATHS" | "PHYSICS" | "CHEMISTRY";
+  total: number;
+  byYear: Record<string, number>;
+}
+
 interface TestsCatalogViewProps {
   tests: CatalogTestItem[];
   attempts: PreviousAttemptItem[];
+  weightageRows?: ChapterWeightageItem[];
+  weightageYears?: string[];
 }
 
 const SUBJECT_META: Record<
@@ -74,7 +86,16 @@ const DEFAULT_EXPANDED_UNITS = new Set([
   "general",
 ]);
 
-export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
+export function TestsCatalogView({
+  tests,
+  attempts,
+  weightageRows = [],
+  weightageYears = [],
+}: TestsCatalogViewProps) {
+  const [weightageSubject, setWeightageSubject] = useState<
+    "ALL" | "MATHS" | "PHYSICS" | "CHEMISTRY"
+  >("ALL");
+  const [showWeightage, setShowWeightage] = useState(true);
   const [targetFilter, setTargetFilter] = useState<"ALL" | "AP" | "TG" | "BOTH">(
     "ALL"
   );
@@ -114,6 +135,13 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
       };
     });
   }, [tests]);
+
+  const totalChapters = subjectProgress.reduce((s, p) => s + p.total, 0);
+  const totalCompletedChapters = subjectProgress.reduce(
+    (s, p) => s + p.completed,
+    0
+  );
+  const totalMocksCount = tests.filter((t) => t.mode === "FULL_MOCK").length;
 
   const filtered = useMemo(() => {
     return tests.filter((t) => {
@@ -246,32 +274,34 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
   };
 
   return (
-    <div className="space-y-10">
-      <header className="flex flex-wrap items-end justify-between gap-4 border-b border-[var(--border-rule)] pb-5">
+    <div className="space-y-8">
+      {/* Header + Exam Target Pills */}
+      <header className="flex flex-wrap items-end justify-between gap-4">
         <div>
-          <p className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[var(--accent-forest)]">
-            <span
-              className="h-[2px] w-5 bg-[var(--pencil-line)]"
-              aria-hidden="true"
-            />
-            <span>Timed Testing &amp; Syllabus Roadmap</span>
-          </p>
-          <h1 className="mt-2 font-serif text-3xl font-semibold text-[var(--ink-primary)] sm:text-4xl">
+          <h1 className="font-serif text-4xl font-semibold tracking-tight text-[var(--ink-primary)] sm:text-5xl">
             Tests &amp; Mock Papers
           </h1>
+          <p className="mt-2 text-base text-[var(--ink-muted)] sm:text-lg">
+            Timed EAPCET mocks and chapter-wise drills across Maths, Physics,
+            and Chemistry.
+          </p>
         </div>
 
-        <div className="flex flex-wrap gap-2">
+        <div
+          role="group"
+          aria-label="Exam target filter"
+          className="inline-flex rounded-full border border-[var(--border-rule)] bg-[var(--bg-surface)] p-1 shadow-xs"
+        >
           {(["ALL", "AP", "TG", "BOTH"] as const).map((code) => (
             <button
               key={code}
               type="button"
               aria-pressed={targetFilter === code}
               onClick={() => setTargetFilter(code)}
-              className={`min-h-[40px] rounded-xl border px-3.5 text-xs font-semibold transition-colors ${
+              className={`min-h-[38px] rounded-full px-4 text-xs font-semibold transition-all ${
                 targetFilter === code
-                  ? "border-[var(--accent-forest)] bg-[var(--accent-forest)] text-[var(--accent-on-forest)]"
-                  : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-primary)] hover:border-[var(--border-strong)]"
+                  ? "bg-[#111315] text-white shadow-xs"
+                  : "text-[var(--ink-secondary)] hover:text-[var(--ink-primary)]"
               }`}
             >
               {code}
@@ -280,45 +310,144 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
         </div>
       </header>
 
-      {/* Subject Readiness Strip */}
-      <section aria-label="Syllabus progress by subject" className="grid gap-3 sm:grid-cols-3">
-        {subjectProgress.map((sp) => {
-          const active = subjectFilter === sp.subject;
-          return (
+      {/* Top Bento Row: Syllabus Readiness (3-segment green bars) + 2 Spotlight Cards */}
+      <section
+        aria-label="Syllabus progress by subject"
+        className="grid grid-cols-1 gap-5 lg:grid-cols-[1.25fr_1fr]"
+      >
+        {/* Left: Syllabus Readiness Bento Card */}
+        <div className="rounded-[28px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 shadow-xs sm:p-7">
+          <div className="flex flex-wrap items-baseline justify-between gap-3">
+            <div>
+              <p className="text-xs font-semibold uppercase tracking-wider text-[var(--ink-muted)]">
+                Syllabus Roadmap
+              </p>
+              <div className="mt-2 flex items-baseline gap-2">
+                <span className="text-5xl font-semibold tracking-tight tabular-nums text-[var(--ink-primary)] sm:text-6xl">
+                  {totalChapters}
+                </span>
+                <span className="text-lg font-medium text-[var(--ink-muted)]">
+                  chapters
+                </span>
+              </div>
+            </div>
+            <p className="text-sm font-semibold tabular-nums text-[var(--accent-forest)]">
+              {totalCompletedChapters} completed
+            </p>
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+            {subjectProgress.map((sp, i) => {
+              const active = subjectFilter === sp.subject;
+              const barGradient =
+                i === 0
+                  ? "from-[#C7F984] to-[#8CE043]"
+                  : i === 1
+                    ? "from-[#9EEB54] to-[#65C92A]"
+                    : "from-[#78D64B] to-[#46A818]";
+
+              return (
+                <button
+                  key={sp.subject}
+                  type="button"
+                  aria-pressed={active}
+                  onClick={() =>
+                    selectSubject(
+                      subjectFilter === sp.subject ? "ALL" : sp.subject
+                    )
+                  }
+                  className={`rounded-2xl border p-3.5 text-left transition-all ${
+                    active
+                      ? "border-[#111315] bg-[#111315] text-white shadow-sm"
+                      : "border-[var(--border-rule)] bg-[var(--bg-paper)] hover:border-[var(--border-strong)]"
+                  }`}
+                >
+                  <div className="relative h-9 overflow-hidden rounded-xl bg-[var(--bg-subtle)]">
+                    <div
+                      className={`h-full rounded-xl bg-gradient-to-r ${barGradient} transition-all duration-500`}
+                      style={{
+                        width: `${sp.completed > 0 ? Math.max(sp.pct, 18) : 16}%`,
+                        opacity: sp.completed > 0 ? 1 : 0.45,
+                      }}
+                    />
+                    <span
+                      className="absolute right-2.5 top-1/2 h-2 w-2 -translate-y-1/2 rounded-full bg-white/90 shadow-xs"
+                      aria-hidden="true"
+                    />
+                  </div>
+                  <div className="mt-2.5 flex items-center justify-between gap-2">
+                    <span
+                      className={`text-xs font-semibold ${
+                        active ? "text-white" : "text-[var(--ink-primary)]"
+                      }`}
+                    >
+                      {sp.label}
+                    </span>
+                    <span
+                      className={`text-xs font-semibold tabular-nums ${
+                        active ? "text-white/80" : "text-[var(--ink-muted)]"
+                      }`}
+                    >
+                      {sp.completed} / {sp.total} chapters
+                    </span>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+
+        {/* Right: Two Spotlight Cards (Lime-Green + Charcoal) */}
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+          <div className="flex flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-6 text-white shadow-sm">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
+                <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Exam Pattern</span>
+              </span>
+              <p className="mt-4 text-4xl font-semibold tabular-nums">
+                {totalMocksCount}
+              </p>
+              <h2 className="mt-1 text-base font-semibold">Full Mock Papers</h2>
+              <p className="mt-1 text-xs leading-relaxed text-white/90">
+                160Q • 180 min server-timed CBT drills.
+              </p>
+            </div>
             <button
-              key={sp.subject}
               type="button"
-              aria-pressed={active}
-              onClick={() =>
-                selectSubject(subjectFilter === sp.subject ? "ALL" : sp.subject)
-              }
-              className={`rounded-2xl border p-4 text-left transition-all ${
-                active
-                  ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] shadow-sm"
-                  : "border-[var(--border-rule)] bg-[var(--bg-surface)] hover:border-[var(--border-strong)]"
-              }`}
+              onClick={() => setModeFilter("FULL_MOCK")}
+              className="mt-5 inline-flex min-h-[38px] w-fit items-center rounded-full bg-[#111315] px-4 text-xs font-semibold text-white transition-transform hover:scale-105"
             >
-              <div className="flex items-center justify-between gap-2">
-                <span className="text-xs font-semibold uppercase tracking-wider text-[var(--accent-forest)]">
-                  {sp.label}
-                </span>
-                <span className="text-xs font-semibold tabular-nums text-[var(--ink-secondary)]">
-                  {sp.completed} / {sp.total} chapters
-                </span>
-              </div>
-              <div className="mt-2.5 h-2 w-full overflow-hidden rounded-full bg-[var(--bg-subtle)]">
-                <div
-                  className="h-full rounded-full bg-[var(--accent-forest)] transition-all"
-                  style={{ width: `${sp.pct}%` }}
-                />
-              </div>
+              View mocks →
             </button>
-          );
-        })}
+          </div>
+
+          <div className="flex flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#484C46] to-[#1D201D] p-6 text-white shadow-sm">
+            <div>
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/90">
+                <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>History</span>
+              </span>
+              <p className="mt-4 text-4xl font-semibold tabular-nums">
+                {attempts.length}
+              </p>
+              <h2 className="mt-1 text-base font-semibold">Saved Attempts</h2>
+              <p className="mt-1 text-xs leading-relaxed text-white/80">
+                Resume active tests or review solutions.
+              </p>
+            </div>
+            <a
+              href="#attempts-heading"
+              className="mt-5 inline-flex min-h-[38px] w-fit items-center rounded-full bg-white/15 px-4 text-xs font-semibold text-white hover:bg-white/25"
+            >
+              Jump to history ↓
+            </a>
+          </div>
+        </div>
       </section>
 
       {/* Mode, Subject & Search Filters */}
-      <div className="space-y-3">
+      <div className="space-y-4 rounded-[26px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap gap-2">
             {(
@@ -335,10 +464,10 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                 type="button"
                 aria-pressed={modeFilter === mode}
                 onClick={() => setModeFilter(mode)}
-                className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-medium transition-colors ${
+                className={`min-h-[40px] rounded-full border px-4 text-xs font-semibold transition-all ${
                   modeFilter === mode
-                    ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
-                    : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)]"
+                    ? "border-[#111315] bg-[#111315] text-white shadow-xs"
+                    : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
                 }`}
               >
                 {label}
@@ -360,10 +489,10 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                 type="button"
                 aria-pressed={subjectFilter === subj}
                 onClick={() => selectSubject(subj)}
-                className={`min-h-[38px] rounded-xl border px-3.5 text-xs font-medium transition-colors ${
+                className={`min-h-[40px] rounded-full border px-4 text-xs font-semibold transition-all ${
                   subjectFilter === subj
-                    ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)] text-[var(--accent-forest)]"
-                    : "border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)]"
+                    ? "border-[#111315] bg-[#111315] text-white shadow-xs"
+                    : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
                 }`}
               >
                 {label}
@@ -373,9 +502,9 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
         </div>
 
         {/* Instant chapter search */}
-        <div className="relative max-w-md">
+        <div className="relative max-w-lg">
           <Search
-            className="pointer-events-none absolute left-3.5 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--ink-muted)]"
+            className="pointer-events-none absolute left-4 top-1/2 h-4 w-4 -translate-y-1/2 text-[var(--ink-muted)]"
             aria-hidden="true"
           />
           <input
@@ -384,14 +513,14 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search chapters (e.g. Matrices, Optics, Bonding)..."
             aria-label="Search chapters"
-            className="min-h-[42px] w-full rounded-xl border border-[var(--border-rule)] bg-[var(--bg-surface)] py-2 pl-10 pr-10 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[var(--accent-forest)] focus:outline-none"
+            className="min-h-[46px] w-full rounded-full border border-[var(--border-rule)] bg-[var(--bg-paper)] py-2.5 pl-11 pr-11 text-sm text-[var(--ink-primary)] placeholder:text-[var(--ink-muted)] focus:border-[#111315] focus:outline-none"
           />
           {searchQuery && (
             <button
               type="button"
               onClick={() => setSearchQuery("")}
               aria-label="Clear chapter search"
-              className="absolute right-2 top-1/2 flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-lg text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
+              className="absolute right-2.5 top-1/2 flex h-8 w-8 -translate-y-1/2 items-center justify-center rounded-full text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
             >
               <X className="h-4 w-4" aria-hidden="true" />
             </button>
@@ -399,58 +528,171 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
         </div>
       </div>
 
+      {/* Year-by-Year Chapter Weightage Graph */}
+      {weightageRows.length > 0 && (
+        <section
+          aria-labelledby="weightage-heading"
+          className="rounded-[28px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm sm:p-6"
+        >
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <h2
+                id="weightage-heading"
+                className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+              >
+                Year-by-Year Chapter Weightage
+              </h2>
+              <p className="text-xs text-[var(--ink-secondary)]">
+                Top chapters ranked by real EAPCET PYQ frequency across{" "}
+                {weightageYears.join(", ")}
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2">
+              {(["ALL", "MATHS", "PHYSICS", "CHEMISTRY"] as const).map((sub) => (
+                <button
+                  key={sub}
+                  type="button"
+                  onClick={() => setWeightageSubject(sub)}
+                  className={`min-h-[34px] rounded-full border px-3 text-xs font-semibold transition-colors ${
+                    weightageSubject === sub
+                      ? "border-[#111315] bg-[#111315] text-white"
+                      : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                  }`}
+                >
+                  {sub === "ALL" ? "All" : SUBJECT_META[sub].short}
+                </button>
+              ))}
+              <button
+                type="button"
+                onClick={() => setShowWeightage((s) => !s)}
+                className="min-h-[34px] rounded-full border border-[var(--border-rule)] bg-[var(--bg-paper)] px-3 text-xs font-semibold text-[var(--ink-primary)]"
+              >
+                {showWeightage ? "Hide chart" : "Show chart"}
+              </button>
+            </div>
+          </div>
+
+          {showWeightage && (() => {
+            const topRows = weightageRows
+              .filter(
+                (r) =>
+                  weightageSubject === "ALL" || r.subject === weightageSubject
+              )
+              .slice(0, 10);
+            const maxTotal = Math.max(1, ...topRows.map((r) => r.total));
+            const yearColors = [
+              "bg-[#65C92A]",
+              "bg-[#111315]",
+              "bg-[#3B8B16]",
+              "bg-[#9BE75B]",
+            ];
+            return (
+              <div className="mt-5 space-y-3">
+                <div className="flex flex-wrap items-center gap-3 text-xs">
+                  {weightageYears.map((yr, idx) => (
+                    <span
+                      key={yr}
+                      className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink-secondary)]"
+                    >
+                      <span
+                        className={`h-2.5 w-2.5 rounded-full ${yearColors[idx % yearColors.length]}`}
+                        aria-hidden="true"
+                      />
+                      {yr} PYQs
+                    </span>
+                  ))}
+                </div>
+                <div className="space-y-2.5">
+                  {topRows.map((row) => (
+                    <div
+                      key={`${row.subject}:${row.chapterId}`}
+                      className="grid items-center gap-3 sm:grid-cols-[240px_1fr_72px]"
+                    >
+                      <div className="flex items-center gap-2 truncate text-xs font-medium text-[var(--ink-primary)]">
+                        <span className="shrink-0 rounded-full bg-[#EDFBE2] px-2 py-0.5 text-[10px] font-bold text-[#2E740E]">
+                          {SUBJECT_META[row.subject].short}
+                        </span>
+                        <span className="truncate">{row.chapter}</span>
+                      </div>
+                      <div className="flex h-5 w-full overflow-hidden rounded-full bg-[var(--bg-paper)] ring-1 ring-[var(--border-rule)]">
+                        {weightageYears.map((yr, idx) => {
+                          const cnt = row.byYear[yr] ?? 0;
+                          if (cnt === 0) return null;
+                          const pct = (cnt / maxTotal) * 100;
+                          return (
+                            <div
+                              key={yr}
+                              style={{ width: `${pct}%` }}
+                              title={`${yr}: ${cnt} PYQs`}
+                              className={`h-full transition-all ${yearColors[idx % yearColors.length]}`}
+                            />
+                          );
+                        })}
+                      </div>
+                      <div className="text-right font-mono text-xs font-semibold tabular-nums text-[var(--ink-primary)]">
+                        {row.total} Qs
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            );
+          })()}
+        </section>
+      )}
+
       {/* Full Mocks Section */}
       <section aria-labelledby="mocks-heading" className="space-y-4">
         <h2
           id="mocks-heading"
-          className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+          className="font-serif text-2xl font-semibold text-[var(--ink-primary)]"
         >
           Exam-Pattern Full Mocks
         </h2>
         {fullMocks.length === 0 ? (
-          <p className="text-sm text-[var(--ink-muted)]">
+          <p className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 text-sm text-[var(--ink-muted)]">
             No full mocks match the current filter.
           </p>
         ) : (
-          <div className="divide-y divide-[var(--border-rule)] border-y border-[var(--border-rule)]">
+          <div className="grid gap-4 md:grid-cols-2">
             {fullMocks.map((t) => (
               <div
                 key={t.id}
-                className="flex flex-col justify-between gap-4 py-5 sm:flex-row sm:items-center"
+                className="flex flex-col justify-between gap-4 rounded-[26px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 shadow-xs"
               >
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="text-xs font-semibold uppercase tracking-wide text-[var(--accent-forest)]">
+                    <span className="rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[var(--accent-forest)]">
                       {t.examTarget} • {t.year}
                     </span>
                     {t.isExamPattern && (
-                      <span className="rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-semibold text-[var(--accent-forest)]">
+                      <span className="rounded-full bg-[#111315] px-3 py-1 text-xs font-semibold text-white">
                         Exam Pattern
                       </span>
                     )}
                     {t.isSample && (
-                      <span className="rounded-md bg-[var(--accent-marigold)] px-2 py-0.5 text-xs font-bold text-[var(--accent-marigold-ink)]">
+                      <span className="rounded-full bg-[var(--accent-marigold)] px-3 py-1 text-xs font-bold text-[var(--accent-marigold-ink)]">
                         SAMPLE
                       </span>
                     )}
                   </div>
-                  <h3 className="mt-1 text-lg font-semibold text-[var(--ink-primary)]">
+                  <h3 className="mt-3 text-xl font-semibold text-[var(--ink-primary)]">
                     {t.title}
                   </h3>
-                  <p className="mt-1 flex items-center gap-3 text-xs text-[var(--ink-muted)]">
-                    <span className="inline-flex items-center gap-1 tabular-nums">
-                      <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                  <p className="mt-2 flex items-center gap-4 text-sm text-[var(--ink-muted)]">
+                    <span className="inline-flex items-center gap-1.5 tabular-nums">
+                      <Clock className="h-4 w-4" aria-hidden="true" />
                       {t.durationMinutes} min
                     </span>
-                    <span className="inline-flex items-center gap-1 tabular-nums">
-                      <FileText className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span className="inline-flex items-center gap-1.5 tabular-nums">
+                      <FileText className="h-4 w-4" aria-hidden="true" />
                       {t.totalQuestions} questions
                     </span>
                   </p>
                   {!t.available && t.availabilityNote && (
-                    <p className="mt-2 flex items-center gap-1.5 text-xs text-[var(--error-rust)]">
+                    <p className="mt-3 flex items-center gap-1.5 text-xs text-[var(--error-rust)]">
                       <AlertCircle
-                        className="h-3.5 w-3.5 shrink-0"
+                        className="h-4 w-4 shrink-0"
                         aria-hidden="true"
                       />
                       <span>{t.availabilityNote}</span>
@@ -458,18 +700,20 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                   )}
                 </div>
 
-                {t.available ? (
-                  <Link
-                    href={`/tests/${t.id}`}
-                    className="inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-xl bg-[var(--accent-forest)] px-5 py-2.5 text-sm font-semibold text-[var(--accent-on-forest)]"
-                  >
-                    Open briefing →
-                  </Link>
-                ) : (
-                  <span className="inline-flex min-h-[40px] shrink-0 items-center rounded-xl border border-[var(--border-rule)] px-4 text-xs font-medium text-[var(--ink-muted)]">
-                    Unavailable
-                  </span>
-                )}
+                <div>
+                  {t.available ? (
+                    <Link
+                      href={`/tests/${t.id}`}
+                      className="inline-flex min-h-[44px] items-center justify-center rounded-full bg-[#111315] px-6 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                    >
+                      Open briefing →
+                    </Link>
+                  ) : (
+                    <span className="inline-flex min-h-[40px] items-center rounded-full border border-[var(--border-rule)] px-4 text-xs font-medium text-[var(--ink-muted)]">
+                      Unavailable
+                    </span>
+                  )}
+                </div>
               </div>
             ))}
           </div>
@@ -482,11 +726,11 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
           <div>
             <h2
               id="practice-heading"
-              className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+              className="font-serif text-2xl font-semibold text-[var(--ink-primary)]"
             >
               Syllabus Roadmap &amp; Chapter Practice
             </h2>
-            <p className="mt-1 text-xs text-[var(--ink-muted)]">
+            <p className="mt-1 text-sm text-[var(--ink-muted)]">
               Organized by official TS &amp; AP EAPCET units. Select a unit to
               expand its chapter drills.
             </p>
@@ -497,14 +741,14 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
               <button
                 type="button"
                 onClick={expandAllUnits}
-                className="min-h-[36px] rounded-lg border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                className="min-h-[38px] rounded-full border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 text-xs font-semibold text-[var(--ink-secondary)] hover:border-[#111315] hover:text-[var(--ink-primary)]"
               >
                 Expand all
               </button>
               <button
                 type="button"
                 onClick={collapseAllUnits}
-                className="min-h-[36px] rounded-lg border border-[var(--border-rule)] bg-[var(--bg-surface)] px-3 text-xs font-medium text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
+                className="min-h-[38px] rounded-full border border-[var(--border-rule)] bg-[var(--bg-surface)] px-4 text-xs font-semibold text-[var(--ink-secondary)] hover:border-[#111315] hover:text-[var(--ink-primary)]"
               >
                 Collapse all
               </button>
@@ -513,25 +757,24 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
         </div>
 
         {groupedPractice.length === 0 ? (
-          <p className="rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 text-sm text-[var(--ink-muted)]">
+          <p className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 text-sm text-[var(--ink-muted)]">
             No chapters match your current filter. Try clearing the search or
             switching subjects.
           </p>
         ) : (
           <div className="space-y-8">
             {groupedPractice.map((subjGroup) => (
-              <div key={subjGroup.subjectKey} className="space-y-3">
-                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-rule)] pb-2">
-                  <div className="flex items-center gap-2">
-                    <BookOpen
-                      className="h-4 w-4 text-[var(--accent-forest)]"
-                      aria-hidden="true"
-                    />
-                    <h3 className="font-serif text-lg font-semibold text-[var(--ink-primary)]">
+              <div key={subjGroup.subjectKey} className="space-y-3.5">
+                <div className="flex flex-wrap items-center justify-between gap-2 border-b border-[var(--border-rule)] pb-2.5">
+                  <div className="flex items-center gap-2.5">
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-[var(--bg-subtle)] text-[var(--accent-forest)]">
+                      <BookOpen className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <h3 className="font-serif text-xl font-semibold text-[var(--ink-primary)]">
                       {subjGroup.subjectLabel}
                     </h3>
                   </div>
-                  <span className="text-xs font-medium tabular-nums text-[var(--ink-muted)]">
+                  <span className="rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-xs font-semibold tabular-nums text-[var(--accent-forest)]">
                     {subjGroup.completedCount} / {subjGroup.totalCount} completed
                   </span>
                 </div>
@@ -546,19 +789,19 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                     return (
                       <div
                         key={unit.unitKey}
-                        className="overflow-hidden rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-surface)]"
+                        className="overflow-hidden rounded-[26px] border border-[var(--border-rule)] bg-[var(--bg-surface)] shadow-xs"
                       >
                         <button
                           type="button"
                           aria-expanded={expanded}
                           aria-controls={`unit-panel-${unit.unitKey}`}
                           onClick={() => toggleUnit(unit.unitKey)}
-                          className="flex min-h-[48px] w-full items-center justify-between gap-3 px-4 py-3 text-left transition-colors hover:bg-[var(--bg-subtle)]"
+                          className="flex min-h-[54px] w-full items-center justify-between gap-3 px-5 py-3.5 text-left transition-colors hover:bg-[var(--bg-paper)]"
                         >
-                          <div className="flex items-center gap-2.5">
+                          <div className="flex items-center gap-3">
                             {expanded ? (
                               <ChevronDown
-                                className="h-4 w-4 shrink-0 text-[var(--accent-forest)]"
+                                className="h-4 w-4 shrink-0 text-[#111315]"
                                 aria-hidden="true"
                               />
                             ) : (
@@ -567,11 +810,11 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                                 aria-hidden="true"
                               />
                             )}
-                            <span className="text-sm font-semibold text-[var(--ink-primary)]">
+                            <span className="text-base font-semibold text-[var(--ink-primary)]">
                               {unit.unitLabel}
                             </span>
                           </div>
-                          <span className="shrink-0 rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-medium tabular-nums text-[var(--ink-secondary)]">
+                          <span className="shrink-0 rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-xs font-semibold tabular-nums text-[var(--accent-forest)]">
                             {unitCompleted > 0
                               ? `${unitCompleted}/${unit.items.length} done`
                               : `${unit.items.length} chapters`}
@@ -581,7 +824,7 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                         {expanded && (
                           <div
                             id={`unit-panel-${unit.unitKey}`}
-                            className="grid grid-cols-1 gap-3 border-t border-[var(--border-rule)] bg-[var(--bg-paper)] p-3 sm:grid-cols-2 sm:p-4 [content-visibility:auto]"
+                            className="grid grid-cols-1 gap-3.5 border-t border-[var(--border-rule)] bg-[var(--bg-paper)] p-4 sm:grid-cols-2 sm:p-5 [content-visibility:auto]"
                           >
                             {unit.items.map((t) => {
                               const chapterNum =
@@ -592,13 +835,13 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                               return (
                                 <div
                                   key={t.id}
-                                  className="flex flex-col justify-between rounded-xl border border-[var(--border-rule)] bg-[var(--bg-surface)] p-4 transition-colors hover:border-[var(--border-strong)]"
+                                  className="flex flex-col justify-between rounded-[22px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 transition-all hover:border-[#111315]"
                                 >
                                   <div>
                                     <div className="flex flex-wrap items-center justify-between gap-2">
                                       <span className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wide text-[var(--accent-forest)]">
                                         {chapterNum && (
-                                          <span className="rounded-md bg-[var(--bg-subtle)] px-1.5 py-0.5 font-mono text-[11px] tabular-nums text-[var(--accent-forest)]">
+                                          <span className="rounded-full bg-[#111315] px-2.5 py-0.5 font-mono text-[11px] tabular-nums text-white">
                                             CH {chapterNum}
                                           </span>
                                         )}
@@ -608,9 +851,9 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                                       </span>
                                       <div className="flex items-center gap-1.5">
                                         {t.completedCount > 0 && (
-                                          <span className="inline-flex items-center gap-1 rounded-md bg-[var(--bg-subtle)] px-2 py-0.5 text-xs font-semibold text-[var(--accent-forest)]">
+                                          <span className="inline-flex items-center gap-1 rounded-full bg-[var(--bg-subtle)] px-2.5 py-0.5 text-xs font-semibold text-[var(--accent-forest)]">
                                             <CheckCircle2
-                                              className="h-3 w-3"
+                                              className="h-3.5 w-3.5"
                                               aria-hidden="true"
                                             />
                                             {t.bestScore !== null
@@ -619,33 +862,33 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                                           </span>
                                         )}
                                         {t.isSample && (
-                                          <span className="rounded-md bg-[var(--accent-marigold)] px-2 py-0.5 text-xs font-bold text-[var(--accent-marigold-ink)]">
+                                          <span className="rounded-full bg-[var(--accent-marigold)] px-2.5 py-0.5 text-xs font-bold text-[var(--accent-marigold-ink)]">
                                             SAMPLE
                                           </span>
                                         )}
                                       </div>
                                     </div>
 
-                                    <h4 className="mt-2 break-words text-base font-semibold text-[var(--ink-primary)]">
+                                    <h4 className="mt-3 break-words text-lg font-semibold text-[var(--ink-primary)]">
                                       {t.title}
                                     </h4>
-                                    <p className="mt-1 text-xs tabular-nums text-[var(--ink-muted)]">
+                                    <p className="mt-1.5 text-xs font-medium tabular-nums text-[var(--ink-muted)]">
                                       {t.totalQuestions}Q • {t.durationMinutes}{" "}
                                       min • +{t.marksPerCorrect}/-
                                       {t.negativeMarks}
                                     </p>
                                   </div>
 
-                                  <div className="mt-3">
+                                  <div className="mt-4">
                                     {t.available ? (
                                       <Link
                                         href={`/tests/${t.id}`}
-                                        className="inline-flex min-h-[40px] items-center justify-center rounded-xl bg-[var(--accent-forest)] px-4 py-2 text-xs font-semibold text-[var(--accent-on-forest)] hover:bg-[var(--accent-forest-hover)]"
+                                        className="inline-flex min-h-[42px] items-center justify-center rounded-full bg-[#111315] px-5 py-2 text-xs font-semibold text-white transition-opacity hover:opacity-90"
                                       >
                                         View instructions →
                                       </Link>
                                     ) : t.questionsPending ? (
-                                      <span className="inline-flex items-center rounded-lg border border-[var(--border-rule)] bg-[var(--bg-subtle)] px-3 py-1.5 text-xs font-medium text-[var(--ink-secondary)]">
+                                      <span className="inline-flex items-center rounded-full border border-[var(--border-rule)] bg-[var(--bg-subtle)] px-3.5 py-1.5 text-xs font-semibold text-[var(--accent-forest)]">
                                         {t.availabilityNote ??
                                           "Questions coming soon."}
                                       </span>
@@ -675,26 +918,26 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
       <section aria-labelledby="attempts-heading" className="space-y-4">
         <h2
           id="attempts-heading"
-          className="font-serif text-xl font-semibold text-[var(--ink-primary)]"
+          className="font-serif text-2xl font-semibold text-[var(--ink-primary)]"
         >
           Previous Attempts
         </h2>
         {attempts.length === 0 ? (
-          <p className="text-sm text-[var(--ink-secondary)]">
+          <p className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 text-sm text-[var(--ink-secondary)]">
             You haven’t started a timed test yet.
           </p>
         ) : (
-          <ul className="divide-y divide-[var(--border-rule)] border-y border-[var(--border-rule)]">
+          <ul className="space-y-3">
             {attempts.map((a) => (
               <li
                 key={a.id}
-                className="flex flex-wrap items-center justify-between gap-3 py-4 text-sm"
+                className="flex flex-wrap items-center justify-between gap-3 rounded-[22px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 text-sm shadow-xs"
               >
                 <div>
-                  <p className="font-semibold text-[var(--ink-primary)]">
+                  <p className="text-base font-semibold text-[var(--ink-primary)]">
                     {a.testTitle}
                   </p>
-                  <p className="text-xs text-[var(--ink-muted)]">
+                  <p className="mt-0.5 text-xs text-[var(--ink-muted)]">
                     {a.startedAt.slice(0, 16).replace("T", " ")} UTC •{" "}
                     {a.status}
                   </p>
@@ -702,17 +945,17 @@ export function TestsCatalogView({ tests, attempts }: TestsCatalogViewProps) {
                 {a.status === "IN_PROGRESS" ? (
                   <Link
                     href={`/attempts/${a.id}`}
-                    className="inline-flex min-h-[40px] items-center rounded-xl bg-[var(--accent-forest)] px-4 text-xs font-semibold text-[var(--accent-on-forest)]"
+                    className="inline-flex min-h-[42px] items-center rounded-full bg-[#111315] px-5 text-xs font-semibold text-white"
                   >
                     Resume attempt
                   </Link>
                 ) : (
                   <Link
                     href={`/attempts/${a.id}/result`}
-                    className="inline-flex min-h-[40px] items-center gap-2 rounded-xl border border-[var(--border-strong)] px-4 text-xs font-semibold text-[var(--ink-primary)]"
+                    className="inline-flex min-h-[42px] items-center gap-2 rounded-full border border-[var(--border-strong)] px-5 text-xs font-semibold text-[var(--ink-primary)] hover:border-[#111315]"
                   >
                     <CheckCircle2
-                      className="h-3.5 w-3.5 text-[var(--accent-forest)]"
+                      className="h-4 w-4 text-[var(--accent-forest)]"
                       aria-hidden="true"
                     />
                     <span className="tabular-nums">

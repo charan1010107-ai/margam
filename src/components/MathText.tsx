@@ -11,12 +11,13 @@ interface MathTextProps {
 type Segment =
   | { type: "text"; value: string }
   | { type: "inline"; value: string }
-  | { type: "display"; value: string };
+  | { type: "display"; value: string }
+  | { type: "diagram"; value: string };
 
 function splitMathSegments(input: string): Segment[] {
   const segments: Segment[] = [];
-  // Match $$...$$ first, then $...$
-  const pattern = /(\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g;
+  // Match [Diagram: ...], $$...$$, or $...$
+  const pattern = /(\[Diagram:\s*[^\]]+\]|\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
 
@@ -28,7 +29,12 @@ function splitMathSegments(input: string): Segment[] {
       });
     }
     const token = match[0];
-    if (token.startsWith("$$") && token.endsWith("$$")) {
+    if (token.startsWith("[Diagram:")) {
+      segments.push({
+        type: "diagram",
+        value: token.slice(1, -1).trim(),
+      });
+    } else if (token.startsWith("$$") && token.endsWith("$$")) {
       segments.push({
         type: "display",
         value: token.slice(2, -2).trim(),
@@ -53,17 +59,28 @@ function splitMathSegments(input: string): Segment[] {
 }
 
 /**
- * Renders prose with inline ($...$) and display ($$...$$) KaTeX math.
+ * Renders prose with inline ($...$) and display ($$...$$) KaTeX math,
+ * preserving line breaks and formatting [Diagram: ...] notes cleanly.
  * Unsafe KaTeX commands (\href, \url, \htmlClass, \htmlStyle, etc.) are disabled via trust: false.
  */
 export function MathText({ text, className }: MathTextProps) {
   const segments = useMemo(() => splitMathSegments(text), [text]);
 
   return (
-    <span className={className}>
+    <span className={`whitespace-pre-line break-words ${className ?? ""}`}>
       {segments.map((seg, idx) => {
         if (seg.type === "text") {
           return <span key={idx}>{seg.value}</span>;
+        }
+        if (seg.type === "diagram") {
+          return (
+            <span
+              key={idx}
+              className="my-2 block rounded-xl border border-[var(--border-rule)] bg-[var(--bg-paper)] px-3.5 py-2.5 text-sm leading-relaxed text-[var(--ink-secondary)]"
+            >
+              {seg.value}
+            </span>
+          );
         }
         const html = katex.renderToString(seg.value, {
           displayMode: seg.type === "display",
