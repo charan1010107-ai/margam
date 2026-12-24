@@ -134,7 +134,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
           </header>
 
           {/* Desktop horizontal pill navigation */}
-          <div className="mx-auto hidden w-full max-w-[1480px] items-center justify-between gap-4 px-8 pt-6 md:flex">
+          <div className="mx-auto hidden w-full max-w-[1440px] items-center justify-between gap-4 px-6 pt-5 md:flex">
             <nav
               aria-label="App navigation"
               className="flex flex-wrap items-center gap-2.5"
@@ -172,7 +172,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
             )}
           </div>
 
-          <main className="mx-auto w-full max-w-[1480px] flex-1 px-[18px] py-6 sm:px-8 sm:py-7">
+          <main className="mx-auto w-full max-w-[1440px] flex-1 px-[18px] py-5 sm:px-6 sm:py-6">
             {/* Explore sub-navigation exposing both Scholarships and Events & Workshops */}
             {showExploreBanner && (
               <div

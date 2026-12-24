@@ -244,13 +244,13 @@ export function DashboardView({
   }, [streak.last7Days]);
 
   return (
-    <div className="grid grid-cols-1 items-start gap-7 xl:grid-cols-[1fr_470px]">
+    <div className="grid grid-cols-1 items-start gap-6 xl:grid-cols-[1fr_410px]">
       {/* LEFT & CENTER BENTO CANVAS */}
       <div className="min-w-0 space-y-7">
         {/* Greeting + Exam Target Pill */}
         <header className="flex flex-wrap items-end justify-between gap-4">
           <div className="min-w-0">
-            <h1 className="font-serif text-4xl font-semibold tracking-tight text-[var(--ink-primary)] sm:text-5xl">
+            <h1 className="font-serif text-3xl font-semibold tracking-tight text-[var(--ink-primary)] sm:text-4xl">
               {nickname ? `Today’s notebook, ${nickname}` : "Today’s notebook"}
             </h1>
             <p className="mt-2 text-base text-[var(--ink-muted)] sm:text-lg">
@@ -559,11 +559,11 @@ export function DashboardView({
                 <div className="flex min-h-[230px] flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-6 text-white shadow-sm">
                   <div>
                     <div className="flex items-center justify-between gap-2">
-                      <span className="inline-flex items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold">
+                      <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold whitespace-nowrap">
                         <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
                         <span>Next step</span>
                       </span>
-                      <span className="text-xs font-medium text-white/85 tabular-nums">
+                      <span className="shrink-0 whitespace-nowrap text-xs font-medium text-white/85 tabular-nums">
                         {istDate}
                       </span>
                     </div>
