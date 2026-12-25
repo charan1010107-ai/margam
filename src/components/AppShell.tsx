@@ -10,6 +10,7 @@ import {
   Award,
   Compass,
   Settings,
+  TrendingUp,
 } from "lucide-react";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import { MargamMark } from "@/components/MargiIllustrations";
@@ -27,6 +28,11 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
   const desktopItems = [
     { href: "/dashboard", label: dict.shell.desktopNav.dashboard, Icon: Home },
     { href: "/tests", label: dict.shell.desktopNav.tests, Icon: FileText },
+    {
+      href: "/rank-predictor",
+      label: locale === "te" ? "ర్యాంక్ అంచనా" : "Rank Predictor",
+      Icon: TrendingUp,
+    },
     {
       href: "/flashcards",
       label: dict.shell.desktopNav.flashcards,
@@ -134,10 +140,10 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
           </header>
 
           {/* Desktop horizontal pill navigation */}
-          <div className="mx-auto hidden w-full max-w-[1440px] items-center justify-between gap-4 px-6 pt-5 md:flex">
+          <div className="mx-auto hidden w-full max-w-[1320px] items-center justify-between gap-3 px-6 pt-4 md:flex">
             <nav
               aria-label="App navigation"
-              className="flex flex-wrap items-center gap-2.5"
+              className="flex flex-wrap items-center gap-2"
             >
               {desktopItems.map(({ href, label }) => {
                 const active = isActive(href);
@@ -146,7 +152,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                     key={href}
                     href={href}
                     aria-current={active ? "page" : undefined}
-                    className={`inline-flex min-h-[42px] items-center rounded-full px-5 py-2 text-[15px] font-medium transition-all ${
+                    className={`inline-flex min-h-[36px] items-center rounded-full px-4 py-1.5 text-[13px] font-medium transition-all ${
                       active
                         ? "bg-[var(--ink-primary)] text-[var(--bg-surface)] shadow-sm"
                         : "border border-[var(--border-rule)] bg-[var(--bg-surface)] text-[var(--ink-secondary)] hover:border-[var(--border-strong)] hover:text-[var(--ink-primary)]"
@@ -172,7 +178,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
             )}
           </div>
 
-          <main className="mx-auto w-full max-w-[1440px] flex-1 px-[18px] py-5 sm:px-6 sm:py-6">
+          <main className="mx-auto w-full max-w-[1320px] flex-1 px-[18px] py-4 sm:px-6 sm:py-5">
             {/* Explore sub-navigation exposing both Scholarships and Events & Workshops */}
             {showExploreBanner && (
               <div

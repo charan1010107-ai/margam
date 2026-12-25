@@ -244,13 +244,13 @@ export function DashboardView({
   }, [streak.last7Days]);
 
   return (
-    <div className="grid grid-cols-1 items-start gap-6 xl:grid-cols-[1fr_410px]">
+    <div className="grid grid-cols-1 items-start gap-5 xl:grid-cols-[1fr_360px]">
       {/* LEFT & CENTER BENTO CANVAS */}
       <div className="min-w-0 space-y-7">
         {/* Greeting + Exam Target Pill */}
         <header className="flex flex-wrap items-end justify-between gap-4">
           <div className="min-w-0">
-            <h1 className="font-serif text-3xl font-semibold tracking-tight text-[var(--ink-primary)] sm:text-4xl">
+            <h1 className="font-serif text-2xl font-semibold tracking-tight text-[var(--ink-primary)] sm:text-3xl">
               {nickname ? `Today’s notebook, ${nickname}` : "Today’s notebook"}
             </h1>
             <p className="mt-2 text-base text-[var(--ink-muted)] sm:text-lg">
@@ -290,7 +290,7 @@ export function DashboardView({
           {/* Left: Big Editorial Metric + 3-Segment Subject Balance Bars */}
           <section
             aria-labelledby="perf-heading"
-            className="min-w-0 rounded-[28px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-7 shadow-xs"
+            className="min-w-0 rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs"
           >
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <div>
@@ -300,11 +300,11 @@ export function DashboardView({
                 >
                   Subject balance &amp; accuracy
                 </h2>
-                <div className="mt-2 flex items-baseline gap-1">
-                  <span className="font-sans text-6xl font-semibold tracking-tight tabular-nums text-[var(--ink-primary)] sm:text-7xl">
+                <div className="mt-1.5 flex items-baseline gap-1">
+                  <span className="font-sans text-4xl font-semibold tracking-tight tabular-nums text-[var(--ink-primary)] sm:text-5xl">
                     {overallAccuracy}
                   </span>
-                  <span className="text-3xl font-medium text-[var(--ink-muted)]">
+                  <span className="text-2xl font-medium text-[var(--ink-muted)]">
                     %
                   </span>
                 </div>
@@ -323,7 +323,7 @@ export function DashboardView({
             </div>
 
             {/* 3-Segment Gradient Pill Bars (Maths, Physics, Chemistry) */}
-            <div className="mt-7 grid grid-cols-3 gap-3">
+            <div className="mt-5 grid grid-cols-3 gap-3">
               {performance.map((p, i) => {
                 const pct =
                   p.attempted > 0
@@ -556,7 +556,7 @@ export function DashboardView({
             {bottomTab === "focus" ? (
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {/* Lime-Green Gradient Hero Card */}
-                <div className="flex min-h-[230px] flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-6 text-white shadow-sm">
+                <div className="flex min-h-[190px] flex-col justify-between rounded-[24px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-5 text-white shadow-sm">
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold whitespace-nowrap">
@@ -1019,11 +1019,11 @@ export function DashboardView({
                 </p>
               )}
 
-              <div className="mt-5 text-lg leading-relaxed text-[var(--ink-primary)] sm:text-xl">
+              <div className="mt-3 text-base leading-relaxed text-[var(--ink-primary)] sm:text-[17px]">
                 <MathText text={active.question.stem} />
               </div>
 
-              <fieldset className="mt-5 space-y-3">
+              <fieldset className="mt-4 space-y-2">
                 <legend className="sr-only">Choose an answer</legend>
                 {active.question.options.map((opt, idx) => {
                   const lockedSub = active.submission;
@@ -1040,7 +1040,7 @@ export function DashboardView({
                   return (
                     <label
                       key={opt.id}
-                      className={`flex min-h-[52px] cursor-pointer items-center gap-3.5 rounded-2xl border px-4 py-3 text-base transition-all ${
+                      className={`flex min-h-[42px] cursor-pointer items-center gap-3 rounded-xl border px-3.5 py-2 text-sm transition-all ${
                         lockedSub && isCorrectOpt
                           ? "border-[var(--accent-forest)] bg-[var(--bg-subtle)]"
                           : isWrongChosen

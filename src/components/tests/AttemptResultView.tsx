@@ -3,8 +3,9 @@
 import { useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { CheckCircle2, AlertCircle, Bookmark, RotateCcw } from "lucide-react";
+import { CheckCircle2, AlertCircle, Bookmark, RotateCcw, Trophy, TrendingUp } from "lucide-react";
 import type { TopicBreakdownRow } from "@/lib/test-scoring";
+import { predictEapcetRank, type SubjectScoreStat } from "@/lib/rank-predictor";
 import { MathText } from "@/components/MathText";
 
 export interface ResultQuestionReview {
@@ -132,6 +133,135 @@ export function AttemptResultView({
           <span>{retrying ? "Starting…" : "Retry as new attempt"}</span>
         </button>
       </div>
+
+      {/* Expected EAPCET Rank & Score Predictor */}
+      {(() => {
+        const subjectList: Array<"MATHS" | "PHYSICS" | "CHEMISTRY"> = [
+          "MATHS",
+          "PHYSICS",
+          "CHEMISTRY",
+        ];
+        const subjectStats: SubjectScoreStat[] = subjectList
+          .map((sub) => {
+            const subReviews = reviews.filter((r) => r.subject === sub);
+            const correct = subReviews.filter((r) => r.isCorrect).length;
+            const skipped = subReviews.filter((r) => r.selectedOptionId === null).length;
+            const incorrect = subReviews.length - correct - skipped;
+            return {
+              subject: sub,
+              correct,
+              incorrect,
+              skipped,
+              total: subReviews.length,
+            };
+          })
+          .filter((s) => s.total > 0);
+
+        const prediction = predictEapcetRank({
+          score,
+          maxScore,
+          subjectStats,
+        });
+
+        return (
+          <section
+            aria-labelledby="rank-predictor-heading"
+            className="grid gap-4 lg:grid-cols-12"
+          >
+            {/* Lime-Green Rank Band Card */}
+            <div className="flex flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#8BE148] via-[#65C92A] to-[#3B8B16] p-6 text-white shadow-sm lg:col-span-5">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 rounded-full bg-white/20 px-3 py-1 text-xs font-semibold backdrop-blur-sm">
+                  <Trophy className="h-3.5 w-3.5" aria-hidden="true" />
+                  <span>
+                    {prediction.isProjected
+                      ? "Projected EAPCET Rank"
+                      : "Expected EAPCET Rank"}
+                  </span>
+                </span>
+                <span className="rounded-full bg-[#111315]/80 px-2.5 py-0.5 text-[11px] font-semibold text-white">
+                  ~{prediction.percentileEstimate}ile
+                </span>
+              </div>
+
+              <div className="my-4">
+                <h2
+                  id="rank-predictor-heading"
+                  className="font-serif text-3xl font-semibold tracking-tight sm:text-4xl"
+                >
+                  {prediction.rankBand}
+                </h2>
+                <p className="mt-1.5 text-xs text-white/90">
+                  {prediction.isProjected
+                    ? `Scaled to 160-mark EAPCET pattern (${prediction.normalizedScore160}/160 equivalent from ${score}/${maxScore})`
+                    : `Based on ${score}/160 marks • ${
+                        prediction.qualified
+                          ? "Qualified (≥25%)"
+                          : "Below 25% qualifying mark (40/160)"
+                      }`}
+                </p>
+              </div>
+
+              {prediction.nextMilestoneScore !== null && prediction.marksNeededForNext > 0 && (
+                <div className="rounded-2xl bg-black/15 px-3.5 py-2.5 text-xs">
+                  <p className="font-semibold">
+                    +{prediction.marksNeededForNext} marks away from{" "}
+                    {prediction.nextMilestoneLabel} ({prediction.nextMilestoneScore}/160)
+                  </p>
+                </div>
+              )}
+            </div>
+
+            {/* White Subject Score & Boost Card */}
+            <div className="flex flex-col justify-between rounded-[28px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 shadow-sm lg:col-span-7">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <h3 className="font-serif text-lg font-semibold text-[var(--ink-primary)]">
+                    Subject Score Breakdown
+                  </h3>
+                  <p className="text-xs text-[var(--ink-muted)]">
+                    <strong>Caution:</strong> Predictive estimate only, based on previous years&rsquo; (2024–2025) TG EAPCET data. Actual rank may change with shift normalization, paper difficulty, and total candidates.
+                  </p>
+                </div>
+                {prediction.bestBoostSubject && prediction.bestBoostPotential > 0 && (
+                  <span className="inline-flex items-center gap-1 rounded-full bg-[#EDFBE2] px-3 py-1 text-xs font-semibold text-[#2E740E]">
+                    <TrendingUp className="h-3.5 w-3.5" aria-hidden="true" />
+                    Fastest gain: {prediction.bestBoostSubject} (+{prediction.bestBoostPotential} Qs)
+                  </span>
+                )}
+              </div>
+
+              <div className="mt-4 grid gap-3 sm:grid-cols-3">
+                {subjectStats.map((s) => {
+                  const pct = s.total > 0 ? Math.round((s.correct / s.total) * 100) : 0;
+                  return (
+                    <div
+                      key={s.subject}
+                      className="rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-paper)] p-3.5"
+                    >
+                      <div className="flex items-center justify-between text-xs font-semibold">
+                        <span className="text-[var(--ink-primary)]">{s.subject}</span>
+                        <span className="font-mono text-[#2E740E]">
+                          {s.correct}/{s.total}
+                        </span>
+                      </div>
+                      <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-[#EDFBE2]">
+                        <div
+                          className="h-full rounded-full bg-[#65C92A]"
+                          style={{ width: `${pct}%` }}
+                        />
+                      </div>
+                      <p className="mt-1.5 text-[11px] text-[var(--ink-muted)]">
+                        {pct}% accuracy • {s.incorrect} wrong • {s.skipped} skipped
+                      </p>
+                    </div>
+                  );
+                })}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
 
       {/* Summary metrics */}
       <dl className="grid grid-cols-2 gap-4 sm:grid-cols-5">
