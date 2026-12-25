@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import {
@@ -24,6 +25,7 @@ interface AppShellProps {
 
 export function AppShell({ locale, dict, children }: AppShellProps) {
   const pathname = usePathname();
+  const [sidebarExpanded, setSidebarExpanded] = useState(false);
 
   const desktopItems = [
     { href: "/dashboard", label: dict.shell.desktopNav.dashboard, Icon: Home },
@@ -80,21 +82,39 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
       className="min-h-screen bg-[var(--bg-paper)] pb-20 md:pb-0"
     >
       <div className="flex min-h-screen w-full flex-col md:flex-row">
-        {/* Desktop compact icon rail (fixed to viewport) */}
-        <aside className="hidden w-[74px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/95 py-5 backdrop-blur-sm md:fixed md:inset-y-0 md:left-0 md:z-30 md:flex md:flex-col md:items-center md:justify-between">
-          <div className="flex flex-col items-center gap-6">
+        {/* Desktop compact icon rail (fixed to viewport, expands on hover/touch) */}
+        <aside
+          onMouseEnter={() => setSidebarExpanded(true)}
+          onMouseLeave={() => setSidebarExpanded(false)}
+          onTouchStart={() => setSidebarExpanded((v) => !v)}
+          className={`group/sidebar hidden shrink-0 overflow-hidden border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/95 py-5 backdrop-blur-sm transition-[width,box-shadow] duration-200 ease-out md:fixed md:inset-y-0 md:left-0 md:z-40 md:flex md:flex-col md:justify-between ${
+            sidebarExpanded
+              ? "w-[224px] shadow-xl"
+              : "w-[74px] hover:w-[224px] hover:shadow-xl focus-within:w-[224px] focus-within:shadow-xl"
+          }`}
+        >
+          <div className="flex w-full flex-col gap-5 px-3">
             <Link
               href="/"
               aria-label={dict.brand.name}
               title={dict.brand.name}
-              className="flex h-12 w-12 items-center justify-center rounded-2xl text-[var(--ink-primary)] transition-transform hover:scale-105"
+              className="flex h-11 items-center gap-3 rounded-2xl px-1 text-[var(--ink-primary)] transition-transform hover:scale-[1.02]"
             >
-              <MargamMark className="h-10 w-10" />
+              <MargamMark className="h-9 w-9 shrink-0" />
+              <span
+                className={`whitespace-nowrap font-serif text-lg font-semibold transition-opacity duration-150 ${
+                  sidebarExpanded
+                    ? "opacity-100"
+                    : "opacity-0 group-hover/sidebar:opacity-100 group-focus-within/sidebar:opacity-100"
+                }`}
+              >
+                {dict.brand.name}
+              </span>
             </Link>
 
             <nav
               aria-label="App icon navigation"
-              className="flex flex-col items-center gap-2.5"
+              className="flex w-full flex-col gap-1.5"
             >
               {desktopItems.map(({ href, label, Icon }) => {
                 const active = isActive(href);
@@ -105,20 +125,30 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                     aria-label={label}
                     title={label}
                     aria-current={active ? "page" : undefined}
-                    className={`flex h-11 w-11 items-center justify-center rounded-full transition-all ${
+                    onClick={() => setSidebarExpanded(false)}
+                    className={`flex h-11 w-full items-center gap-3 rounded-full px-3 transition-all ${
                       active
                         ? "bg-[var(--ink-primary)] text-[var(--bg-surface)] shadow-sm"
                         : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
                     }`}
                   >
-                    <Icon className="h-5 w-5" aria-hidden="true" />
+                    <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
+                    <span
+                      className={`whitespace-nowrap text-xs font-semibold transition-opacity duration-150 ${
+                        sidebarExpanded
+                          ? "opacity-100"
+                          : "opacity-0 group-hover/sidebar:opacity-100 group-focus-within/sidebar:opacity-100"
+                      }`}
+                    >
+                      {label}
+                    </span>
                   </Link>
                 );
               })}
             </nav>
           </div>
 
-          <div className="flex flex-col items-center gap-2 border-t border-[var(--border-rule)] pt-4">
+          <div className="flex w-full items-center justify-center border-t border-[var(--border-rule)] px-3 pt-4">
             <ThemeToggle labels={dict.theme} />
           </div>
         </aside>
