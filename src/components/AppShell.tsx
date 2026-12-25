@@ -80,8 +80,8 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
       className="min-h-screen bg-[var(--bg-paper)] pb-20 md:pb-0"
     >
       <div className="flex min-h-screen w-full flex-col md:flex-row">
-        {/* Desktop compact icon rail */}
-        <aside className="hidden w-[74px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/80 py-5 md:sticky md:top-0 md:flex md:h-screen md:flex-col md:items-center md:justify-between">
+        {/* Desktop compact icon rail (fixed to viewport) */}
+        <aside className="hidden w-[74px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/95 py-5 backdrop-blur-sm md:fixed md:inset-y-0 md:left-0 md:z-30 md:flex md:flex-col md:items-center md:justify-between">
           <div className="flex flex-col items-center gap-6">
             <Link
               href="/"
@@ -124,7 +124,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
         </aside>
 
         {/* Main workspace */}
-        <div className="flex min-w-0 flex-1 flex-col">
+        <div className="flex min-w-0 flex-1 flex-col md:pl-[74px]">
           {/* Mobile top bar */}
           <header className="flex items-center justify-between border-b border-[var(--border-rule)] bg-[var(--bg-surface)] px-[18px] py-2.5 md:hidden">
             <Link
