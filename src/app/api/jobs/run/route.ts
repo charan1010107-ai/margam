@@ -1,6 +1,7 @@
 import { timingSafeEqual } from "node:crypto";
 import { NextResponse } from "next/server";
 import { getAuthDb } from "@/lib/db";
+import { syncLiveEvents } from "@/lib/event-sync";
 import { getServerEnv } from "@/lib/env";
 
 function constantTimeMatch(provided: string, expected: string): boolean {
@@ -51,7 +52,9 @@ async function runMaintenanceJobs(request: Request) {
       data: { status: "ARCHIVED" },
     });
 
-    const summary = `Closed ${expiredScholarships.count} expired scholarships, archived ${expiredEvents.count} past events.`;
+    const synced = await syncLiveEvents(authDb);
+
+    const summary = `Closed ${expiredScholarships.count} expired scholarships, archived ${expiredEvents.count} past events, synced ${synced.upserted} live events (devpost:${synced.sources.devpost}, cf:${synced.sources.codeforces}, cc:${synced.sources.codechef}).`;
     await authDb.jobRunLog.create({
       data: {
         jobName: "nightly-expiry-sync",
