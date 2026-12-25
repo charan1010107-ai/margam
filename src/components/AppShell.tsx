@@ -81,7 +81,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
     >
       <div className="flex min-h-screen w-full flex-col md:flex-row">
         {/* Desktop compact icon rail */}
-        <aside className="hidden w-[78px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/80 py-6 md:flex md:flex-col md:items-center md:justify-between">
+        <aside className="hidden w-[74px] shrink-0 border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/80 py-5 md:sticky md:top-0 md:flex md:h-screen md:flex-col md:items-center md:justify-between">
           <div className="flex flex-col items-center gap-6">
             <Link
               href="/"
