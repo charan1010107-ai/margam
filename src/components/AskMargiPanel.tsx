@@ -159,9 +159,11 @@ export function AskMargiPanel({
 
       {answer && (
         <div className="mt-4 space-y-3 rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-paper)] p-3.5">
-          <div className="whitespace-pre-line text-xs leading-relaxed text-[var(--ink-primary)]">
-            <MathText text={answer.reply} />
-          </div>
+          {answer.reply.includes("$") && (
+            <div className="whitespace-pre-line text-xs leading-relaxed text-[var(--ink-primary)]">
+              <MathText text={answer.reply} />
+            </div>
+          )}
           <MargiVoicePlayer
             text={answer.reply}
             locale={locale}
