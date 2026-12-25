@@ -126,7 +126,11 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                     title={label}
                     aria-current={active ? "page" : undefined}
                     onClick={() => setSidebarExpanded(false)}
-                    className={`flex h-11 w-full items-center gap-3 rounded-full px-3 transition-all ${
+                    className={`flex h-11 items-center rounded-full transition-all ${
+                      sidebarExpanded
+                        ? "w-full justify-start gap-3 px-3"
+                        : "w-11 justify-center px-0 group-hover/sidebar:w-full group-hover/sidebar:justify-start group-hover/sidebar:gap-3 group-hover/sidebar:px-3 group-focus-within/sidebar:w-full group-focus-within/sidebar:justify-start group-focus-within/sidebar:gap-3 group-focus-within/sidebar:px-3"
+                    } ${
                       active
                         ? "bg-[var(--ink-primary)] text-[var(--bg-surface)] shadow-sm"
                         : "text-[var(--ink-muted)] hover:bg-[var(--bg-subtle)] hover:text-[var(--ink-primary)]"
@@ -134,10 +138,10 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
                   >
                     <Icon className="h-5 w-5 shrink-0" aria-hidden="true" />
                     <span
-                      className={`whitespace-nowrap text-xs font-semibold transition-opacity duration-150 ${
+                      className={`whitespace-nowrap text-xs font-semibold ${
                         sidebarExpanded
-                          ? "opacity-100"
-                          : "opacity-0 group-hover/sidebar:opacity-100 group-focus-within/sidebar:opacity-100"
+                          ? "inline"
+                          : "hidden group-hover/sidebar:inline group-focus-within/sidebar:inline"
                       }`}
                     >
                       {label}
