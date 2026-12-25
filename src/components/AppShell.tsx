@@ -90,7 +90,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
           className={`group/sidebar hidden shrink-0 overflow-hidden border-r border-[var(--border-rule)] bg-[var(--bg-surface)]/95 py-5 backdrop-blur-sm transition-[width,box-shadow] duration-200 ease-out md:fixed md:inset-y-0 md:left-0 md:z-40 md:flex md:flex-col md:justify-between ${
             sidebarExpanded
               ? "w-[224px] shadow-xl"
-              : "w-[74px] hover:w-[224px] hover:shadow-xl focus-within:w-[224px] focus-within:shadow-xl"
+              : "w-[68px] hover:w-[224px] hover:shadow-xl focus-within:w-[224px] focus-within:shadow-xl"
           }`}
         >
           <div className="flex w-full flex-col gap-5 px-3">
@@ -154,7 +154,7 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
         </aside>
 
         {/* Main workspace */}
-        <div className="flex min-w-0 flex-1 flex-col md:pl-[74px]">
+        <div className="flex min-w-0 flex-1 flex-col md:pl-[68px]">
           {/* Mobile top bar */}
           <header className="flex items-center justify-between border-b border-[var(--border-rule)] bg-[var(--bg-surface)] px-[18px] py-2.5 md:hidden">
             <Link
