@@ -64,6 +64,8 @@ interface FlashcardsViewProps {
   decks: FlashcardDeckItem[];
   recentLogs: ReviewHistoryItem[];
   savedMistakes?: SavedMistakeCard[];
+  initialSubject?: string;
+  initialChapter?: string;
 }
 
 const RATING_LABELS: Array<{
@@ -142,20 +144,40 @@ export function FlashcardsView({
   decks: initialDecks,
   recentLogs: initialLogs,
   savedMistakes: initialSavedMistakes = [],
+  initialSubject,
+  initialChapter,
 }: FlashcardsViewProps) {
   const [decks, setDecks] = useState(initialDecks);
   const [savedMistakes, setSavedMistakes] = useState(initialSavedMistakes);
   const [flippedMistakeIds, setFlippedMistakeIds] = useState<
     Record<string, boolean>
   >({});
-  const [activeDeckId, setActiveDeckId] = useState<string | null>(null);
+  const [activeDeckId, setActiveDeckId] = useState<string | null>(() => {
+    if (!initialChapter) return null;
+    const chNorm = initialChapter.trim().toLowerCase();
+    const subjNorm = initialSubject?.trim().toUpperCase();
+    const candidates = subjNorm
+      ? initialDecks.filter((d) => d.subject.toUpperCase() === subjNorm)
+      : initialDecks;
+    const exact = candidates.find((d) => d.chapter.toLowerCase() === chNorm);
+    if (exact) return exact.id;
+    const partial = candidates.find(
+      (d) =>
+        d.chapter.toLowerCase().includes(chNorm) ||
+        chNorm.includes(d.chapter.toLowerCase())
+    );
+    return partial?.id ?? null;
+  });
   const [revealed, setRevealed] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [sessionReviewed, setSessionReviewed] = useState(0);
   const [lastNextDue, setLastNextDue] = useState<string | null>(null);
   const [logs, setLogs] = useState(initialLogs);
-  const [subjectFilter, setSubjectFilter] = useState<string>("ALL");
-  const [searchQuery, setSearchQuery] = useState<string>("");
+  const [subjectFilter, setSubjectFilter] = useState<string>(() => {
+    const s = initialSubject?.trim().toUpperCase();
+    return s === "MATHS" || s === "PHYSICS" || s === "CHEMISTRY" ? s : "ALL";
+  });
+  const [searchQuery, setSearchQuery] = useState<string>(initialChapter ?? "");
 
   const activeDeck = decks.find((d) => d.id === activeDeckId) ?? null;
   const studyQueue = activeDeck
@@ -338,7 +360,13 @@ export function FlashcardsView({
             <span>All Decks</span>
           </button>
 
-          <div className="flex items-center gap-3 text-xs font-medium text-[var(--ink-muted)] tabular-nums">
+          <div className="flex flex-wrap items-center gap-2 text-xs font-medium text-[var(--ink-muted)] tabular-nums">
+            <Link
+              href={`/playlists?subject=${encodeURIComponent(activeDeck.subject)}&chapter=${encodeURIComponent(activeDeck.chapter)}`}
+              className="rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3 py-1 font-semibold text-[#2E740E] hover:bg-[#EDFBE2]"
+            >
+              Watch Video →
+            </Link>
             <span className="rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-[var(--accent-forest)]">
               Queue: {studyQueue.length}
             </span>

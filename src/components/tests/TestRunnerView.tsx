@@ -67,6 +67,9 @@ export function TestRunnerView({
   const [paletteOpen, setPaletteOpen] = useState(false);
   const [submitting, setSubmitting] = useState(false);
   const [trackTime, setTrackTime] = useState(true);
+  const [activeQSec, setActiveQSec] = useState(
+    initialQuestions[0]?.timeSpentSeconds ?? 0
+  );
   const timeByQRef = useRef<Record<string, number>>(
     Object.fromEntries(
       initialQuestions.map((q) => [q.questionId, q.timeSpentSeconds ?? 0])
@@ -119,13 +122,21 @@ export function TestRunnerView({
     }
   }, [attemptId, currentIndex, questions, revision, router, trackTime]);
 
+  // Sync displayed per-question timer when switching questions
+  useEffect(() => {
+    const activeId = questions[currentIndex]?.questionId;
+    setActiveQSec(activeId ? (timeByQRef.current[activeId] ?? 0) : 0);
+  }, [currentIndex, questions]);
+
   // Server-anchored countdown timer + optional per-question time tracker
   useEffect(() => {
     const timer = setInterval(() => {
       if (trackTime) {
         const activeId = questions[currentIndex]?.questionId;
         if (activeId) {
-          timeByQRef.current[activeId] = (timeByQRef.current[activeId] ?? 0) + 1;
+          const nextSec = (timeByQRef.current[activeId] ?? 0) + 1;
+          timeByQRef.current[activeId] = nextSec;
+          setActiveQSec(nextSec);
         }
       }
       setRemaining((r) => {
@@ -322,9 +333,26 @@ export function TestRunnerView({
           </div>
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--ink-muted)]">
-            <span className="font-semibold text-[var(--ink-primary)]">
-              Question {currentIndex + 1} of {questions.length}
-            </span>
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="font-semibold text-[var(--ink-primary)]">
+                Question {currentIndex + 1} of {questions.length}
+              </span>
+              {trackTime && (
+                <span
+                  className={`inline-flex items-center gap-1 rounded-full px-2.5 py-0.5 font-mono text-[11px] font-semibold tabular-nums transition-colors ${
+                    activeQSec >= 90
+                      ? "bg-[var(--error-bg)] text-[var(--error-rust)]"
+                      : activeQSec >= 67
+                        ? "bg-[#fffbeb] text-[#92400e]"
+                        : "bg-[#EDFBE2] text-[#2E740E]"
+                  }`}
+                  title="Optional live per-question stopwatch (EAPCET target ~67s)"
+                >
+                  Q-Time: {Math.floor(activeQSec / 60)}:
+                  {String(activeQSec % 60).padStart(2, "0")}
+                </span>
+              )}
+            </div>
             <div className="flex flex-wrap items-center gap-2">
               {currentQ.sourceTitle && (
                 <span className="inline-flex items-center rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E] ring-1 ring-[#3B8B16]/20">

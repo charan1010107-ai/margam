@@ -14,7 +14,12 @@ import {
 export const dynamic = "force-dynamic";
 export const metadata = { title: "Flashcards" };
 
-export default async function FlashcardsPage() {
+export default async function FlashcardsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ subject?: string; chapter?: string }>;
+}) {
+  const sp = searchParams ? await searchParams : {};
   const session = await getVerifiedSession();
   if (!session) {
     redirect("/login?returnTo=%2Fflashcards");
@@ -156,6 +161,8 @@ export default async function FlashcardsPage() {
         decks={data.decks}
         recentLogs={data.recentLogs}
         savedMistakes={data.savedMistakes}
+        initialSubject={sp.subject}
+        initialChapter={sp.chapter}
       />
     </AppShell>
   );

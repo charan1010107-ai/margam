@@ -578,62 +578,120 @@ export function TestsCatalogView({
                 (r) =>
                   weightageSubject === "ALL" || r.subject === weightageSubject
               )
-              .slice(0, 10);
-            const maxTotal = Math.max(1, ...topRows.map((r) => r.total));
+              .slice(0, 12);
+            const maxYearCount = Math.max(
+              1,
+              ...topRows.flatMap((r) =>
+                weightageYears.map((yr) => r.byYear[yr] ?? 0)
+              )
+            );
+            const sortedYears = [...weightageYears].sort();
             const yearColors = [
               "bg-[#65C92A]",
               "bg-[#111315]",
-              "bg-[#3B8B16]",
+              "bg-[#2e7d14]",
               "bg-[#9BE75B]",
             ];
             return (
-              <div className="mt-5 space-y-3">
-                <div className="flex flex-wrap items-center gap-3 text-xs">
-                  {weightageYears.map((yr, idx) => (
-                    <span
-                      key={yr}
-                      className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink-secondary)]"
-                    >
+              <div className="mt-5 space-y-4">
+                <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
+                  <div className="flex flex-wrap items-center gap-4">
+                    {sortedYears.map((yr, idx) => (
                       <span
-                        className={`h-2.5 w-2.5 rounded-full ${yearColors[idx % yearColors.length]}`}
-                        aria-hidden="true"
-                      />
-                      {yr} PYQs
-                    </span>
-                  ))}
+                        key={yr}
+                        className="inline-flex items-center gap-1.5 font-semibold text-[var(--ink-secondary)]"
+                      >
+                        <span
+                          className={`h-3 w-3 rounded-sm ${yearColors[idx % yearColors.length]}`}
+                          aria-hidden="true"
+                        />
+                        {yr} PYQs
+                      </span>
+                    ))}
+                  </div>
+                  <span className="text-[11px] text-[var(--ink-muted)]">
+                    Click any chapter&apos;s Practice button to jump straight to its drill
+                  </span>
                 </div>
-                <div className="space-y-2.5">
-                  {topRows.map((row) => (
-                    <div
-                      key={`${row.subject}:${row.chapterId}`}
-                      className="grid items-center gap-3 sm:grid-cols-[240px_1fr_72px]"
-                    >
-                      <div className="flex items-center gap-2 truncate text-xs font-medium text-[var(--ink-primary)]">
-                        <span className="shrink-0 rounded-full bg-[#EDFBE2] px-2 py-0.5 text-[10px] font-bold text-[#2E740E]">
-                          {SUBJECT_META[row.subject].short}
-                        </span>
-                        <span className="truncate">{row.chapter}</span>
+
+                <div className="space-y-3">
+                  {topRows.map((row) => {
+                    const prevYr = sortedYears.length >= 2 ? sortedYears[sortedYears.length - 2] : null;
+                    const currYr = sortedYears.length >= 2 ? sortedYears[sortedYears.length - 1] : null;
+                    const delta =
+                      prevYr && currYr
+                        ? (row.byYear[currYr] ?? 0) - (row.byYear[prevYr] ?? 0)
+                        : null;
+
+                    return (
+                      <div
+                        key={`${row.subject}:${row.chapterId}`}
+                        className="rounded-2xl border border-[var(--border-rule)] bg-[var(--bg-paper)] p-3 sm:px-4"
+                      >
+                        <div className="flex flex-wrap items-center justify-between gap-2">
+                          <div className="flex min-w-0 items-center gap-2 text-xs font-semibold text-[var(--ink-primary)]">
+                            <span className="shrink-0 rounded-full bg-[#EDFBE2] px-2.5 py-0.5 text-[10px] font-bold text-[#2E740E]">
+                              {SUBJECT_META[row.subject].short}
+                            </span>
+                            <span className="truncate">{row.chapter}</span>
+                          </div>
+                          <div className="flex items-center gap-2 text-xs">
+                            {delta !== null && delta !== 0 && (
+                              <span
+                                className={`rounded-full px-2 py-0.5 font-mono text-[11px] font-semibold ${
+                                  delta > 0
+                                    ? "bg-[#EDFBE2] text-[#2E740E]"
+                                    : "bg-[#fffbeb] text-[#92400e]"
+                                }`}
+                              >
+                                {delta > 0 ? `↑ +${delta}` : `↓ ${delta}`}
+                              </span>
+                            )}
+                            <span className="font-mono font-semibold tabular-nums text-[var(--ink-primary)]">
+                              {row.total} Qs
+                            </span>
+                            <button
+                              type="button"
+                              onClick={() => {
+                                setModeFilter("CHAPTER_PRACTICE");
+                                setSubjectFilter(row.subject);
+                                setSearchQuery(row.chapter);
+                              }}
+                              className="rounded-full bg-[#111315] px-2.5 py-1 text-[11px] font-semibold text-white transition hover:bg-[#2e7d14]"
+                            >
+                              Practice →
+                            </button>
+                          </div>
+                        </div>
+
+                        <div className="mt-2.5 space-y-1.5">
+                          {sortedYears.map((yr, idx) => {
+                            const cnt = row.byYear[yr] ?? 0;
+                            const pct = Math.max(cnt > 0 ? 4 : 0, (cnt / maxYearCount) * 100);
+                            return (
+                              <div
+                                key={yr}
+                                className="grid grid-cols-[44px_1fr_36px] items-center gap-2 text-[11px]"
+                              >
+                                <span className="font-mono font-semibold text-[var(--ink-muted)]">
+                                  {yr}
+                                </span>
+                                <div className="h-3 w-full overflow-hidden rounded-full bg-[var(--bg-surface)] ring-1 ring-[var(--border-rule)]">
+                                  <div
+                                    style={{ width: `${pct}%` }}
+                                    className={`h-full rounded-full transition-all duration-500 ${yearColors[idx % yearColors.length]}`}
+                                  />
+                                </div>
+                                <span className="text-right font-mono font-semibold tabular-nums text-[var(--ink-secondary)]">
+                                  {cnt}
+                                </span>
+                              </div>
+                            );
+                          })}
+                        </div>
                       </div>
-                      <div className="flex h-5 w-full overflow-hidden rounded-full bg-[var(--bg-paper)] ring-1 ring-[var(--border-rule)]">
-                        {weightageYears.map((yr, idx) => {
-                          const cnt = row.byYear[yr] ?? 0;
-                          if (cnt === 0) return null;
-                          const pct = (cnt / maxTotal) * 100;
-                          return (
-                            <div
-                              key={yr}
-                              style={{ width: `${pct}%` }}
-                              title={`${yr}: ${cnt} PYQs`}
-                              className={`h-full transition-all ${yearColors[idx % yearColors.length]}`}
-                            />
-                          );
-                        })}
-                      </div>
-                      <div className="text-right font-mono text-xs font-semibold tabular-nums text-[var(--ink-primary)]">
-                        {row.total} Qs
-                      </div>
-                    </div>
-                  ))}
+                    );
+                  })}
                 </div>
               </div>
             );

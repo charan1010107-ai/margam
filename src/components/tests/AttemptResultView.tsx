@@ -306,15 +306,34 @@ export function AttemptResultView({
         const avgSec = Math.round(
           timed.reduce((sum, r) => sum + r.sec, 0) / timed.length
         );
+        const fastRight = timed.filter((r) => r.isCorrect && r.sec < 67).length;
+        const slowRight = timed.filter((r) => r.isCorrect && r.sec >= 67).length;
+        const fastWrong = timed.filter(
+          (r) => !r.isCorrect && r.selectedOptionId !== null && r.sec < 45
+        ).length;
         const timeSinks = timed
           .filter((r) => r.sec >= 90)
           .sort((a, b) => b.sec - a.sec)
           .slice(0, 5);
+        const slowWrongCount = timed.filter(
+          (r) => !r.isCorrect && r.sec >= 90
+        ).length;
         const slowest = [...timed].sort((a, b) => b.sec - a.sec).slice(0, 5);
+        const subjectPace = (["MATHS", "PHYSICS", "CHEMISTRY"] as const)
+          .map((sub) => {
+            const subItems = timed.filter((r) => r.subject === sub);
+            if (subItems.length === 0) return null;
+            const subAvg = Math.round(
+              subItems.reduce((s, r) => s + r.sec, 0) / subItems.length
+            );
+            return { sub, subAvg, count: subItems.length };
+          })
+          .filter((x): x is { sub: "MATHS" | "PHYSICS" | "CHEMISTRY"; subAvg: number; count: number } => x !== null);
+
         return (
           <section
             aria-labelledby="time-sink-heading"
-            className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm"
+            className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-sm sm:p-6"
           >
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div>
@@ -343,36 +362,90 @@ export function AttemptResultView({
                 </span>
               </div>
             </div>
+
+            {/* Speed x Accuracy 4-Quadrant Summary */}
+            <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="rounded-2xl border border-[#3B8B16]/25 bg-[#EDFBE2]/60 p-3 text-xs">
+                <p className="font-semibold text-[#2E740E]">Fast &amp; Right (&lt;67s)</p>
+                <p className="mt-1 font-serif text-xl font-semibold tabular-nums text-[#111315]">
+                  {fastRight} Qs
+                </p>
+                <p className="text-[11px] text-[var(--ink-secondary)]">Exam-ready speed</p>
+              </div>
+              <div className="rounded-2xl border border-[#d97706]/25 bg-[#fffbeb]/80 p-3 text-xs">
+                <p className="font-semibold text-[#92400e]">Slow &amp; Right (&ge;67s)</p>
+                <p className="mt-1 font-serif text-xl font-semibold tabular-nums text-[#111315]">
+                  {slowRight} Qs
+                </p>
+                <p className="text-[11px] text-[var(--ink-secondary)]">Needs shortcut practice</p>
+              </div>
+              <div className="rounded-2xl border border-[#d97706]/25 bg-[#fffbeb]/60 p-3 text-xs">
+                <p className="font-semibold text-[#92400e]">Rush Errors (&lt;45s)</p>
+                <p className="mt-1 font-serif text-xl font-semibold tabular-nums text-[#111315]">
+                  {fastWrong} Qs
+                </p>
+                <p className="text-[11px] text-[var(--ink-secondary)]">Slow down &amp; verify</p>
+              </div>
+              <div className="rounded-2xl border border-[var(--error-rust)]/30 bg-[var(--error-bg)]/60 p-3 text-xs">
+                <p className="font-semibold text-[var(--error-rust)]">Critical Time-Sinks (&ge;90s)</p>
+                <p className="mt-1 font-serif text-xl font-semibold tabular-nums text-[#111315]">
+                  {slowWrongCount} Qs
+                </p>
+                <p className="text-[11px] text-[var(--ink-secondary)]">Skip earlier in CBT</p>
+              </div>
+            </div>
+
+            {subjectPace.length > 0 && (
+              <div className="mt-3 flex flex-wrap gap-2 text-xs">
+                {subjectPace.map((sp) => (
+                  <span
+                    key={sp.sub}
+                    className="rounded-full border border-[var(--border-rule)] bg-[var(--bg-paper)] px-3 py-1 font-medium text-[var(--ink-secondary)] tabular-nums"
+                  >
+                    {sp.sub}: <strong className="text-[var(--ink-primary)]">{formatSec(sp.subAvg)}/Q</strong> ({sp.count} Qs)
+                  </span>
+                ))}
+              </div>
+            )}
+
             <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-5">
               {slowest.map((item) => (
                 <div
                   key={item.questionId}
-                  className={`rounded-2xl border p-3 text-xs ${
+                  className={`flex flex-col justify-between rounded-2xl border p-3 text-xs ${
                     item.sec >= 90 && !item.isCorrect
                       ? "border-[var(--error-rust)]/40 bg-[var(--error-bg)]/50"
                       : "border-[var(--border-rule)] bg-[var(--bg-paper)]"
                   }`}
                 >
-                  <div className="flex items-center justify-between font-semibold">
-                    <span>Q{item.qNum} • {item.subject}</span>
-                    <span className="font-mono text-[#111315]">{formatSec(item.sec)}</span>
-                  </div>
-                  <p className="mt-1 truncate text-[var(--ink-muted)]">{item.chapter}</p>
-                  <p
-                    className={`mt-1 font-semibold ${
-                      item.selectedOptionId === null
-                        ? "text-[var(--ink-muted)]"
+                  <div>
+                    <div className="flex items-center justify-between font-semibold">
+                      <span>Q{item.qNum} • {item.subject}</span>
+                      <span className="font-mono text-[#111315]">{formatSec(item.sec)}</span>
+                    </div>
+                    <p className="mt-1 truncate text-[var(--ink-muted)]">{item.chapter}</p>
+                    <p
+                      className={`mt-1 font-semibold ${
+                        item.selectedOptionId === null
+                          ? "text-[var(--ink-muted)]"
+                          : item.isCorrect
+                            ? "text-[#2E740E]"
+                            : "text-[var(--error-rust)]"
+                      }`}
+                    >
+                      {item.selectedOptionId === null
+                        ? "Skipped"
                         : item.isCorrect
-                          ? "text-[#2E740E]"
-                          : "text-[var(--error-rust)]"
-                    }`}
+                          ? "Correct"
+                          : "Incorrect (Time-Sink)"}
+                    </p>
+                  </div>
+                  <Link
+                    href={`/flashcards?subject=${encodeURIComponent(item.subject)}&chapter=${encodeURIComponent(item.chapter)}`}
+                    className="mt-2 inline-flex text-[11px] font-semibold text-[#2E740E] hover:underline"
                   >
-                    {item.selectedOptionId === null
-                      ? "Skipped"
-                      : item.isCorrect
-                        ? "Correct"
-                        : "Incorrect (Time-Sink)"}
-                  </p>
+                    Fix with Flashcards →
+                  </Link>
                 </div>
               ))}
             </div>
@@ -496,10 +569,16 @@ export function AttemptResultView({
 
                 <div className="flex flex-wrap items-center gap-2">
                   <Link
+                    href={`/flashcards?subject=${encodeURIComponent(r.subject)}&chapter=${encodeURIComponent(r.chapter)}`}
+                    className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-[#3B8B16]/30 bg-[#8ce043]/25 px-3 text-xs font-semibold text-[#111315] hover:bg-[#8ce043]/45"
+                  >
+                    1-Click Flashcards →
+                  </Link>
+                  <Link
                     href={`/playlists?subject=${encodeURIComponent(r.subject)}&chapter=${encodeURIComponent(r.chapter)}`}
                     className="inline-flex min-h-[36px] items-center gap-1 rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/70 px-3 text-xs font-semibold text-[#2E740E] hover:bg-[#EDFBE2]"
                   >
-                    Watch chapter video →
+                    Watch video →
                   </Link>
                   <button
                     type="button"
