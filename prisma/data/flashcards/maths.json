@@ -1,0 +1,1634 @@
+[
+  {
+    "subject": "MATHS",
+    "chapterId": "math-functions",
+    "chapterEn": "Functions",
+    "chapterTe": "ప్రమేయాలు",
+    "titleEn": "Functions — Key Formulas & Traps",
+    "titleTe": "ప్రమేయాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Functions.",
+    "descriptionTe": "ప్రమేయాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Number of functions from set $A$ ($n(A)=m$) to set $B$ ($n(B)=n$)",
+        "backEn": "$n^m$",
+        "explanationEn": "Each of the $m$ elements in $A$ has $n$ independent choices in $B$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Number of one-one (injective) functions from $A$ ($m$) to $B$ ($n$) when $n \\ge m$",
+        "backEn": "$^nP_m = \\frac{n!}{(n-m)!}$",
+        "explanationEn": "If $m > n$, the number of one-one functions is $0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Number of onto (surjective) functions from $A$ ($m$) to $B$ ($n=2$)",
+        "backEn": "$2^m - 2$",
+        "explanationEn": "Subtract the 2 constant functions where all elements map to a single element."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Number of bijective functions from $A$ ($n$) to $B$ ($n$)",
+        "backEn": "$n!$",
+        "explanationEn": "Bijection requires $n(A) = n(B) = n$ and both one-one and onto."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Condition for $f(x)$ to be an even function vs odd function",
+        "backEn": "Even: $f(-x)=f(x)$; Odd: $f(-x)=-f(x)$",
+        "explanationEn": "Graph of an even function is symmetric about the y-axis; odd is symmetric about the origin."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Domain of $\\frac{1}{\\sqrt{x^2 - a^2}}$ ($a > 0$)",
+        "backEn": "$(-\\infty, -a) \\cup (a, \\infty)$",
+        "explanationEn": "Denominator must be strictly positive, so $x^2 - a^2 > 0$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-mathematical-induction",
+    "chapterEn": "Mathematical Induction",
+    "chapterTe": "గణిత అనుమితి",
+    "titleEn": "Mathematical Induction — Key Formulas & Traps",
+    "titleTe": "గణిత అనుమితి — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Mathematical Induction.",
+    "descriptionTe": "గణిత అనుమితి కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Sum of first $n$ natural numbers $\\sum_{k=1}^n k$",
+        "backEn": "$\\frac{n(n+1)}{2}$",
+        "explanationEn": "Also equals $^{n+1}C_2$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Sum of squares of first $n$ natural numbers $\\sum_{k=1}^n k^2$",
+        "backEn": "$\\frac{n(n+1)(2n+1)}{6}$",
+        "explanationEn": "Frequently tested in series summation and induction problems."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Sum of cubes of first $n$ natural numbers $\\sum_{k=1}^n k^3$",
+        "backEn": "$\\left(\\frac{n(n+1)}{2}\\right)^2$",
+        "explanationEn": "Equals $(\\sum k)^2$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Divisibility rule: $x^n - y^n$ is always divisible by",
+        "backEn": "$x - y$ for all $n \\in \\mathbb{N}$",
+        "explanationEn": "Also divisible by $x + y$ when $n$ is even."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Divisibility rule: $x^n + y^n$ is divisible by $x + y$ when",
+        "backEn": "$n$ is an odd positive integer",
+        "explanationEn": "For even $n$, $x^n + y^n$ is not divisible by $x+y$ or $x-y$ in general."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Two essential steps of Mathematical Induction",
+        "backEn": "Base step ($n=1$) and Inductive step ($P(k) \\Rightarrow P(k+1)$)",
+        "explanationEn": "Both steps are mandatory; failing either invalidates the proof."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-matrices",
+    "chapterEn": "Matrices",
+    "chapterTe": "మాత్రికలు",
+    "titleEn": "Matrices — Key Formulas & Traps",
+    "titleTe": "మాత్రికలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Matrices.",
+    "descriptionTe": "మాత్రికలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Determinant of $kA$ for an $n \\times n$ matrix $A$",
+        "backEn": "$|kA| = k^n |A|$",
+        "explanationEn": "Each of the $n$ rows contributes a factor of $k$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Determinant of $\\operatorname{adj}(A)$ for an $n \\times n$ matrix $A$",
+        "backEn": "$|\\operatorname{adj}(A)| = |A|^{n-1}$",
+        "explanationEn": "And $\\operatorname{adj}(\\operatorname{adj}(A)) = |A|^{n-2} A$ for $|A| \\neq 0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Inverse of matrix $A$ in terms of adjoint",
+        "backEn": "$A^{-1} = \\frac{1}{|A|} \\operatorname{adj}(A)$, $|A| \\neq 0$",
+        "explanationEn": "Also $(AB)^{-1} = B^{-1}A^{-1}$ and $(A^T)^{-1} = (A^{-1})^T$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Determinant of a skew-symmetric matrix of odd order",
+        "backEn": "$0$",
+        "explanationEn": "Since $A^T = -A$, $|A| = |-A| = (-1)^n |A| = -|A|$ for odd $n$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Condition for a system $AX = B$ ($|A| \\neq 0$) to have a unique solution",
+        "backEn": "$|A| \\neq 0$ (consistent, unique solution $X = A^{-1}B$)",
+        "explanationEn": "If $|A| = 0$ and $(\\operatorname{adj} A)B = O$, infinitely many solutions; if $(\\operatorname{adj} A)B \\neq O$, no solution."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Trace of $AB$ vs $BA$ and $\\operatorname{tr}(kA)$",
+        "backEn": "$\\operatorname{tr}(AB) = \\operatorname{tr}(BA)$, $\\operatorname{tr}(kA) = k\\operatorname{tr}(A)$",
+        "explanationEn": "Trace is the sum of principal diagonal elements."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-complex-numbers",
+    "chapterEn": "Complex Numbers",
+    "chapterTe": "సంకీర్ణ సంఖ్యలు",
+    "titleEn": "Complex Numbers — Key Formulas & Traps",
+    "titleTe": "సంకీర్ణ సంఖ్యలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Complex Numbers.",
+    "descriptionTe": "సంకీర్ణ సంఖ్యలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Modulus and Conjugate product $z \\bar{z}$",
+        "backEn": "$z\\bar{z} = |z|^2 = x^2 + y^2$",
+        "explanationEn": "Therefore $z^{-1} = \\frac{\\bar{z}}{|z|^2}$ for $z \\neq 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Triangle inequality for complex numbers $z_1, z_2$",
+        "backEn": "$||z_1| - |z_2|| \\le |z_1 + z_2| \\le |z_1| + |z_2|$",
+        "explanationEn": "Equality $|z_1+z_2|=|z_1|+|z_2|$ holds when $\\arg(z_1) = \\arg(z_2)$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Principal argument $\\operatorname{Arg}(z)$ range",
+        "backEn": "$(-\\pi, \\pi]$",
+        "explanationEn": "For $z = -1 + i$, $\\operatorname{Arg}(z) = \\frac{3\\pi}{4}$ (2nd quadrant)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Powers of $i$: $i^n + i^{n+1} + i^{n+2} + i^{n+3}$",
+        "backEn": "$0$ for any integer $n$",
+        "explanationEn": "Sum of any four consecutive powers of $i$ is zero."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Locus of $|z - z_1| = |z - z_2|$",
+        "backEn": "Perpendicular bisector of segment joining $z_1$ and $z_2$",
+        "explanationEn": "And $|z - z_0| = r$ represents a circle with center $z_0$ and radius $r$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Square root of $a + ib$ ($b \\neq 0$)",
+        "backEn": "$\\pm \\left( \\sqrt{\\frac{|z|+a}{2}} + i \\operatorname{sgn}(b) \\sqrt{\\frac{|z|-a}{2}} \\right)$",
+        "explanationEn": "Fast shortcut for EAPCET MCQs."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-de-moivres-theorem",
+    "chapterEn": "De Moivre's Theorem",
+    "chapterTe": "డి మోయివర్ సిద్ధాంతం",
+    "titleEn": "De Moivre's Theorem — Key Formulas & Traps",
+    "titleTe": "డి మోయివర్ సిద్ధాంతం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for De Moivre's Theorem.",
+    "descriptionTe": "డి మోయివర్ సిద్ధాంతం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "De Moivre's Theorem for $n \\in \\mathbb{Z}$",
+        "backEn": "$(\\cos\\theta + i\\sin\\theta)^n = \\cos(n\\theta) + i\\sin(n\\theta)$",
+        "explanationEn": "Also $\\operatorname{cis}(\\theta_1)\\operatorname{cis}(\\theta_2) = \\operatorname{cis}(\\theta_1+\\theta_2)$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Cube roots of unity $1, \\omega, \\omega^2$ identities",
+        "backEn": "$1 + \\omega + \\omega^2 = 0$ and $\\omega^3 = 1$",
+        "explanationEn": "Also $\\omega = \\frac{-1+i\\sqrt{3}}{2}$, $\\omega^2 = \\bar{\\omega}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Product and sum of all $n$-th roots of unity",
+        "backEn": "Sum $= 0$ ($n > 1$); Product $= (-1)^{n-1}$",
+        "explanationEn": "The $n$-th roots form a regular $n$-gon on the unit circle $|z|=1$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Value of $x + \\frac{1}{x}$ and $x^n + \\frac{1}{x^n}$ if $x = \\operatorname{cis}\\theta$",
+        "backEn": "$x + \\frac{1}{x} = 2\\cos\\theta$; $x^n + \\frac{1}{x^n} = 2\\cos(n\\theta)$",
+        "explanationEn": "Similarly $x^n - \\frac{1}{x^n} = 2i\\sin(n\\theta)$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Euler's form of $\\cos\\theta + i\\sin\\theta$",
+        "backEn": "$e^{i\\theta}$",
+        "explanationEn": "Useful for evaluating $(1 + \\cos\\theta + i\\sin\\theta)^n$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Value of $(1 + \\omega - \\omega^2)^n + (1 - \\omega + \\omega^2)^n$",
+        "backEn": "$(-2\\omega^2)^n + (-2\\omega)^n = (-2)^n (\\omega^{2n} + \\omega^n)$",
+        "explanationEn": "Substitute $1+\\omega = -\\omega^2$ and $1+\\omega^2 = -\\omega$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-quadratic-expressions",
+    "chapterEn": "Quadratic Expressions",
+    "chapterTe": "వర్గ సమాసాలు",
+    "titleEn": "Quadratic Expressions — Key Formulas & Traps",
+    "titleTe": "వర్గ సమాసాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Quadratic Expressions.",
+    "descriptionTe": "వర్గ సమాసాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Sum and product of roots of $ax^2 + bx + c = 0$",
+        "backEn": "$\\alpha + \\beta = -\\frac{b}{a}$, $\\alpha\\beta = \\frac{c}{a}$",
+        "explanationEn": "And $|\\alpha - \\beta| = \\frac{\\sqrt{b^2 - 4ac}}{|a|}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Condition for $ax^2 + bx + c > 0$ for all $x \\in \\mathbb{R}$",
+        "backEn": "$a > 0$ and $\\Delta = b^2 - 4ac < 0$",
+        "explanationEn": "For $ax^2 + bx + c < 0$ $\\forall x \\in \\mathbb{R}$: $a < 0$ and $\\Delta < 0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Maximum / Minimum value of $ax^2 + bx + c$",
+        "backEn": "$\\frac{4ac - b^2}{4a}$ at $x = -\\frac{b}{2a}$",
+        "explanationEn": "Minimum if $a > 0$; Maximum if $a < 0$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Condition for one common root between $a_1x^2+b_1x+c_1=0$ and $a_2x^2+b_2x+c_2=0$",
+        "backEn": "$(c_1a_2 - c_2a_1)^2 = (b_1c_2 - b_2c_1)(a_1b_2 - a_2b_1)$",
+        "explanationEn": "For both roots common: $\\frac{a_1}{a_2} = \\frac{b_1}{b_2} = \\frac{c_1}{c_2}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Range of rational quadratic $\\frac{a_1x^2+b_1x+c_1}{a_2x^2+b_2x+c_2}$",
+        "backEn": "Set $= y$, form quadratic in $x$, apply $\\Delta \\ge 0$",
+        "explanationEn": "Check denominator roots for boundary exclusions."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Condition for roots to be real and equal vs imaginary",
+        "backEn": "$\\Delta = 0$ (equal); $\\Delta < 0$ (conjugate complex)",
+        "explanationEn": "Complex roots always occur in conjugate pairs if $a,b,c \\in \\mathbb{R}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-theory-of-equations",
+    "chapterEn": "Theory of Equations",
+    "chapterTe": "సమీకరణాల సిద్ధాంతం",
+    "titleEn": "Theory of Equations — Key Formulas & Traps",
+    "titleTe": "సమీకరణాల సిద్ధాంతం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Theory of Equations.",
+    "descriptionTe": "సమీకరణాల సిద్ధాంతం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Vieta's formulas for cubic $ax^3 + bx^2 + cx + d = 0$",
+        "backEn": "$\\sum \\alpha = -\\frac{b}{a}$, $\\sum \\alpha\\beta = \\frac{c}{a}$, $\\alpha\\beta\\gamma = -\\frac{d}{a}$",
+        "explanationEn": "Alternating signs starting with $-b/a$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Roots in A.P. for a cubic equation",
+        "backEn": "Take roots as $a-d, a, a+d$",
+        "explanationEn": "Sum of roots $= 3a = -b/a_0$ gives middle root immediately."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Roots in G.P. for a cubic equation",
+        "backEn": "Take roots as $\\frac{a}{r}, a, ar$",
+        "explanationEn": "Product of roots $= a^3 = -d/a_0$ gives middle root immediately."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Equation whose roots are $-\\alpha, -\\beta, \\dots$ of $f(x)=0$",
+        "backEn": "$f(-x) = 0$",
+        "explanationEn": "Replace $x$ by $-x$; for reciprocals $1/\\alpha$, replace $x$ by $1/x$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Equation whose roots are $k\\alpha, k\\beta, \\dots$ of $f(x)=0$",
+        "backEn": "$f(x/k) = 0$",
+        "explanationEn": "For roots $\\alpha + h$, use $f(x - h) = 0$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Descartes' Rule of Signs",
+        "backEn": "Max positive roots $\\le$ sign changes in $f(x)$",
+        "explanationEn": "Max negative roots $\\le$ sign changes in $f(-x)$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-permutations-combinations",
+    "chapterEn": "Permutations and Combinations",
+    "chapterTe": "ప్రస్తారాలు మరియు సంయోగాలు",
+    "titleEn": "Permutations and Combinations — Key Formulas & Traps",
+    "titleTe": "ప్రస్తారాలు మరియు సంయోగాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Permutations and Combinations.",
+    "descriptionTe": "ప్రస్తారాలు మరియు సంయోగాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Circular permutations of $n$ distinct objects (clockwise $\\neq$ anticlockwise)",
+        "backEn": "$(n-1)!$",
+        "explanationEn": "If necklace/garland (clockwise $=$ anticlockwise): $\\frac{(n-1)!}{2}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Number of non-negative integral solutions to $x_1+x_2+\\dots+x_r = n$",
+        "backEn": "$^{n+r-1}C_{r-1}$",
+        "explanationEn": "For positive integral solutions ($x_i \\ge 1$): $^{n-1}C_{r-1}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Total number of selections from $n$ distinct objects (at least 1)",
+        "backEn": "$2^n - 1$",
+        "explanationEn": "With $p$ identical of one kind, $q$ of another: $(p+1)(q+1)\\dots - 1$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Pascal's identity for combinations",
+        "backEn": "$^nC_r + ^nC_{r-1} = ^{n+1}C_r$",
+        "explanationEn": "And $^nC_r = ^nC_{n-r}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Number of diagonals in an $n$-sided convex polygon",
+        "backEn": "$\\frac{n(n-3)}{2} = ^nC_2 - n$",
+        "explanationEn": "Number of triangles formed by vertices $= ^nC_3$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Derangements $D_n$ (no object in its original position)",
+        "backEn": "$D_n = n!\\left(1 - \\frac{1}{1!} + \\frac{1}{2!} - \\dots + \\frac{(-1)^n}{n!}\\right)$",
+        "explanationEn": "$D_1=0, D_2=1, D_3=2, D_4=9, D_5=44$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-binomial-theorem",
+    "chapterEn": "Binomial Theorem",
+    "chapterTe": "ద్విపద సిద్ధాంతం",
+    "titleEn": "Binomial Theorem — Key Formulas & Traps",
+    "titleTe": "ద్విపద సిద్ధాంతం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Binomial Theorem.",
+    "descriptionTe": "ద్విపద సిద్ధాంతం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "General term $T_{r+1}$ in $(x + a)^n$",
+        "backEn": "$^nC_r x^{n-r} a^r$",
+        "explanationEn": "Number of terms in $(x+a)^n$ for $n \\in \\mathbb{N}$ is $n+1$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Middle term(s) of $(x + a)^n$",
+        "backEn": "Even $n$: $T_{\\frac{n}{2}+1}$; Odd $n$: $T_{\\frac{n+1}{2}}$ and $T_{\\frac{n+3}{2}}$",
+        "explanationEn": "Greatest binomial coefficient occurs at the middle term(s)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Sum of all binomial coefficients $^nC_0 + ^nC_1 + \\dots + ^nC_n$",
+        "backEn": "$2^n$",
+        "explanationEn": "Sum of even-indexed $=$ sum of odd-indexed $= 2^{n-1}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Term independent of $x$ in $\\left(ax^p + \\frac{b}{x^q}\\right)^n$",
+        "backEn": "Occurs at $r = \\frac{np}{p+q}$",
+        "explanationEn": "Must be a non-negative integer $\\le n$; else no independent term."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Number of terms in $(x_1 + x_2 + \\dots + x_k)^n$",
+        "backEn": "$^{n+k-1}C_{k-1}$",
+        "explanationEn": "For trinomial $(a+b+c)^n$: $\\frac{(n+1)(n+2)}{2}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Binomial expansion for any rational index $n$ ($|x| < 1$)",
+        "backEn": "$(1+x)^n = 1 + nx + \\frac{n(n-1)}{2!}x^2 + \\dots$",
+        "explanationEn": "Valid only when $|x| < 1$; has infinitely many terms."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-partial-fractions",
+    "chapterEn": "Partial Fractions",
+    "chapterTe": "పాక్షిక భిన్నాలు",
+    "titleEn": "Partial Fractions — Key Formulas & Traps",
+    "titleTe": "పాక్షిక భిన్నాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Partial Fractions.",
+    "descriptionTe": "పాక్షిక భిన్నాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "First check before decomposing $\\frac{P(x)}{Q(x)}$",
+        "backEn": "Ensure $\\deg(P) < \\deg(Q)$ (proper fraction)",
+        "explanationEn": "If improper, divide $P(x)$ by $Q(x)$ first."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Decomposition for distinct linear factors $(x-a)(x-b)$",
+        "backEn": "$\\frac{A}{x-a} + \\frac{B}{x-b}$",
+        "explanationEn": "Use cover-up rule: $A = \\left.\\frac{P(x)}{x-b}\\right|_{x=a}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Decomposition for repeated linear factor $(x-a)^k$",
+        "backEn": "$\\frac{A_1}{x-a} + \\frac{A_2}{(x-a)^2} + \\dots + \\frac{A_k}{(x-a)^k}$",
+        "explanationEn": "Include every power from $1$ up to $k$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Decomposition for irreducible quadratic $(ax^2+bx+c)$",
+        "backEn": "$\\frac{Ax + B}{ax^2 + bx + c}$",
+        "explanationEn": "Numerator is a linear polynomial $Ax+B$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Decomposition for repeated irreducible quadratic $(ax^2+bx+c)^2$",
+        "backEn": "$\\frac{A_1x+B_1}{ax^2+bx+c} + \\frac{A_2x+B_2}{(ax^2+bx+c)^2}$",
+        "explanationEn": "Compare coefficients of powers of $x$ to solve."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Coefficient of $x^n$ in $\\frac{1}{(1-ax)(1-bx)}$",
+        "backEn": "$\\frac{a^{n+1} - b^{n+1}}{a - b}$ ($a \\neq b$)",
+        "explanationEn": "Found by partial fractions + geometric series."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-trigonometric-ratios",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "chapterTe": "త్రికోణమితి నిష్పత్తులు మరియు రూపాంతరాలు",
+    "titleEn": "Trigonometric Ratios and Transformations — Key Formulas & Traps",
+    "titleTe": "త్రికోణమితి నిష్పత్తులు మరియు రూపాంతరాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Trigonometric Ratios and Transformations.",
+    "descriptionTe": "త్రికోణమితి నిష్పత్తులు మరియు రూపాంతరాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Compound angle: $\\sin(A \\pm B)$ and $\\cos(A \\pm B)$",
+        "backEn": "$\\sin A\\cos B \\pm \\cos A\\sin B$; $\\cos A\\cos B \\mp \\sin A\\sin B$",
+        "explanationEn": "And $\\tan(A\\pm B) = \\frac{\\tan A \\pm \\tan B}{1 \\mp \\tan A\\tan B}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Product-to-sum: $2\\sin A\\cos B$ and $2\\cos A\\sin B$",
+        "backEn": "$\\sin(A+B)+\\sin(A-B)$; $\\sin(A+B)-\\sin(A-B)$",
+        "explanationEn": "And $2\\cos A\\cos B = \\cos(A+B)+\\cos(A-B)$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Maximum & minimum value of $a\\cos\\theta + b\\sin\\theta + c$",
+        "backEn": "$[c - \\sqrt{a^2+b^2},\\; c + \\sqrt{a^2+b^2}]$",
+        "explanationEn": "Very high-frequency EAPCET question!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Triple angle formulas: $\\sin 3\\theta$ and $\\cos 3\\theta$",
+        "backEn": "$3\\sin\\theta - 4\\sin^3\\theta$; $4\\cos^3\\theta - 3\\cos\\theta$",
+        "explanationEn": "Also $\\sin\\theta\\sin(60^\\circ-\\theta)\\sin(60^\\circ+\\theta) = \\frac{1}{4}\\sin 3\\theta$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Period of $\\sin(ax+b)$, $\\cos(ax+b)$ vs $\\tan(ax+b)$",
+        "backEn": "$\\frac{2\\pi}{|a|}$ for $\\sin,\\cos$; $\\frac{\\pi}{|a|}$ for $\\tan,\\cot$",
+        "explanationEn": "Period of $|\\sin x|$ is $\\pi$; period of $\\sin x + \\cos x$ is $2\\pi$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Values of $\\sin 18^\\circ$ and $\\cos 36^\\circ$",
+        "backEn": "$\\sin 18^\\circ = \\frac{\\sqrt{5}-1}{4}$; $\\cos 36^\\circ = \\frac{\\sqrt{5}+1}{4}$",
+        "explanationEn": "And $\\tan 15^\\circ = 2 - \\sqrt{3}$, $\\cot 15^\\circ = 2 + \\sqrt{3}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-trigonometric-equations",
+    "chapterEn": "Trigonometric Equations",
+    "chapterTe": "త్రికోణమితి సమీకరణాలు",
+    "titleEn": "Trigonometric Equations — Key Formulas & Traps",
+    "titleTe": "త్రికోణమితి సమీకరణాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Trigonometric Equations.",
+    "descriptionTe": "త్రికోణమితి సమీకరణాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "General solution of $\\sin\\theta = \\sin\\alpha$",
+        "backEn": "$\\theta = n\\pi + (-1)^n \\alpha,\\; n \\in \\mathbb{Z}$",
+        "explanationEn": "Principal value $\\alpha \\in [-\\pi/2, \\pi/2]$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "General solution of $\\cos\\theta = \\cos\\alpha$",
+        "backEn": "$\\theta = 2n\\pi \\pm \\alpha,\\; n \\in \\mathbb{Z}$",
+        "explanationEn": "Principal value $\\alpha \\in [0, \\pi]$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "General solution of $\\tan\\theta = \\tan\\alpha$",
+        "backEn": "$\\theta = n\\pi + \\alpha,\\; n \\in \\mathbb{Z}$",
+        "explanationEn": "Principal value $\\alpha \\in (-\\pi/2, \\pi/2)$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "General solution of $\\sin^2\\theta = \\sin^2\\alpha$ (or $\\cos^2$, $\\tan^2$)",
+        "backEn": "$\\theta = n\\pi \\pm \\alpha,\\; n \\in \\mathbb{Z}$",
+        "explanationEn": "Same general form for all three squared ratios."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Condition for $a\\cos\\theta + b\\sin\\theta = c$ to have a solution",
+        "backEn": "$|c| \\le \\sqrt{a^2 + b^2}$",
+        "explanationEn": "Divide both sides by $\\sqrt{a^2+b^2}$ to solve."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Trap when squaring a trigonometric equation",
+        "backEn": "Squaring introduces extraneous roots",
+        "explanationEn": "Always verify solutions in the original equation and check $\\cos\\theta \\neq 0$ for $\\tan/\\sec$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-inverse-trigonometric-functions",
+    "chapterEn": "Inverse Trigonometric Functions",
+    "chapterTe": "విలోమ త్రికోణమితి ప్రమేయాలు",
+    "titleEn": "Inverse Trigonometric Functions — Key Formulas & Traps",
+    "titleTe": "విలోమ త్రికోణమితి ప్రమేయాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Inverse Trigonometric Functions.",
+    "descriptionTe": "విలోమ త్రికోణమితి ప్రమేయాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Principal value branches of $\\sin^{-1}x, \\cos^{-1}x, \\tan^{-1}x$",
+        "backEn": "$[-\\frac{\\pi}{2},\\frac{\\pi}{2}]$, $[0,\\pi]$, $(-\\frac{\\pi}{2},\\frac{\\pi}{2})$",
+        "explanationEn": "Never output values outside the principal branch!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Complementary identities",
+        "backEn": "$\\sin^{-1}x + \\cos^{-1}x = \\frac{\\pi}{2}$; $\\tan^{-1}x + \\cot^{-1}x = \\frac{\\pi}{2}$",
+        "explanationEn": "Valid for $x \\in [-1,1]$ and $x \\in \\mathbb{R}$ respectively."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Negative argument identities",
+        "backEn": "$\\sin^{-1}(-x) = -\\sin^{-1}x$; $\\cos^{-1}(-x) = \\pi - \\cos^{-1}x$",
+        "explanationEn": "Also $\\cot^{-1}(-x) = \\pi - \\cot^{-1}x$, $\\sec^{-1}(-x) = \\pi - \\sec^{-1}x$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Sum formula: $\\tan^{-1}x + \\tan^{-1}y$ for $xy < 1$",
+        "backEn": "$\\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$",
+        "explanationEn": "If $x>0, y>0$ and $xy > 1$, add $\\pi$: $\\pi + \\tan^{-1}\\left(\\frac{x+y}{1-xy}\\right)$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Value of $\\sin^{-1}(\\sin x)$ for $x \\in [\\frac{\\pi}{2}, \\frac{3\\pi}{2}]$",
+        "backEn": "$\\pi - x$",
+        "explanationEn": "Always fold $x$ back into $[-\\pi/2, \\pi/2]$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Formula for $2\\tan^{-1}x$ in terms of $\\sin^{-1}$ and $\\cos^{-1}$",
+        "backEn": "$\\sin^{-1}\\left(\\frac{2x}{1+x^2}\\right)$ ($|x|\\le 1$); $\\cos^{-1}\\left(\\frac{1-x^2}{1+x^2}\\right)$ ($x\\ge 0$)",
+        "explanationEn": "Key substitution $x = \\tan\\theta$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-hyperbolic-functions",
+    "chapterEn": "Hyperbolic Functions",
+    "chapterTe": "అతిపరావలయ ప్రమేయాలు",
+    "titleEn": "Hyperbolic Functions — Key Formulas & Traps",
+    "titleTe": "అతిపరావలయ ప్రమేయాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Hyperbolic Functions.",
+    "descriptionTe": "అతిపరావలయ ప్రమేయాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Definitions of $\\sinh x$ and $\\cosh x$",
+        "backEn": "$\\sinh x = \\frac{e^x - e^{-x}}{2}$, $\\cosh x = \\frac{e^x + e^{-x}}{2}$",
+        "explanationEn": "$\\cosh x \\ge 1$ for all $x \\in \\mathbb{R}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Fundamental hyperbolic identity",
+        "backEn": "$\\cosh^2 x - \\sinh^2 x = 1$",
+        "explanationEn": "Also $1 - \\tanh^2 x = \\operatorname{sech}^2 x$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Inverse hyperbolic $\\sinh^{-1}x$ in logarithmic form",
+        "backEn": "$\\ln(x + \\sqrt{x^2 + 1})$",
+        "explanationEn": "Valid for all $x \\in \\mathbb{R}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Inverse hyperbolic $\\cosh^{-1}x$ ($x \\ge 1$) in logarithmic form",
+        "backEn": "$\\ln(x + \\sqrt{x^2 - 1})$",
+        "explanationEn": "And $\\tanh^{-1}x = \\frac{1}{2}\\ln\\left(\\frac{1+x}{1-x}\\right)$ for $|x|<1$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Double angle: $\\sinh 2x$ and $\\cosh 2x$",
+        "backEn": "$\\sinh 2x = 2\\sinh x\\cosh x$; $\\cosh 2x = \\cosh^2 x + \\sinh^2 x$",
+        "explanationEn": "Notice the $+$ sign in $\\cosh 2x$!"
+      },
+      {
+        "id": "c6",
+        "frontEn": "Derivative of $\\sinh x$ and $\\cosh x$",
+        "backEn": "$\\frac{d}{dx}(\\sinh x) = \\cosh x$; $\\frac{d}{dx}(\\cosh x) = \\sinh x$",
+        "explanationEn": "Both derivatives have positive signs."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-properties-of-triangles",
+    "chapterEn": "Properties of Triangles",
+    "chapterTe": "త్రిభుజ ధర్మాలు",
+    "titleEn": "Properties of Triangles — Key Formulas & Traps",
+    "titleTe": "త్రిభుజ ధర్మాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Properties of Triangles.",
+    "descriptionTe": "త్రిభుజ ధర్మాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Sine Rule with circumradius $R$",
+        "backEn": "$\\frac{a}{\\sin A} = \\frac{b}{\\sin B} = \\frac{c}{\\sin C} = 2R$",
+        "explanationEn": "Also $R = \\frac{abc}{4\\Delta}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Cosine Rule",
+        "backEn": "$\\cos A = \\frac{b^2 + c^2 - a^2}{2bc}$",
+        "explanationEn": "Used to find angles from sides or third side from SAS."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Area of triangle $\\Delta$ and Heron's formula",
+        "backEn": "$\\Delta = \\frac{1}{2}bc\\sin A = \\sqrt{s(s-a)(s-b)(s-c)}$",
+        "explanationEn": "Where semi-perimeter $s = \\frac{a+b+c}{2}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Inradius $r$ and exradii $r_1, r_2, r_3$",
+        "backEn": "$r = \\frac{\\Delta}{s}$; $r_1 = \\frac{\\Delta}{s-a}$",
+        "explanationEn": "And $r = 4R\\sin\\frac{A}{2}\\sin\\frac{B}{2}\\sin\\frac{C}{2}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Important identity: $\\frac{1}{r_1} + \\frac{1}{r_2} + \\frac{1}{r_3}$",
+        "backEn": "$\\frac{1}{r}$",
+        "explanationEn": "Also $r r_1 r_2 r_3 = \\Delta^2$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Half-angle formula for $\\sin\\frac{A}{2}$ and $\\cos\\frac{A}{2}$",
+        "backEn": "$\\sin\\frac{A}{2} = \\sqrt{\\frac{(s-b)(s-c)}{bc}}$; $\\cos\\frac{A}{2} = \\sqrt{\\frac{s(s-a)}{bc}}$",
+        "explanationEn": "And $\\tan\\frac{A}{2} = \\frac{\\Delta}{s(s-a)}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-addition-of-vectors",
+    "chapterEn": "Addition of Vectors",
+    "chapterTe": "సదిశల సంకలనం",
+    "titleEn": "Addition of Vectors — Key Formulas & Traps",
+    "titleTe": "సదిశల సంకలనం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Addition of Vectors.",
+    "descriptionTe": "సదిశల సంకలనం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Unit vector along $\\vec{a}$",
+        "backEn": "$\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|}$",
+        "explanationEn": "Vector of magnitude $k$ along $\\vec{a}$ is $k\\hat{a}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Section formula (internal $m:n$)",
+        "backEn": "$\\vec{r} = \\frac{m\\vec{b} + n\\vec{a}}{m + n}$",
+        "explanationEn": "For external division $m:n$: $\\frac{m\\vec{b}-n\\vec{a}}{m-n}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Centroid of triangle with vertices $\\vec{a}, \\vec{b}, \\vec{c}$",
+        "backEn": "$\\frac{\\vec{a} + \\vec{b} + \\vec{c}}{3}$",
+        "explanationEn": "For tetrahedron: $\\frac{\\vec{a}+\\vec{b}+\\vec{c}+\\vec{d}}{4}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Condition for three points $A, B, C$ to be collinear",
+        "backEn": "$\\vec{AB} = \\lambda \\vec{BC}$ (or $x\\vec{a}+y\\vec{b}+z\\vec{c}=\\vec{0}$ with $x+y+z=0$)",
+        "explanationEn": "Not all $x,y,z$ zero."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Vector equation of line through $\\vec{a}$ parallel to $\\vec{b}$",
+        "backEn": "$\\vec{r} = \\vec{a} + t\\vec{b}$ ($t \\in \\mathbb{R}$)",
+        "explanationEn": "Line through $\\vec{a}$ and $\\vec{b}$: $\\vec{r} = (1-t)\\vec{a} + t\\vec{b}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Condition for four points to be coplanar",
+        "backEn": "$\\vec{AB}, \\vec{AC}, \\vec{AD}$ are linearly dependent ($[\\vec{AB}\\;\\vec{AC}\\;\\vec{AD}]=0$)",
+        "explanationEn": "Equivalently $\\sum_{i=1}^4 x_i \\vec{r}_i = \\vec{0}$ with $\\sum x_i = 0$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-scalar-vector-products",
+    "chapterEn": "Scalar and Vector Products",
+    "chapterTe": "అదిశ మరియు సదిశ గుణకారాలు",
+    "titleEn": "Scalar and Vector Products — Key Formulas & Traps",
+    "titleTe": "అదిశ మరియు సదిశ గుణకారాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Scalar and Vector Products.",
+    "descriptionTe": "అదిశ మరియు సదిశ గుణకారాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Dot product $\\vec{a} \\cdot \\vec{b}$ and angle $\\theta$",
+        "backEn": "$\\vec{a}\\cdot\\vec{b} = |\\vec{a}||\\vec{b}|\\cos\\theta$",
+        "explanationEn": "$\\vec{a} \\perp \\vec{b} \\iff \\vec{a}\\cdot\\vec{b} = 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Scalar projection of $\\vec{a}$ on $\\vec{b}$",
+        "backEn": "$\\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{b}|}$",
+        "explanationEn": "Vector projection is $\\left(\\frac{\\vec{a}\\cdot\\vec{b}}{|\\vec{b}|^2}\\right)\\vec{b}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Cross product $\\vec{a} \\times \\vec{b}$ magnitude",
+        "backEn": "$|\\vec{a} \\times \\vec{b}| = |\\vec{a}||\\vec{b}|\\sin\\theta$",
+        "explanationEn": "Area of parallelogram $= |\\vec{a}\\times\\vec{b}|$; triangle $= \\frac{1}{2}|\\vec{a}\\times\\vec{b}|$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Lagrange's identity",
+        "backEn": "$|\\vec{a}\\times\\vec{b}|^2 + (\\vec{a}\\cdot\\vec{b})^2 = |\\vec{a}|^2 |\\vec{b}|^2$",
+        "explanationEn": "Fastest way to find $|\\vec{a}\\times\\vec{b}|$ given $\\vec{a}\\cdot\\vec{b}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Unit vector perpendicular to both $\\vec{a}$ and $\\vec{b}$",
+        "backEn": "$\\pm \\frac{\\vec{a} \\times \\vec{b}}{|\\vec{a} \\times \\vec{b}|}$",
+        "explanationEn": "Don't forget the $\\pm$ sign!"
+      },
+      {
+        "id": "c6",
+        "frontEn": "Shortest distance between skew lines $\\vec{r}=\\vec{a}_1+t\\vec{b}_1$ and $\\vec{r}=\\vec{a}_2+s\\vec{b}_2$",
+        "backEn": "$\\frac{|(\\vec{a}_2-\\vec{a}_1)\\cdot(\\vec{b}_1\\times\\vec{b}_2)|}{|\\vec{b}_1\\times\\vec{b}_2|}$",
+        "explanationEn": "If zero, the lines intersect (are coplanar)."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-triple-products",
+    "chapterEn": "Scalar and Vector Triple Products",
+    "chapterTe": "అదిశ మరియు సదిశ త్రిక గుణకారాలు",
+    "titleEn": "Scalar and Vector Triple Products — Key Formulas & Traps",
+    "titleTe": "అదిశ మరియు సదిశ త్రిక గుణకారాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Scalar and Vector Triple Products.",
+    "descriptionTe": "అదిశ మరియు సదిశ త్రిక గుణకారాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Scalar triple product $[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+        "backEn": "$\\vec{a} \\cdot (\\vec{b} \\times \\vec{c}) = \\det(\\vec{a}, \\vec{b}, \\vec{c})$",
+        "explanationEn": "Volume of parallelepiped $= |[\\vec{a}\\;\\vec{b}\\;\\vec{c}]|$; tetrahedron $= \\frac{1}{6}|[\\vec{a}\\;\\vec{b}\\;\\vec{c}]|$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Cyclic invariance of scalar triple product",
+        "backEn": "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}] = [\\vec{b}\\;\\vec{c}\\;\\vec{a}] = [\\vec{c}\\;\\vec{a}\\;\\vec{b}]$",
+        "explanationEn": "Swapping any two vectors changes the sign."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Vector triple product $\\vec{a} \\times (\\vec{b} \\times \\vec{c})$",
+        "backEn": "$(\\vec{a}\\cdot\\vec{c})\\vec{b} - (\\vec{a}\\cdot\\vec{b})\\vec{c}$",
+        "explanationEn": "Remember: outer dot far times middle minus outer dot middle times far."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Value of $[\\vec{a}+\\vec{b}\\;\\vec{b}+\\vec{c}\\;\\vec{c}+\\vec{a}]$",
+        "backEn": "$2[\\vec{a}\\;\\vec{b}\\;\\vec{c}]$",
+        "explanationEn": "Whereas $[\\vec{a}-\\vec{b}\\;\\vec{b}-\\vec{c}\\;\\vec{c}-\\vec{a}] = 0$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Value of $[\\vec{a}\\times\\vec{b}\\;\\vec{b}\\times\\vec{c}\\;\\vec{c}\\times\\vec{a}]$",
+        "backEn": "$[\\vec{a}\\;\\vec{b}\\;\\vec{c}]^2$",
+        "explanationEn": "Very common EAPCET identity."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Sum of $\\vec{a}\\times(\\vec{b}\\times\\vec{c}) + \\vec{b}\\times(\\vec{c}\\times\\vec{a}) + \\vec{c}\\times(\\vec{a}\\times\\vec{b})$",
+        "backEn": "$\\vec{0}$",
+        "explanationEn": "Jacobi identity for cross products."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-measures-of-dispersion",
+    "chapterEn": "Measures of Dispersion",
+    "chapterTe": "విక్షేపణ కొలతలు",
+    "titleEn": "Measures of Dispersion — Key Formulas & Traps",
+    "titleTe": "విక్షేపణ కొలతలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Measures of Dispersion.",
+    "descriptionTe": "విక్షేపణ కొలతలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Variance $\\sigma^2$ formula",
+        "backEn": "$\\sigma^2 = \\frac{1}{n}\\sum x_i^2 - (\\bar{x})^2$",
+        "explanationEn": "Standard deviation $\\sigma = \\sqrt{\\sigma^2}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Variance of first $n$ natural numbers $1, 2, \\dots, n$",
+        "backEn": "$\\frac{n^2 - 1}{12}$",
+        "explanationEn": "Mean is $\\frac{n+1}{2}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Effect of shift & scale $y_i = ax_i + b$ on mean and SD",
+        "backEn": "$\\bar{y} = a\\bar{x} + b$; $\\sigma_y = |a|\\sigma_x$",
+        "explanationEn": "Adding a constant $b$ does NOT change variance or SD!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Coefficient of Variation (CV)",
+        "backEn": "$\\text{CV} = \\frac{\\sigma}{\\bar{x}} \\times 100$",
+        "explanationEn": "Smaller CV means more consistent/less variable data."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Mean deviation about mean vs median",
+        "backEn": "Minimum when taken about the median",
+        "explanationEn": "$\\text{MD} = \\frac{1}{n}\\sum |x_i - A|$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Combined variance of two groups ($n_1, \\bar{x}_1, \\sigma_1$ and $n_2, \\bar{x}_2, \\sigma_2$)",
+        "backEn": "$\\sigma^2 = \\frac{n_1(\\sigma_1^2 + d_1^2) + n_2(\\sigma_2^2 + d_2^2)}{n_1+n_2}$",
+        "explanationEn": "Where $d_i = \\bar{x}_i - \\bar{x}$ and $\\bar{x}$ is combined mean."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-probability-bayes",
+    "chapterEn": "Probability and Bayes' Theorem",
+    "chapterTe": "సంభావ్యత మరియు బేయస్ సిద్ధాంతం",
+    "titleEn": "Probability and Bayes' Theorem — Key Formulas & Traps",
+    "titleTe": "సంభావ్యత మరియు బేయస్ సిద్ధాంతం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Probability and Bayes' Theorem.",
+    "descriptionTe": "సంభావ్యత మరియు బేయస్ సిద్ధాంతం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Addition theorem $P(A \\cup B)$",
+        "backEn": "$P(A) + P(B) - P(A \\cap B)$",
+        "explanationEn": "For mutually exclusive events, $P(A \\cap B) = 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Conditional probability $P(A|B)$",
+        "backEn": "$\\frac{P(A \\cap B)}{P(B)}$, $P(B) > 0$",
+        "explanationEn": "For independent events: $P(A\\cap B) = P(A)P(B)$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "De Morgan's probability laws",
+        "backEn": "$P(A^c \\cap B^c) = 1 - P(A \\cup B)$",
+        "explanationEn": "And $P(A^c \\cup B^c) = 1 - P(A \\cap B)$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Bayes' Theorem $P(E_i | A)$",
+        "backEn": "$\\frac{P(E_i)P(A|E_i)}{\\sum_{j} P(E_j)P(A|E_j)}$",
+        "explanationEn": "Posterior probability given observed event $A$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Probability of at least one of independent events $A_1,\\dots,A_n$",
+        "backEn": "$1 - \\prod_{i=1}^n (1 - P(A_i))$",
+        "explanationEn": "Use complement: $1 - P(\\text{none occurs})$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Odds in favour vs odds against an event $E$",
+        "backEn": "Favour: $P(E):P(E^c)$; Against: $P(E^c):P(E)$",
+        "explanationEn": "If odds in favour are $a:b$, then $P(E) = \\frac{a}{a+b}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-random-variables",
+    "chapterEn": "Random Variables, Binomial and Poisson Distributions",
+    "chapterTe": "యాదృచ్ఛిక చలరాశులు, ద్విపద మరియు పాయిజాన్ విభాజనాలు",
+    "titleEn": "Random Variables, Binomial and Poisson Distributions — Key Formulas & Traps",
+    "titleTe": "యాదృచ్ఛిక చలరాశులు, ద్విపద మరియు పాయిజాన్ విభాజనాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Random Variables, Binomial and Poisson Distributions.",
+    "descriptionTe": "యాదృచ్ఛిక చలరాశులు, ద్విపద మరియు పాయిజాన్ విభాజనాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Mean and Variance of a discrete random variable $X$",
+        "backEn": "$\\mu = \\sum x_i p_i$; $\\sigma^2 = \\sum x_i^2 p_i - \\mu^2$",
+        "explanationEn": "Always $\\sum p_i = 1$ and $p_i \\ge 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Binomial distribution $B(n, p)$: $P(X = r)$",
+        "backEn": "$^nC_r p^r q^{n-r}$ where $q = 1 - p$",
+        "explanationEn": "Used for $n$ independent Bernoulli trials."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Mean and Variance of Binomial $B(n, p)$",
+        "backEn": "Mean $= np$; Variance $= npq$",
+        "explanationEn": "Always $\\text{Mean} > \\text{Variance}$ in Binomial distribution!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Poisson distribution $P(\\lambda)$: $P(X = r)$",
+        "backEn": "$\\frac{e^{-\\lambda} \\lambda^r}{r!}$ ($r = 0, 1, 2, \\dots$)",
+        "explanationEn": "Both Mean and Variance equal $\\lambda$!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Recurrence for Poisson probabilities",
+        "backEn": "$\\frac{P(X=r+1)}{P(X=r)} = \\frac{\\lambda}{r+1}$",
+        "explanationEn": "Instant way to find $\\lambda$ from $P(X=1) = P(X=2)$ etc."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Variance of $aX + b$",
+        "backEn": "$a^2 \\operatorname{Var}(X)$",
+        "explanationEn": "Expectation is linear: $E(aX+b) = aE(X)+b$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-locus",
+    "chapterEn": "Locus",
+    "chapterTe": "బిందుపథం",
+    "titleEn": "Locus — Key Formulas & Traps",
+    "titleTe": "బిందుపథం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Locus.",
+    "descriptionTe": "బిందుపథం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Locus of point equidistant from $A(x_1,y_1)$ and $B(x_2,y_2)$",
+        "backEn": "Perpendicular bisector of $AB$: $PA = PB$",
+        "explanationEn": "Square both sides: $(x-x_1)^2+(y-y_1)^2 = (x-x_2)^2+(y-y_2)^2$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Locus of $P$ such that $PA^2 + PB^2 = k$",
+        "backEn": "A circle (if $2k > AB^2$) centered at midpoint of $AB$",
+        "explanationEn": "Use Apollonius theorem or distance formula."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Locus of $P$ such that $\\angle APB = 90^\\circ$",
+        "backEn": "Circle with $AB$ as diameter: $(x-x_1)(x-x_2)+(y-y_1)(y-y_2)=0$",
+        "explanationEn": "Excluding endpoints $A$ and $B$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Locus of $P$ such that $|PA - PB| = 2a < AB$",
+        "backEn": "A hyperbola with foci $A, B$",
+        "explanationEn": "If $PA + PB = 2a > AB$, locus is an ellipse."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Eliminating parameter $\\theta$ from $(a\\cos\\theta, b\\sin\\theta)$",
+        "backEn": "$\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$",
+        "explanationEn": "Use $\\cos^2\\theta + \\sin^2\\theta = 1$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Four-step method to find a locus",
+        "backEn": "Assume $P(h,k)$, apply condition, eliminate parameters, replace $(h,k)\\to(x,y)$",
+        "explanationEn": "Standard EAPCET coordinate geometry workflow."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-transformation-of-axes",
+    "chapterEn": "Transformation of Axes",
+    "chapterTe": "అక్షాల పరివర్తన",
+    "titleEn": "Transformation of Axes — Key Formulas & Traps",
+    "titleTe": "అక్షాల పరివర్తన — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Transformation of Axes.",
+    "descriptionTe": "అక్షాల పరివర్తన కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Translation of origin to $(h, k)$ without rotation",
+        "backEn": "$x = X + h,\\; y = Y + k$",
+        "explanationEn": "Equivalently $X = x - h,\\; Y = y - k$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Origin shift $(h, k)$ to remove linear terms from $ax^2+by^2+2gx+2fy+c=0$",
+        "backEn": "$h = -\\frac{g}{a},\\; k = -\\frac{f}{b}$",
+        "explanationEn": "Valid when $a \\neq 0, b \\neq 0$ and no $xy$ term."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Rotation of axes by angle $\\theta$ (anticlockwise)",
+        "backEn": "$x = X\\cos\\theta - Y\\sin\\theta$, $y = X\\sin\\theta + Y\\cos\\theta$",
+        "explanationEn": "Inverse: $X = x\\cos\\theta + y\\sin\\theta$, $Y = -x\\sin\\theta + y\\cos\\theta$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Angle $\\theta$ to remove the $xy$ term from $ax^2+2hxy+by^2$",
+        "backEn": "$\\tan 2\\theta = \\frac{2h}{a - b}$ ($a \\neq b$)",
+        "explanationEn": "If $a = b$, then $\\theta = \\frac{\\pi}{4}$ ($45^\\circ$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Invariants under rotation of axes",
+        "backEn": "$a + b$ and $ab - h^2$",
+        "explanationEn": "Trace and determinant of the $2\\times 2$ quadratic matrix are unchanged."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Distance between two points under translation/rotation",
+        "backEn": "Invariant (unchanged)",
+        "explanationEn": "Rigid transformations preserve lengths and angles."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-straight-lines",
+    "chapterEn": "Straight Lines",
+    "chapterTe": "సరళరేఖలు",
+    "titleEn": "Straight Lines — Key Formulas & Traps",
+    "titleTe": "సరళరేఖలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Straight Lines.",
+    "descriptionTe": "సరళరేఖలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Perpendicular distance from $(x_1,y_1)$ to $ax+by+c=0$",
+        "backEn": "$\\frac{|ax_1 + by_1 + c|}{\\sqrt{a^2 + b^2}}$",
+        "explanationEn": "Distance between parallel lines $ax+by+c_1=0$ and $ax+by+c_2=0$ is $\\frac{|c_1-c_2|}{\\sqrt{a^2+b^2}}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Foot of perpendicular $(h,k)$ from $(x_1,y_1)$ to $ax+by+c=0$",
+        "backEn": "$\\frac{h-x_1}{a} = \\frac{k-y_1}{b} = -\\frac{ax_1+by_1+c}{a^2+b^2}$",
+        "explanationEn": "For image/reflection $(h,k)$, put $-2\\frac{ax_1+by_1+c}{a^2+b^2}$ on the RHS!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Angle $\\theta$ between lines with slopes $m_1, m_2$",
+        "backEn": "$\\tan\\theta = \\left|\\frac{m_1 - m_2}{1 + m_1 m_2}\\right|$",
+        "explanationEn": "Parallel: $m_1 = m_2$; Perpendicular: $m_1 m_2 = -1$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Area of triangle formed by $ax+by+c=0$ with coordinate axes",
+        "backEn": "$\\frac{c^2}{2|ab|}$",
+        "explanationEn": "Intercepts are $-c/a$ and $-c/b$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Condition for three lines $a_ix+b_iy+c_i=0$ to be concurrent",
+        "backEn": "$\\det\\begin{pmatrix}a_1&b_1&c_1\\\\a_2&b_2&c_2\\\\a_3&b_3&c_3\\end{pmatrix} = 0$",
+        "explanationEn": "Or solve two lines and substitute into the third."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Orthocentre, Circumcentre, Centroid relation (Euler line)",
+        "backEn": "$G$ divides $O$ (orthocentre) and $S$ (circumcentre) in $2:1$",
+        "explanationEn": "In a right triangle, orthocentre is at the right-angle vertex and circumcentre is hypotenuse midpoint."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-pair-of-straight-lines",
+    "chapterEn": "Pair of Straight Lines",
+    "chapterTe": "సరళరేఖల జతలు",
+    "titleEn": "Pair of Straight Lines — Key Formulas & Traps",
+    "titleTe": "సరళరేఖల జతలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Pair of Straight Lines.",
+    "descriptionTe": "సరళరేఖల జతలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Homogeneous 2nd degree equation $ax^2 + 2hxy + by^2 = 0$",
+        "backEn": "Represents two lines through origin if $h^2 \\ge ab$",
+        "explanationEn": "Slopes satisfy $m_1+m_2 = -\\frac{2h}{b}$ and $m_1m_2 = \\frac{a}{b}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Angle $\\theta$ between $ax^2 + 2hxy + by^2 = 0$",
+        "backEn": "$\\tan\\theta = \\frac{2\\sqrt{h^2 - ab}}{|a + b|}$",
+        "explanationEn": "Perpendicular iff $a + b = 0$; Coincident iff $h^2 = ab$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Equation of angle bisectors of $ax^2 + 2hxy + by^2 = 0$",
+        "backEn": "$\\frac{x^2 - y^2}{a - b} = \\frac{xy}{h}$",
+        "explanationEn": "The two bisectors are always perpendicular."
+      },
+      {
+        "id": "c4",
+        "frontEn": "General 2nd degree $ax^2+2hxy+by^2+2gx+2fy+c=0$ represents a pair of lines iff",
+        "backEn": "$\\Delta = abc + 2fgh - af^2 - bg^2 - ch^2 = 0$ and $h^2 \\ge ab$",
+        "explanationEn": "Also $g^2 \\ge ac$ and $f^2 \\ge bc$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Area of triangle formed by $ax^2+2hxy+by^2=0$ and $lx+my+n=0$",
+        "backEn": "$\\frac{n^2\\sqrt{h^2 - ab}}{|am^2 - 2hlm + bl^2|}$",
+        "explanationEn": "Huge time-saver in EAPCET!"
+      },
+      {
+        "id": "c6",
+        "frontEn": "Distance between parallel lines in $ax^2+2hxy+by^2+2gx+2fy+c=0$ ($h^2=ab$)",
+        "backEn": "$2\\sqrt{\\frac{g^2 - ac}{a(a+b)}}$",
+        "explanationEn": "Or $2\\sqrt{\\frac{f^2-bc}{b(a+b)}}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-circles",
+    "chapterEn": "Circles and System of Circles",
+    "chapterTe": "వృత్తాలు మరియు వృత్త సముదాయాలు",
+    "titleEn": "Circles and System of Circles — Key Formulas & Traps",
+    "titleTe": "వృత్తాలు మరియు వృత్త సముదాయాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Circles and System of Circles.",
+    "descriptionTe": "వృత్తాలు మరియు వృత్త సముదాయాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Center & radius of $x^2 + y^2 + 2gx + 2fy + c = 0$",
+        "backEn": "Center $(-g, -f)$, Radius $\\sqrt{g^2 + f^2 - c}$",
+        "explanationEn": "Real circle iff $g^2 + f^2 - c > 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Length of tangent from $(x_1,y_1)$ to circle $S=0$",
+        "backEn": "$\\sqrt{S_{11}}$",
+        "explanationEn": "Power of point is $S_{11}$; outside if $S_{11} > 0$, inside if $S_{11} < 0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Length of chord of contact / intercept on x-axis and y-axis",
+        "backEn": "x-intercept $= 2\\sqrt{g^2 - c}$; y-intercept $= 2\\sqrt{f^2 - c}$",
+        "explanationEn": "Touches x-axis iff $g^2 = c$; touches y-axis iff $f^2 = c$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Condition for two circles to cut orthogonally",
+        "backEn": "$2g_1g_2 + 2f_1f_2 = c_1 + c_2$",
+        "explanationEn": "Equivalently $d^2 = r_1^2 + r_2^2$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Radical axis of two circles $S = 0$ and $S' = 0$",
+        "backEn": "$S - S' = 0$ (coefficients of $x^2, y^2$ equal to $1$)",
+        "explanationEn": "Always perpendicular to the line joining centers."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Number of common tangents based on $d = C_1C_2$",
+        "backEn": "$d > r_1+r_2$: 4; $d = r_1+r_2$: 3; $|r_1-r_2|<d<r_1+r_2$: 2; $d=|r_1-r_2|$: 1",
+        "explanationEn": "If $d < |r_1-r_2|$, 0 common tangents."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-conic-sections",
+    "chapterEn": "Parabola, Ellipse and Hyperbola",
+    "chapterTe": "పరావలయం, దీర్ఘవృత్తం మరియు అతిపరావలయం",
+    "titleEn": "Parabola, Ellipse and Hyperbola — Key Formulas & Traps",
+    "titleTe": "పరావలయం, దీర్ఘవృత్తం మరియు అతిపరావలయం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Parabola, Ellipse and Hyperbola.",
+    "descriptionTe": "పరావలయం, దీర్ఘవృత్తం మరియు అతిపరావలయం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Standard Parabola $y^2 = 4ax$: Focus, Directrix, Latus Rectum",
+        "backEn": "Focus $(a,0)$, Directrix $x = -a$, LR $= 4a$",
+        "explanationEn": "Parametric point: $(at^2, 2at)$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Standard Ellipse $\\frac{x^2}{a^2} + \\frac{y^2}{b^2} = 1$ ($a>b$): Eccentricity & LR",
+        "backEn": "$e = \\sqrt{1 - \\frac{b^2}{a^2}}$, Foci $(\\pm ae, 0)$, LR $= \\frac{2b^2}{a}$",
+        "explanationEn": "Focal distance sum $PS + PS' = 2a$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Standard Hyperbola $\\frac{x^2}{a^2} - \\frac{y^2}{b^2} = 1$: Eccentricity & Asymptotes",
+        "backEn": "$e = \\sqrt{1 + \\frac{b^2}{a^2}}$, Asymptotes $y = \\pm \\frac{b}{a}x$",
+        "explanationEn": "For rectangular hyperbola ($a=b$), $e = \\sqrt{2}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Condition for $y = mx + c$ to be tangent to $y^2=4ax$, ellipse, hyperbola",
+        "backEn": "Parabola: $c = \\frac{a}{m}$; Ellipse: $c^2 = a^2m^2+b^2$; Hyperbola: $c^2 = a^2m^2-b^2$",
+        "explanationEn": "Compare $c^2$ signs carefully!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Director circle of Ellipse and Hyperbola",
+        "backEn": "Ellipse: $x^2+y^2 = a^2+b^2$; Hyperbola: $x^2+y^2 = a^2-b^2$",
+        "explanationEn": "Locus of intersection of perpendicular tangents."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Eccentricities of Conic Sections",
+        "backEn": "Parabola $e=1$; Ellipse $0<e<1$; Hyperbola $e>1$",
+        "explanationEn": "Circle has $e=0$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-3d-coordinates",
+    "chapterEn": "3D Coordinates, Direction Cosines and Ratios",
+    "chapterTe": "3D నిరూపకాలు, దిక్కోసైన్లు మరియు దిక్ నిష్పత్తులు",
+    "titleEn": "3D Coordinates, Direction Cosines and Ratios — Key Formulas & Traps",
+    "titleTe": "3D నిరూపకాలు, దిక్కోసైన్లు మరియు దిక్ నిష్పత్తులు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for 3D Coordinates, Direction Cosines and Ratios.",
+    "descriptionTe": "3D నిరూపకాలు, దిక్కోసైన్లు మరియు దిక్ నిష్పత్తులు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Fundamental relation of Direction Cosines $(l, m, n)$",
+        "backEn": "$l^2 + m^2 + n^2 = 1$",
+        "explanationEn": "Where $l=\\cos\\alpha, m=\\cos\\beta, n=\\cos\\gamma$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Direction cosines from direction ratios $(a, b, c)$",
+        "backEn": "$\\pm \\left(\\frac{a}{r}, \\frac{b}{r}, \\frac{c}{r}\\right)$ where $r = \\sqrt{a^2+b^2+c^2}$",
+        "explanationEn": "Every line has two opposite sets of direction cosines."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Angle $\\theta$ between lines with DCs $(l_1,m_1,n_1)$ and $(l_2,m_2,n_2)$",
+        "backEn": "$\\cos\\theta = l_1l_2 + m_1m_2 + n_1n_2$",
+        "explanationEn": "Perpendicular iff $a_1a_2 + b_1b_2 + c_1c_2 = 0$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Projection of segment joining $P(x_1,y_1,z_1)$ and $Q(x_2,y_2,z_2)$ on line $(l,m,n)$",
+        "backEn": "$|l(x_2-x_1) + m(y_2-y_1) + n(z_2-z_1)|$",
+        "explanationEn": "Very common 1-step EAPCET question."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Angle between any two diagonals of a cube",
+        "backEn": "$\\cos^{-1}\\left(\\frac{1}{3}\\right)$",
+        "explanationEn": "Cube diagonals have DCs $(\\pm 1/\\sqrt{3}, \\pm 1/\\sqrt{3}, \\pm 1/\\sqrt{3})$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Identity: $\\sin^2\\alpha + \\sin^2\\beta + \\sin^2\\gamma$",
+        "backEn": "$2$",
+        "explanationEn": "Since $\\cos^2\\alpha + \\cos^2\\beta + \\cos^2\\gamma = 1$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-plane",
+    "chapterEn": "Plane",
+    "chapterTe": "తలం",
+    "titleEn": "Plane — Key Formulas & Traps",
+    "titleTe": "తలం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Plane.",
+    "descriptionTe": "తలం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Equation of plane through $(x_1,y_1,z_1)$ with normal $(a,b,c)$",
+        "backEn": "$a(x-x_1) + b(y-y_1) + c(z-z_1) = 0$",
+        "explanationEn": "Normal vector to $ax+by+cz+d=0$ is $(a,b,c)$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Intercept form of a plane",
+        "backEn": "$\\frac{x}{a} + \\frac{y}{b} + \\frac{z}{c} = 1$",
+        "explanationEn": "Volume of tetrahedron with coordinate planes $= \\frac{1}{6}|abc|$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Perpendicular distance from $(x_1,y_1,z_1)$ to $ax+by+cz+d=0$",
+        "backEn": "$\\frac{|ax_1+by_1+cz_1+d|}{\\sqrt{a^2+b^2+c^2}}$",
+        "explanationEn": "Distance between parallel planes is $\\frac{|d_1-d_2|}{\\sqrt{a^2+b^2+c^2}}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Angle $\\theta$ between two planes $a_1x+b_1y+c_1z+d_1=0$ and $a_2x+b_2y+c_2z+d_2=0$",
+        "backEn": "$\\cos\\theta = \\frac{|a_1a_2+b_1b_2+c_1c_2|}{\\sqrt{a_1^2+b_1^2+c_1^2}\\sqrt{a_2^2+b_2^2+c_2^2}}$",
+        "explanationEn": "Angle between a line and plane uses $\\sin\\theta$ with the same RHS!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Plane passing through intersection of $P_1=0$ and $P_2=0$",
+        "backEn": "$P_1 + \\lambda P_2 = 0$",
+        "explanationEn": "Find $\\lambda$ using the extra given point or perpendicularity condition."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Condition for two lines to be coplanar (symmetric form)",
+        "backEn": "$\\det\\begin{pmatrix}x_2-x_1 & y_2-y_1 & z_2-z_1\\\\a_1 & b_1 & c_1\\\\a_2 & b_2 & c_2\\end{pmatrix} = 0$",
+        "explanationEn": "Same determinant gives the equation of the plane containing them."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-limits-continuity",
+    "chapterEn": "Limits and Continuity",
+    "chapterTe": "అవధులు మరియు అవిచ్ఛిన్నత",
+    "titleEn": "Limits and Continuity — Key Formulas & Traps",
+    "titleTe": "అవధులు మరియు అవిచ్ఛిన్నత — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Limits and Continuity.",
+    "descriptionTe": "అవధులు మరియు అవిచ్ఛిన్నత కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Standard trigonometric & logarithmic limits ($x \\to 0$)",
+        "backEn": "$\\frac{\\sin x}{x} \\to 1$, $\\frac{\\tan x}{x} \\to 1$, $\\frac{e^x-1}{x} \\to 1$, $\\frac{\\ln(1+x)}{x} \\to 1$",
+        "explanationEn": "Also $\\frac{1-\\cos x}{x^2} \\to \\frac{1}{2}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Indeterminate form $1^\\infty$: $\\lim_{x\\to a} [f(x)]^{g(x)}$ ($f\\to 1, g\\to \\infty$)",
+        "backEn": "$\\exp\\left(\\lim_{x\\to a} g(x)(f(x) - 1)\\right)$",
+        "explanationEn": "Remember $\\lim_{x\\to\\infty}(1+\\frac{a}{x})^{bx} = e^{ab}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "L'Hôpital's Rule applicability",
+        "backEn": "Only for $\\frac{0}{0}$ or $\\frac{\\infty}{\\infty}$ forms",
+        "explanationEn": "Differentiate numerator and denominator separately."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Continuity of $f(x)$ at $x = a$",
+        "backEn": "$\\lim_{x\\to a^-} f(x) = \\lim_{x\\to a^+} f(x) = f(a)$",
+        "explanationEn": "All three must exist, be finite, and be equal."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Differentiability implies Continuity",
+        "backEn": "Every differentiable function is continuous",
+        "explanationEn": "Converse is false (e.g., $f(x) = |x|$ at $x=0$)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Intermediate Value Theorem (IVT)",
+        "backEn": "Continuous $f$ on $[a,b]$ with $f(a)f(b)<0$ has at least one root in $(a,b)$",
+        "explanationEn": "Used to count real roots in intervals."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-differentiation",
+    "chapterEn": "Differentiation and its Applications",
+    "chapterTe": "అవకలనం మరియు దాని అనువర్తనాలు",
+    "titleEn": "Differentiation and its Applications — Key Formulas & Traps",
+    "titleTe": "అవకలనం మరియు దాని అనువర్తనాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Differentiation and its Applications.",
+    "descriptionTe": "అవకలనం మరియు దాని అనువర్తనాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Derivative of $a^x$, $\\log_a x$, and $x^x$",
+        "backEn": "$(a^x)' = a^x \\ln a$; $(\\log_a x)' = \\frac{1}{x\\ln a}$; $(x^x)' = x^x(1+\\ln x)$",
+        "explanationEn": "Use logarithmic differentiation for $[f(x)]^{g(x)}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Slope of tangent & normal to $y=f(x)$ at $(x_1,y_1)$",
+        "backEn": "Tangent slope $m = f'(x_1)$; Normal slope $= -\\frac{1}{f'(x_1)}$",
+        "explanationEn": "Vertical tangent when $dx/dy = 0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Lengths of Subtangent and Subnormal",
+        "backEn": "Subtangent $= \\left|\\frac{y}{y'}\\right|$; Subnormal $= |y y'|$",
+        "explanationEn": "For parabola $y^2=4ax$, subnormal is constant $= 2a$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Rolle's Theorem conditions on $[a,b]$",
+        "backEn": "Continuous on $[a,b]$, differentiable on $(a,b)$, $f(a)=f(b)$",
+        "explanationEn": "Then $\\exists c \\in (a,b)$ with $f'(c) = 0$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Second Derivative Test for Local Extrema at $f'(c)=0$",
+        "backEn": "$f''(c) < 0 \\Rightarrow$ Local Max; $f''(c) > 0 \\Rightarrow$ Local Min",
+        "explanationEn": "If $f''(c)=0$, use first derivative sign-change test."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Linear approximation / Error formula",
+        "backEn": "$\\Delta y \\approx \\frac{dy}{dx}\\Delta x$",
+        "explanationEn": "Percentage error in $y=x^n$ is $n \\times$ (% error in $x$)."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-integration",
+    "chapterEn": "Integration",
+    "chapterTe": "సమాకలనం",
+    "titleEn": "Integration — Key Formulas & Traps",
+    "titleTe": "సమాకలనం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Integration.",
+    "descriptionTe": "సమాకలనం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Key identity: $\\int e^x [f(x) + f'(x)]\\,dx$",
+        "backEn": "$e^x f(x) + C$",
+        "explanationEn": "One of the most repeated EAPCET integration patterns!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Integration by Parts (ILATE order)",
+        "backEn": "$\\int u\\,dv = uv - \\int v\\,du$",
+        "explanationEn": "ILATE: Inverse trig, Logarithmic, Algebraic, Trig, Exponential."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Standard $\\int \\frac{dx}{x^2 + a^2}$ and $\\int \\frac{dx}{x^2 - a^2}$",
+        "backEn": "$\\frac{1}{a}\\tan^{-1}\\frac{x}{a}+C$; $\\frac{1}{2a}\\ln\\left|\\frac{x-a}{x+a}\\right|+C$",
+        "explanationEn": "And $\\int \\frac{dx}{\\sqrt{a^2-x^2}} = \\sin^{-1}\\frac{x}{a} + C$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Standard $\\int \\sqrt{a^2 - x^2}\\,dx$",
+        "backEn": "$\\frac{x}{2}\\sqrt{a^2-x^2} + \\frac{a^2}{2}\\sin^{-1}\\frac{x}{a} + C$",
+        "explanationEn": "Also used for area of circle/ellipse."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Standard $\\int \\frac{dx}{\\sqrt{x^2 \\pm a^2}}$",
+        "backEn": "$\\ln\\left|x + \\sqrt{x^2 \\pm a^2}\\right| + C$",
+        "explanationEn": "Remember $\\int \\frac{f'(x)}{f(x)}dx = \\ln|f(x)| + C$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Reduction for $\\int \\frac{dx}{a + b\\cos x}$ or $\\int \\frac{dx}{a + b\\sin x}$",
+        "backEn": "Substitute $t = \\tan\\frac{x}{2}$, $dx = \\frac{2dt}{1+t^2}$",
+        "explanationEn": "With $\\cos x = \\frac{1-t^2}{1+t^2}$ and $\\sin x = \\frac{2t}{1+t^2}$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-definite-integrals",
+    "chapterEn": "Definite Integrals",
+    "chapterTe": "నిశ్చిత సమాకలనాలు",
+    "titleEn": "Definite Integrals — Key Formulas & Traps",
+    "titleTe": "నిశ్చిత సమాకలనాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Definite Integrals.",
+    "descriptionTe": "నిశ్చిత సమాకలనాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "King's Property: $\\int_a^b f(x)\\,dx$",
+        "backEn": "$\\int_a^b f(a + b - x)\\,dx$",
+        "explanationEn": "And $\\int_0^a f(x)\\,dx = \\int_0^a f(a - x)\\,dx$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Symmetric limits $\\int_{-a}^a f(x)\\,dx$",
+        "backEn": "$0$ if $f$ is odd; $2\\int_0^a f(x)\\,dx$ if $f$ is even",
+        "explanationEn": "Always check odd/even symmetry first!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Leibniz Rule: $\\frac{d}{dx}\\int_{g(x)}^{h(x)} f(t)\\,dt$",
+        "backEn": "$f(h(x))h'(x) - f(g(x))g'(x)$",
+        "explanationEn": "Essential for limits of integrals and differential equations."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Wallis' Formula for $\\int_0^{\\pi/2} \\sin^n x\\,dx = \\int_0^{\\pi/2} \\cos^n x\\,dx$",
+        "backEn": "$\\frac{(n-1)(n-3)\\dots}{n(n-2)\\dots} \\cdot k$",
+        "explanationEn": "Where $k = \\frac{\\pi}{2}$ if $n$ is even, and $k = 1$ if $n$ is odd."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Area between parabola $y^2=4ax$ and $x^2=4by$",
+        "backEn": "$\\frac{16ab}{3}$",
+        "explanationEn": "Area between $y^2=4ax$ and $y=mx$ is $\\frac{8a^2}{3m^3}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Limit of a sum: $\\lim_{n\\to\\infty} \\frac{1}{n}\\sum_{r=1}^n f\\left(\\frac{r}{n}\\right)$",
+        "backEn": "$\\int_0^1 f(x)\\,dx$",
+        "explanationEn": "Replace $\\frac{r}{n} \\to x$ and $\\frac{1}{n} \\to dx$."
+      }
+    ]
+  },
+  {
+    "subject": "MATHS",
+    "chapterId": "math-differential-equations",
+    "chapterEn": "Differential Equations",
+    "chapterTe": "అవకలన సమీకరణాలు",
+    "titleEn": "Differential Equations — Key Formulas & Traps",
+    "titleTe": "అవకలన సమీకరణాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, shortcuts, and common traps for Differential Equations.",
+    "descriptionTe": "అవకలన సమీకరణాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Order vs Degree of a Differential Equation",
+        "backEn": "Order: highest derivative; Degree: power of highest derivative",
+        "explanationEn": "Equation must be polynomial in derivatives first (no $\\sin(y')$, $e^{y'}$)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Linear Differential Equation $\\frac{dy}{dx} + Py = Q$",
+        "backEn": "Integrating Factor $\\text{IF} = e^{\\int P\\,dx}$; Solution: $y(\\text{IF}) = \\int Q(\\text{IF})\\,dx + C$",
+        "explanationEn": "Most frequently tested DE type in EAPCET."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Bernoulli's equation $\\frac{dy}{dx} + Py = Qy^n$",
+        "backEn": "Divide by $y^n$ and substitute $v = y^{1-n}$",
+        "explanationEn": "Reduces to a linear DE in $v$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Homogeneous DE $\\frac{dy}{dx} = f\\left(\\frac{y}{x}\\right)$",
+        "backEn": "Substitute $y = vx \\implies \\frac{dy}{dx} = v + x\\frac{dv}{dx}$",
+        "explanationEn": "Separates variables $v$ and $x$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Exact DE $M\\,dx + N\\,dy = 0$ condition",
+        "backEn": "$\\frac{\\partial M}{\\partial y} = \\frac{\\partial N}{\\partial x}$",
+        "explanationEn": "Solution: $\\int M\\,dx$ ($y$ const) $+ \\int (\\text{terms of } N \\text{ free of } x)\\,dy = C$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Orthogonal trajectories of a family $F(x,y,c)=0$",
+        "backEn": "Eliminate $c$ to get DE, then replace $\\frac{dy}{dx}$ with $-\\frac{dx}{dy}$",
+        "explanationEn": "Then integrate the new DE."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1250 @@
+[
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-atomic-structure",
+    "chapterEn": "Atomic Structure",
+    "chapterTe": "పరమాణు నిర్మాణం",
+    "titleEn": "Atomic Structure — Key Concepts & Traps",
+    "titleTe": "పరమాణు నిర్మాణం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Atomic Structure.",
+    "descriptionTe": "పరమాణు నిర్మాణం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Four Quantum Numbers $(n, l, m_l, m_s)$ & orbital counts",
+        "backEn": "$n$: shell; $l \\in [0, n-1]$; $m_l \\in [-l, +l]$ ($2l+1$ orbitals); $m_s = \\pm 1/2$",
+        "explanationEn": "Max electrons in shell $n$ is $2n^2$; in subshell $l$ is $2(2l+1)$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Radial, Angular, and Total Nodes of an orbital",
+        "backEn": "Radial $= n - l - 1$; Angular $= l$; Total $= n - 1$",
+        "explanationEn": "For $3p$: radial $= 1$, angular $= 1$, total $= 2$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Heisenberg's Uncertainty Principle",
+        "backEn": "$\\Delta x \\cdot \\Delta p \\ge \\frac{h}{4\\pi} \\implies \\Delta x \\cdot \\Delta v \\ge \\frac{h}{4\\pi m}$",
+        "explanationEn": "Rules out well-defined electron trajectories."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Exceptions to Aufbau Principle ($3d$ series)",
+        "backEn": "$\\text{Cr } (Z=24): [\\text{Ar}]3d^5 4s^1$; $\\text{Cu } (Z=29): [\\text{Ar}]3d^{10} 4s^1$",
+        "explanationEn": "Due to extra stability of half-filled and fully-filled subshells."
+      },
+      {
+        "id": "c5",
+        "frontEn": "de Broglie & Bohr orbit angular momentum",
+        "backEn": "$mvr = \\frac{nh}{2\\pi}$; $r_n = 0.529\\frac{n^2}{Z}\\text{ \\AA}$",
+        "explanationEn": "Energy of H-like atom: $E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Photoelectric effect threshold & KE",
+        "backEn": "$h\\nu = h\\nu_0 + \\frac{1}{2}m v^2$",
+        "explanationEn": "Number of photoelectrons depends on intensity; KE depends on frequency."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-classification-elements",
+    "chapterEn": "Classification of Elements",
+    "chapterTe": "మూలకాల వర్గీకరణ",
+    "titleEn": "Classification of Elements — Key Concepts & Traps",
+    "titleTe": "మూలకాల వర్గీకరణ — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Classification of Elements.",
+    "descriptionTe": "మూలకాల వర్గీకరణ కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Atomic radius trend & isoelectronic species rule",
+        "backEn": "Across period: decreases; Down group: increases; Isoelectronic: larger $Z \\implies$ smaller size",
+        "explanationEn": "Order: $\\text{N}^{3-} > \\text{O}^{2-} > \\text{F}^- > \\text{Na}^+ > \\text{Mg}^{2+} > \\text{Al}^{3+}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Ionization Enthalpy exceptions in Period 2 & 3",
+        "backEn": "$\\text{Be} > \\text{B}$ and $\\text{N} > \\text{O}$; $\\text{Mg} > \\text{Al}$ and $\\text{P} > \\text{S}$",
+        "explanationEn": "Due to stable $ns^2$ and half-filled $np^3$ configurations."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Electron Gain Enthalpy (most negative in periodic table)",
+        "backEn": "$\\text{Cl} > \\text{F} > \\text{Br} > \\text{I}$ (Chlorine is most negative!)",
+        "explanationEn": "Similarly $\\text{S} > \\text{O}$ due to small $2p$ inter-electronic repulsion in F and O."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Electronegativity (Pauling scale) top 3 elements",
+        "backEn": "$\\text{F } (4.0) > \\text{O } (3.5) > \\text{N } (3.0) \\approx \\text{Cl}$",
+        "explanationEn": "Mulliken scale: $\\text{EN}_P = \\frac{\\text{IE} + \\text{EA}}{5.6}$ (in eV)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Nature of oxides across a period",
+        "backEn": "Basic ($\\text{Na}_2\\text{O}$) $\\to$ Amphoteric ($\\text{Al}_2\\text{O}_3$) $\\to$ Acidic ($\\text{SO}_3, \\text{Cl}_2\\text{O}_7$)",
+        "explanationEn": "Neutral oxides: $\\text{CO}, \\text{NO}, \\text{N}_2\\text{O}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Diagonal relationship pairs",
+        "backEn": "$\\text{Li-Mg}$, $\\text{Be-Al}$, $\\text{B-Si}$",
+        "explanationEn": "Caused by similar polarizing power ($\\text{charge}/r^2$)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-chemical-bonding",
+    "chapterEn": "Chemical Bonding",
+    "chapterTe": "రసాయన బంధం",
+    "titleEn": "Chemical Bonding — Key Concepts & Traps",
+    "titleTe": "రసాయన బంధం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Chemical Bonding.",
+    "descriptionTe": "రసాయన బంధం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "VSEPR shapes for $sp^3$ with lone pairs",
+        "backEn": "0 LP: Tetrahedral ($109.5^\\circ$); 1 LP: Pyramidal ($107^\\circ$); 2 LP: Bent ($104.5^\\circ$)",
+        "explanationEn": "$\\text{SF}_4$ ($sp^3d$, 1 LP): See-saw; $\\text{XeF}_4$ ($sp^3d^2$, 2 LP): Square planar."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Bond Order from Molecular Orbital Theory (MOT)",
+        "backEn": "$\\text{BO} = \\frac{N_b - N_a}{2}$",
+        "explanationEn": "$\\text{O}_2$ ($\\text{BO}=2$, paramagnetic); $\\text{N}_2$ ($\\text{BO}=3$, diamagnetic); $\\text{B}_2$ (paramagnetic)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Stability & Bond Length vs Bond Order",
+        "backEn": "Higher $\\text{BO} \\implies$ Higher stability, Shorter bond length",
+        "explanationEn": "Order of $\\text{O}_2$ species: $\\text{O}_2^+ (2.5) > \\text{O}_2 (2.0) > \\text{O}_2^- (1.5) > \\text{O}_2^{2-} (1.0)$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Fajan's Rules (covalent character in ionic bonds)",
+        "backEn": "Small cation, large anion, high charge, pseudo-noble gas config $\\implies$ more covalent",
+        "explanationEn": "Explains why $\\text{LiI}$ is covalent and $\\text{AgI}$ is yellow/insoluble."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Dipole moment surprises: $\\text{NH}_3$ vs $\\text{NF}_3$ & $\\text{CO}_2$",
+        "backEn": "$\\mu(\\text{NH}_3) > \\mu(\\text{NF}_3)$; $\\mu(\\text{CO}_2) = \\mu(\\text{BF}_3) = \\mu(\\text{CCl}_4) = 0$",
+        "explanationEn": "In $\\text{NF}_3$, lone pair and N-F dipoles oppose each other."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Intramolecular vs Intermolecular Hydrogen Bonding",
+        "backEn": "o-nitrophenol: intramolecular (steam volatile); p-nitrophenol: intermolecular (high BP)",
+        "explanationEn": "Ice has lower density than water due to cage-like H-bonding."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-states-of-matter",
+    "chapterEn": "States of Matter",
+    "chapterTe": "పదార్థ స్థితులు",
+    "titleEn": "States of Matter — Key Concepts & Traps",
+    "titleTe": "పదార్థ స్థితులు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for States of Matter.",
+    "descriptionTe": "పదార్థ స్థితులు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Ideal Gas Equation & Dalton's Partial Pressure",
+        "backEn": "$PV = nRT$; $P_i = x_i P_{\\text{total}}$",
+        "explanationEn": "$R = 0.0821\\text{ L atm K}^{-1}\\text{mol}^{-1} = 8.314\\text{ J K}^{-1}\\text{mol}^{-1}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Graham's Law of Diffusion / Effusion",
+        "backEn": "$\\frac{r_1}{r_2} = \\sqrt{\\frac{M_2}{M_1}} = \\sqrt{\\frac{d_2}{d_1}}$",
+        "explanationEn": "At different pressures: $\\frac{r_1}{r_2} = \\frac{P_1}{P_2}\\sqrt{\\frac{M_2}{M_1}}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "van der Waals equation for $n$ moles of real gas",
+        "backEn": "$\\left(P + \\frac{an^2}{V^2}\\right)(V - nb) = nRT$",
+        "explanationEn": "$a$: intermolecular attraction (higher $a \\implies$ easier liquefaction); $b$: excluded volume ($4 \\times V_{\\text{molecule}}$)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Compressibility Factor $Z$ & Boyle Temperature",
+        "backEn": "$Z = \\frac{PV}{nRT}$; $T_B = \\frac{a}{Rb}$",
+        "explanationEn": "$Z < 1$: attractive forces dominate; $Z > 1$: repulsive forces dominate."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Critical constants in terms of $a, b$",
+        "backEn": "$T_c = \\frac{8a}{27Rb}$, $P_c = \\frac{a}{27b^2}$, $V_c = 3b$",
+        "explanationEn": "Critical compressibility factor $Z_c = \\frac{P_c V_c}{RT_c} = \\frac{3}{8} = 0.375$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Viscosity & Surface Tension temperature trends",
+        "backEn": "Both viscosity and surface tension of liquids DECREASE with temperature",
+        "explanationEn": "In gases, viscosity INCREASES with temperature."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-stoichiometry",
+    "chapterEn": "Stoichiometry",
+    "chapterTe": "స్టోయికియోమెట్రీ",
+    "titleEn": "Stoichiometry — Key Concepts & Traps",
+    "titleTe": "స్టోయికియోమెట్రీ — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Stoichiometry.",
+    "descriptionTe": "స్టోయికియోమెట్రీ కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Molarity ($M$), Molality ($m$), and Dilution",
+        "backEn": "$M = \\frac{n}{V_{\\text{L}}}$; $m = \\frac{n}{W_{\\text{kg solvent}}}$; $M_1V_1 = M_2V_2$",
+        "explanationEn": "Molality $m$ and mole fraction $x$ are temperature-independent!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Relation between Molarity $M$ and Molality $m$ (density $d$ g/mL)",
+        "backEn": "$m = \\frac{1000 M}{1000 d - M \\cdot M_{\\text{solute}}}$",
+        "explanationEn": "Also $M = \\frac{\\%\\text{w/w} \\times d \\times 10}{M_{\\text{solute}}}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Equivalent Weight & $n$-factor for Redox reactions",
+        "backEn": "$E = \\frac{M}{n\\text{-factor}}$; $\\text{KMnO}_4$ $n$-factor: Acidic $=5$, Neutral $=3$, Strong Basic $=1$",
+        "explanationEn": "Normality $N = M \\times n\\text{-factor}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Limiting Reagent identification",
+        "backEn": "Divide moles of each reactant by its stoichiometric coefficient; smallest ratio is limiting",
+        "explanationEn": "Product yield is always governed by the limiting reagent."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Volume strength of $\\text{H}_2\\text{O}_2$",
+        "backEn": "$\\text{Volume strength} = 11.2 \\times M = 5.6 \\times N$",
+        "explanationEn": "$10\\text{ V H}_2\\text{O}_2$ means $1\\text{ L}$ gives $10\\text{ L O}_2$ at STP."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Disproportionation reaction definition",
+        "backEn": "Same element is simultaneously oxidized and reduced",
+        "explanationEn": "Example: $\\text{Cl}_2 + 2\\text{OH}^- \\to \\text{Cl}^- + \\text{ClO}^- + \\text{H}_2\\text{O}$."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-thermodynamics",
+    "chapterEn": "Thermodynamics",
+    "chapterTe": "ఉష్ణగతిక శాస్త్రం",
+    "titleEn": "Thermodynamics — Key Concepts & Traps",
+    "titleTe": "ఉష్ణగతిక శాస్త్రం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Thermodynamics.",
+    "descriptionTe": "ఉష్ణగతిక శాస్త్రం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Chemistry First Law & $\\Delta H - \\Delta U$ relation",
+        "backEn": "$\\Delta U = q + w$ ($w = -P_{\\text{ext}}\\Delta V$); $\\Delta H = \\Delta U + \\Delta n_g RT$",
+        "explanationEn": "Careful: $\\Delta n_g$ counts ONLY gaseous products minus gaseous reactants!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Enthalpy from Bond Energies",
+        "backEn": "$\\Delta H_{\\text{rxn}} = \\sum \\text{BE}_{\\text{reactants}} - \\sum \\text{BE}_{\\text{products}}$",
+        "explanationEn": "Whereas using $\\Delta_f H^\\circ$: $\\sum \\Delta_f H^\\circ_{\\text{prod}} - \\sum \\Delta_f H^\\circ_{\\text{react}}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Gibbs Free Energy & Spontaneity condition",
+        "backEn": "$\\Delta G = \\Delta H - T\\Delta S$; Spontaneous iff $\\Delta G < 0$",
+        "explanationEn": "If $\\Delta H < 0$ and $\\Delta S > 0$: spontaneous at ALL temperatures."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Relation between $\\Delta G^\\circ$ and Equilibrium Constant $K$",
+        "backEn": "$\\Delta G^\\circ = -RT\\ln K = -2.303 RT \\log_{10} K$",
+        "explanationEn": "At equilibrium, $\\Delta G = 0$ (NOT $\\Delta G^\\circ = 0$!)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Intensive vs Extensive properties",
+        "backEn": "Intensive: $T, P, \\rho$, $E^\\circ$, molar heat capacity; Extensive: $U, H, S, G, V, n$",
+        "explanationEn": "Ratio of two extensive properties is intensive."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Third Law of Thermodynamics",
+        "backEn": "Entropy of a perfectly crystalline substance at $0\\text{ K}$ is $0$",
+        "explanationEn": "Standard molar entropy of elements at $298\\text{ K}$ is NOT zero (unlike $\\Delta_f H^\\circ$)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-equilibrium-acids-bases",
+    "chapterEn": "Chemical Equilibrium and Acids-Bases",
+    "chapterTe": "రసాయన సమతాస్థితి మరియు ఆమ్లాలు-క్షారాలు",
+    "titleEn": "Chemical Equilibrium and Acids-Bases — Key Concepts & Traps",
+    "titleTe": "రసాయన సమతాస్థితి మరియు ఆమ్లాలు-క్షారాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Chemical Equilibrium and Acids-Bases.",
+    "descriptionTe": "రసాయన సమతాస్థితి మరియు ఆమ్లాలు-క్షారాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Relation between $K_p$ and $K_c$",
+        "backEn": "$K_p = K_c (RT)^{\\Delta n_g}$",
+        "explanationEn": "Note $K_p$ and $K_c$ depend ONLY on temperature!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Le Chatelier's Principle: Pressure & Inert Gas",
+        "backEn": "Increasing $P$ shifts to fewer gas moles; adding inert gas at constant $V$ has NO effect",
+        "explanationEn": "Adding inert gas at constant $P$ shifts towards MORE gas moles."
+      },
+      {
+        "id": "c3",
+        "frontEn": "pH of Weak Acid, Buffer (Henderson), and Salt Hydrolysis",
+        "backEn": "Weak acid: $\\text{pH} = \\frac{1}{2}(\\text{p}K_a - \\log C)$; Buffer: $\\text{pH} = \\text{p}K_a + \\log\\frac{[\\text{Salt}]}{[\\text{Acid}]}$",
+        "explanationEn": "At $25^\\circ\\text{C}$, $\\text{pH} + \\text{pOH} = 14$; $K_w = 10^{-14}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Ostwald's Dilution Law ($\\alpha \\ll 1$)",
+        "backEn": "$\\alpha = \\sqrt{\\frac{K_a}{C}}$, $[\\text{H}^+] = \\sqrt{K_a C}$",
+        "explanationEn": "Degree of ionization $\\alpha$ increases on dilution."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Solubility Product $K_{sp}$ for $A_x B_y$",
+        "backEn": "$K_{sp} = x^x y^y S^{x+y}$",
+        "explanationEn": "For $\\text{Ca}_3(\\text{PO}_4)_2$: $K_{sp} = 108 S^5$; Precipitation occurs if $Q_{sp} > K_{sp}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Conjugate Acid-Base & Lewis Acids",
+        "backEn": "$K_a \\times K_b = K_w$; Lewis acids are electron-pair acceptors ($\\text{BF}_3, \\text{AlCl}_3$)",
+        "explanationEn": "Stronger acid has a weaker conjugate base."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-hydrogen",
+    "chapterEn": "Hydrogen and its Compounds",
+    "chapterTe": "హైడ్రోజన్ మరియు దాని సమ్మేళనాలు",
+    "titleEn": "Hydrogen and its Compounds — Key Concepts & Traps",
+    "titleTe": "హైడ్రోజన్ మరియు దాని సమ్మేళనాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Hydrogen and its Compounds.",
+    "descriptionTe": "హైడ్రోజన్ మరియు దాని సమ్మేళనాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Isotopes of Hydrogen ($^1\\text{H}, ^2\\text{H}, ^3\\text{H}$)",
+        "backEn": "Protium ($0n$), Deuterium ($1n$), Tritium ($2n$, radioactive $\\beta^-$ emitter)",
+        "explanationEn": "Tritium half-life $\\approx 12.33$ years."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Types of Hydrides",
+        "backEn": "Ionic (s-block), Covalent (p-block: electron-deficient/precise/rich), Metallic/Interstitial (d/f-block)",
+        "explanationEn": "Groups 7, 8, 9 do NOT form hydrides (hydride gap)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Structure of $\\text{H}_2\\text{O}_2$ & storage",
+        "backEn": "Non-planar open-book structure (dihedral angle $111.5^\\circ$ gas, $90.2^\\circ$ solid)",
+        "explanationEn": "Stored in wax-lined glass/plastic bottles in dark (urea as stabilizer)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Temporary vs Permanent Hardness of Water",
+        "backEn": "Temp: $\\text{Ca/Mg(HCO}_3)_2$ (removed by boiling/Clark's); Perm: $\\text{Cl}^-/\\text{SO}_4^{2-}$ (Calgon/Ion-exchange)",
+        "explanationEn": "Calgon is sodium hexametaphosphate $\\text{Na}_6\\text{P}_6\\text{O}_{18}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "$\text{H}_2\\text{O}_2$ as both oxidizing & reducing agent",
+        "backEn": "Acidic: $\\text{MnO}_4^- \\to \\text{Mn}^{2+}$ (reducing); $\\text{Fe}^{2+} \\to \\text{Fe}^{3+}$ (oxidizing)",
+        "explanationEn": "In basic medium, reduces $\\text{I}_2$ to $\\text{I}^-$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Syngas & Water-Gas Shift Reaction",
+        "backEn": "Syngas: $\\text{CO} + \\text{H}_2$; Shift: $\\text{CO} + \\text{H}_2\\text{O} \\xrightarrow{\\text{FeCrO}_4, 673\\text{ K}} \\text{CO}_2 + \\text{H}_2$",
+        "explanationEn": "Used to increase $\\text{H}_2$ yield."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-s-block",
+    "chapterEn": "s-Block Elements",
+    "chapterTe": "s-బ్లాక్ మూలకాలు",
+    "titleEn": "s-Block Elements — Key Concepts & Traps",
+    "titleTe": "s-బ్లాక్ మూలకాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for s-Block Elements.",
+    "descriptionTe": "s-బ్లాక్ మూలకాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Alkali metals in liquid $\\text{NH}_3$",
+        "backEn": "Deep blue, paramagnetic, conducting solution (due to ammoniated electrons)",
+        "explanationEn": "On standing or concentrated ($>3\\text{ M}$), turns bronze and diamagnetic."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Thermal stability of Carbonates & Nitrates",
+        "backEn": "Increases down the group ($\\text{Li}_2\\text{CO}_3$ decomposes easily; $\\text{Na}_2\\text{CO}_3$ is stable)",
+        "explanationEn": "$\\text{LiNO}_3$ gives $\\text{Li}_2\\text{O} + \\text{NO}_2 + \\text{O}_2$; $\\text{NaNO}_3$ gives $\\text{NaNO}_2 + \\text{O}_2$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Flame test colors",
+        "backEn": "$\\text{Li}$: Crimson red; $\\text{Na}$: Golden yellow; $\\text{K}$: Lilac; $\\text{Ca}$: Brick red; $\\text{Ba}$: Apple green",
+        "explanationEn": "$\\text{Be}$ and $\\text{Mg}$ do NOT impart color to the Bunsen flame!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Solvay Process for $\\text{Na}_2\\text{CO}_3$",
+        "backEn": "Cannot make $\\text{K}_2\\text{CO}_3$ because $\\text{KHCO}_3$ is too soluble to precipitate",
+        "explanationEn": "By-product is $\\text{CaCl}_2$; $\\text{NH}_3$ is recovered."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Plaster of Paris & Dead Burnt Plaster",
+        "backEn": "PoP: $\\text{CaSO}_4\\cdot\\frac{1}{2}\\text{H}_2\\text{O}$ (from Gypsum at $393\\text{ K}$); Dead burnt: anhydrous $\\text{CaSO}_4$ ($>393\\text{ K}$)",
+        "explanationEn": "Gypsum is $\\text{CaSO}_4\\cdot 2\\text{H}_2\\text{O}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Hydration enthalpy vs Ionic mobility in water",
+        "backEn": "$\\text{Li}^+$ has highest hydration enthalpy $\\implies$ largest hydrated radius $\\implies$ lowest mobility",
+        "explanationEn": "Conductivity order in water: $\\text{Cs}^+ > \\text{Rb}^+ > \\text{K}^+ > \\text{Na}^+ > \\text{Li}^+$."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-p-block-13-14",
+    "chapterEn": "p-Block Elements (Groups 13 and 14)",
+    "chapterTe": "p-బ్లాక్ మూలకాలు (గ్రూప్ 13 మరియు 14)",
+    "titleEn": "p-Block Elements (Groups 13 and 14) — Key Concepts & Traps",
+    "titleTe": "p-బ్లాక్ మూలకాలు (గ్రూప్ 13 మరియు 14) — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for p-Block Elements (Groups 13 and 14).",
+    "descriptionTe": "p-బ్లాక్ మూలకాలు (గ్రూప్ 13 మరియు 14) కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Inert Pair Effect (stability of lower oxidation state)",
+        "backEn": "Group 13: $\\text{Tl}^+ > \\text{Tl}^{3+}$; Group 14: $\\text{Pb}^{2+} > \\text{Pb}^{4+}$",
+        "explanationEn": "$\\text{PbO}_2$ is a strong oxidizing agent; $\\text{SnCl}_2$ is a reducing agent."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Lewis acid strength of Boron trihalides",
+        "backEn": "$\\text{BI}_3 > \\text{BBr}_3 > \\text{BCl}_3 > \\text{BF}_3$",
+        "explanationEn": "Opposite of electronegativity due to $p\\pi-p\\pi$ back bonding in $\\text{BF}_3$!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Diborane ($\\text{B}_2\\text{H}_6$) bonding",
+        "backEn": "4 terminal $2c-2e^-$ B-H bonds + 2 bridging $3c-2e^-$ (banana) B-H-B bonds",
+        "explanationEn": "Boron is $sp^3$ hybridized."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Borax Bead Test & Inorganic Benzene",
+        "backEn": "Borazine ($\\text{B}_3\\text{N}_3\\text{H}_6$) is inorganic benzene (isoelectronic with benzene)",
+        "explanationEn": "Borax is $\\text{Na}_2[\\text{B}_4\\text{O}_5(\\text{OH})_4]\\cdot 8\\text{H}_2\\text{O}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Allotropes of Carbon",
+        "backEn": "Diamond ($sp^3$, insulator), Graphite ($sp^2$, conductor), Fullerene $\\text{C}_{60}$ (12 pentagons, 20 hexagons)",
+        "explanationEn": "$\\text{C}_{60}$ has no dangling bonds."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Silicates & Silicones",
+        "backEn": "Basic unit of silicates is $\\text{SiO}_4^{4-}$ ($sp^3$); Silicones contain $R_2\\text{SiO}$ repeating units",
+        "explanationEn": "Me$_3$SiCl acts as a chain-stopping unit in silicone synthesis."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-environmental",
+    "chapterEn": "Environmental Chemistry",
+    "chapterTe": "పర్యావరణ రసాయన శాస్త్రం",
+    "titleEn": "Environmental Chemistry — Key Concepts & Traps",
+    "titleTe": "పర్యావరణ రసాయన శాస్త్రం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Environmental Chemistry.",
+    "descriptionTe": "పర్యావరణ రసాయన శాస్త్రం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Classical Smog vs Photochemical Smog",
+        "backEn": "Classical: reducing ($\text{SO}_2$, smoke, cool humid); Photochemical: oxidizing ($\text{NO}_x, \\text{O}_3$, PAN, sunny)",
+        "explanationEn": "PAN = Peroxyacetyl nitrate."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Greenhouse gases in order of contribution",
+        "backEn": "$\\text{CO}_2 > \\text{CH}_4 > \\text{CFCs} > \\text{N}_2\\text{O} > \\text{O}_3$",
+        "explanationEn": "Acid rain has $\\text{pH} < 5.6$ (due to $\\text{H}_2\\text{SO}_4$ and $\\text{HNO}_3$)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Ozone layer depletion mechanism",
+        "backEn": "CFCs release $\\text{Cl}^\\bullet$ radicals under UV: $\\text{Cl}^\\bullet + \\text{O}_3 \\to \\text{ClO}^\\bullet + \\text{O}_2$",
+        "explanationEn": "One $\\text{Cl}^\\bullet$ destroys thousands of $\\text{O}_3$ molecules."
+      },
+      {
+        "id": "c4",
+        "frontEn": "BOD (Biochemical Oxygen Demand) clean vs polluted water",
+        "backEn": "Clean water: $\\text{BOD} < 5\\text{ ppm}$; Highly polluted: $\\text{BOD} \\ge 17\\text{ ppm}$",
+        "explanationEn": "Dissolved oxygen (DO) in cold water reaches up to $10\\text{ ppm}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Drinking water safe limits (F$^-$, Pb, $\\text{SO}_4^{2-}$, $\\text{NO}_3^-$)",
+        "backEn": "$\\text{F}^- \\le 1\\text{ ppm}$ ($>2\\text{ ppm}$ mottled teeth); $\\text{Pb} \\le 50\\text{ ppb}$; $\\text{NO}_3^- \\le 50\\text{ ppm}$",
+        "explanationEn": "$>50\\text{ ppm}$ nitrate causes methemoglobinemia (blue baby syndrome)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Eutrophication",
+        "backEn": "Excessive nutrient (phosphate/nitrate) enrichment causes algal bloom and oxygen depletion",
+        "explanationEn": "Leads to death of aquatic life."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-organic-basics",
+    "chapterEn": "Organic Chemistry: Basic Principles and Techniques",
+    "chapterTe": "కర్బన రసాయన శాస్త్రం: ప్రాథమిక సూత్రాలు మరియు పద్ధతులు",
+    "titleEn": "Organic Chemistry: Basic Principles and Techniques — Key Concepts & Traps",
+    "titleTe": "కర్బన రసాయన శాస్త్రం: ప్రాథమిక సూత్రాలు మరియు పద్ధతులు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Organic Chemistry: Basic Principles and Techniques.",
+    "descriptionTe": "కర్బన రసాయన శాస్త్రం: ప్రాథమిక సూత్రాలు మరియు పద్ధతులు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Carbocation & Free Radical stability order",
+        "backEn": "$3^\\circ > 2^\\circ > 1^\\circ > \\text{CH}_3^+$ (stabilized by $+I$ and hyperconjugation)",
+        "explanationEn": "Carbanions follow opposite order: $\\text{CH}_3^- > 1^\\circ > 2^\\circ > 3^\\circ$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Huckel's Rule for Aromaticity",
+        "backEn": "Cyclic, planar, conjugated, $(4n + 2)\\pi$ electrons",
+        "explanationEn": "$4n\\pi$ planar conjugated systems are anti-aromatic (very unstable)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Hyperconjugation (no-bond resonance)",
+        "backEn": "Count $\\alpha$-hydrogens attached to $sp^3$ carbon next to $C=C$ or $C^+$",
+        "explanationEn": "More $\\alpha$-H $\\implies$ more stable alkene!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Lassaigne's Test for N, S, Halogens",
+        "backEn": "N: Prussian blue ($\\text{Fe}_4[\\text{Fe(CN)}_6]_3$); S: Violet with nitroprusside; N+S together: Blood red ($[\\text{Fe(SCN)}]^{2+}$)",
+        "explanationEn": "Uses sodium fusion extract."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Kjeldahl's vs Dumas method for Nitrogen",
+        "backEn": "Kjeldahl fails for nitro ($-\\text{NO}_2$), azo ($-\\text{N}=\\text{N}-$), and ring N (pyridine)",
+        "explanationEn": "Dumas method works for ALL nitrogenous compounds."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Geometrical vs Optical Isomerism conditions",
+        "backEn": "Geometrical: restricted rotation + two different groups on each C; Optical: chiral center / no plane or center of symmetry",
+        "explanationEn": "Meso compounds are optically inactive due to internal compensation."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-hydrocarbons",
+    "chapterEn": "Hydrocarbons",
+    "chapterTe": "హైడ్రోకార్బన్లు",
+    "titleEn": "Hydrocarbons — Key Concepts & Traps",
+    "titleTe": "హైడ్రోకార్బన్లు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Hydrocarbons.",
+    "descriptionTe": "హైడ్రోకార్బన్లు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Wurtz Reaction & Kolbe's Electrolysis",
+        "backEn": "Wurtz ($2R\\text{X} + 2\\text{Na}$): best for symmetrical alkanes; Kolbe: $R\\text{COONa} \\to R-R + 2\\text{CO}_2$ at anode",
+        "explanationEn": "Methane cannot be prepared by Wurtz or Kolbe!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Markovnikov vs Anti-Markovnikov (Peroxide/Kharasch effect)",
+        "backEn": "Markovnikov: $\\text{H}^+$ adds to C with more H; Peroxide effect works ONLY with $\\text{HBr}$",
+        "explanationEn": "Peroxide effect fails with $\\text{HCl}$ and $\\text{HI}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Reductive Ozonolysis ($\\text{O}_3 / \\text{Zn}-\\text{H}_2\\text{O}$) shortcut",
+        "backEn": "Cleave $C=C$ double bond and put $=O$ on both carbons",
+        "explanationEn": "Oxidative ozonolysis ($\\text{H}_2\\text{O}_2$) converts aldehydes to carboxylic acids."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Acidic character of terminal alkynes",
+        "backEn": "$\\text{HC}\\equiv\\text{CH} > \\text{H}_2\\text{C}=\\text{CH}_2 > \\text{CH}_3-\\text{CH}_3$ ($50\\%\\; s > 33.3\\% > 25\\%$)",
+        "explanationEn": "Terminal alkynes react with $\\text{NaNH}_2$ and ammoniacal $\\text{AgNO}_3 / \\text{Cu}_2\\text{Cl}_2$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Ortho/Para vs Meta directing groups on Benzene",
+        "backEn": "o/p-directing (activating): $-\\text{OH}, -\\text{NH}_2, -\\text{OR}, -R$; Halogens: o/p-directing but DEACTIVATING; Meta: $-\\text{NO}_2, -\\text{CN}, -\\text{CHO}, -\\text{COOH}$",
+        "explanationEn": "Halogens control orientation by $+M$, reactivity by $-I$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Kucherov's Reaction (Hydration of Alkynes)",
+        "backEn": "$\\text{HC}\\equiv\\text{CH} + \\text{H}_2\\text{O} \\xrightarrow{\\text{Hg}^{2+}/\\text{H}^+} \\text{CH}_3\\text{CHO}$",
+        "explanationEn": "All other alkynes give ketones!"
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-solid-state",
+    "chapterEn": "Solid State",
+    "chapterTe": "ఘన స్థితి",
+    "titleEn": "Solid State — Key Concepts & Traps",
+    "titleTe": "ఘన స్థితి — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Solid State.",
+    "descriptionTe": "ఘన స్థితి కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Number of atoms ($Z$), Coordination No., Packing Efficiency",
+        "backEn": "SC: $Z=1, \\text{CN}=6, 52.4\\%$; BCC: $Z=2, \\text{CN}=8, 68\\%$; FCC: $Z=4, \\text{CN}=12, 74\\%$",
+        "explanationEn": "HCP also has $74\\%$ packing efficiency and $\\text{CN}=12$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Radius ($r$) and Edge length ($a$) relations",
+        "backEn": "SC: $a=2r$; BCC: $\\sqrt{3}a = 4r$; FCC: $\\sqrt{2}a = 4r$",
+        "explanationEn": "Density formula: $d = \\frac{Z \\cdot M}{N_A \\cdot a^3}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Tetrahedral vs Octahedral voids for $N$ close-packed spheres",
+        "backEn": "Octahedral voids $= N$; Tetrahedral voids $= 2N$",
+        "explanationEn": "Total voids $= 3N$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Schottky vs Frenkel Defect",
+        "backEn": "Schottky: equal cation/anion vacancies (density DECREASES, e.g., $\\text{NaCl, KCl}$); Frenkel: ion moves to interstitial site (density UNCHANGED, e.g., $\\text{ZnS, AgCl}$)",
+        "explanationEn": "$\\text{AgBr}$ shows BOTH Schottky and Frenkel defects!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "F-centers in Metal Excess Defect",
+        "backEn": "Anion vacancies occupied by unpaired electrons",
+        "explanationEn": "Gives yellow color to $\\text{NaCl}$ heated in $\\text{Na}$ vapor; makes it paramagnetic."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Bragg's Equation",
+        "backEn": "$n\\lambda = 2d\\sin\\theta$",
+        "explanationEn": "Used in X-ray diffraction of crystals."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-solutions",
+    "chapterEn": "Solutions",
+    "chapterTe": "ద్రావణాలు",
+    "titleEn": "Solutions — Key Concepts & Traps",
+    "titleTe": "ద్రావణాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Solutions.",
+    "descriptionTe": "ద్రావణాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Henry's Law for gas solubility",
+        "backEn": "$p = K_H x$",
+        "explanationEn": "Higher $K_H \\implies$ lower solubility; $K_H$ increases with temperature."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Raoult's Law & Ideal vs Non-ideal Solutions",
+        "backEn": "Ideal: $\\Delta H_{\\text{mix}}=0, \\Delta V_{\\text{mix}}=0$; Positive dev: min-boiling azeotrope; Negative dev: max-boiling azeotrope",
+        "explanationEn": "Ethanol+water shows positive deviation; $\\text{HNO}_3$+water shows negative."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Colligative Properties (with van't Hoff factor $i$)",
+        "backEn": "$\\frac{\\Delta P}{P^\\circ} = i x_2$; $\\Delta T_b = i K_b m$; $\\Delta T_f = i K_f m$; $\\Pi = i C R T$",
+        "explanationEn": "For complete dissociation: $i = n$ (e.g., $\\text{K}_4[\\text{Fe(CN)}_6] \\to i=5$)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "van't Hoff factor $i$ for dissociation vs association",
+        "backEn": "Dissociation: $i = 1 + (n-1)\\alpha > 1$; Association: $i = 1 - \\left(1 - \\frac{1}{n}\\right)\\alpha < 1$",
+        "explanationEn": "Acetic acid in benzene dimerizes ($n=2 \\implies i \\approx 0.5$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Isotonic, Hypertonic, Hypotonic solutions",
+        "backEn": "Isotonic: same osmotic pressure $\\Pi_1 = \\Pi_2$ ($i_1 C_1 = i_2 C_2$)",
+        "explanationEn": "Osmotic pressure is best for determining molar mass of polymers/proteins."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Cryoscopic & Ebullioscopic constants for Water",
+        "backEn": "$K_f = 1.86\\text{ K kg mol}^{-1}$; $K_b = 0.52\\text{ K kg mol}^{-1}$",
+        "explanationEn": "Depends only on solvent nature."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-electrochemistry-kinetics",
+    "chapterEn": "Electrochemistry and Chemical Kinetics",
+    "chapterTe": "విద్యుత్ రసాయన శాస్త్రం మరియు రసాయన గతిక శాస్త్రం",
+    "titleEn": "Electrochemistry and Chemical Kinetics — Key Concepts & Traps",
+    "titleTe": "విద్యుత్ రసాయన శాస్త్రం మరియు రసాయన గతిక శాస్త్రం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Electrochemistry and Chemical Kinetics.",
+    "descriptionTe": "విద్యుత్ రసాయన శాస్త్రం మరియు రసాయన గతిక శాస్త్రం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Nernst Equation at $298\\text{ K}$",
+        "backEn": "$E_{\\text{cell}} = E^\\circ_{\\text{cell}} - \\frac{0.0591}{n}\\log_{10} Q$",
+        "explanationEn": "At equilibrium ($E_{\\text{cell}}=0$): $E^\\circ_{\\text{cell}} = \\frac{0.0591}{n}\\log K_c$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Faraday's Laws & Kohlrausch's Law",
+        "backEn": "$W = \\frac{E \\cdot I \\cdot t}{96500}$; $\\Lambda_m^\\circ = \\nu_+ \\lambda_+^\\circ + \\nu_- \\lambda_-^\\circ$",
+        "explanationEn": "1 Faraday $= 96500\\text{ C/mol } e^-$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "First-Order Kinetics: $k$ and $t_{1/2}$",
+        "backEn": "$k = \\frac{2.303}{t}\\log\\frac{[A]_0}{[A]}$; $t_{1/2} = \\frac{0.693}{k}$ (independent of $[A]_0$!)",
+        "explanationEn": "Time for $99.9\\%$ completion $\\approx 10\\, t_{1/2}$; $99\\%$ $= 2 \\times t_{90\\%}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Zero-Order Kinetics: $k$ and $t_{1/2}$",
+        "backEn": "$[A] = [A]_0 - kt$; $t_{1/2} = \\frac{[A]_0}{2k}$",
+        "explanationEn": "Units of $k$ for $n$-th order: $(\\text{mol L}^{-1})^{1-n}\\text{s}^{-1}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Arrhenius Equation",
+        "backEn": "$k = A e^{-E_a/RT}$; $\\log\\frac{k_2}{k_1} = \\frac{E_a}{2.303 R}\\left(\\frac{1}{T_1} - \\frac{1}{T_2}\\right)$",
+        "explanationEn": "Catalyst lowers $E_a$ without changing $\\Delta H$ or $K_{\\text{eq}}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Electrolysis products in aqueous $\\text{NaCl}$",
+        "backEn": "Cathode: $\\text{H}_2$ gas (not Na!); Anode: $\\text{Cl}_2$ gas",
+        "explanationEn": "Due to overpotential of $\\text{O}_2$ at anode."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-surface-chemistry",
+    "chapterEn": "Surface Chemistry",
+    "chapterTe": "ఉపరితల రసాయన శాస్త్రం",
+    "titleEn": "Surface Chemistry — Key Concepts & Traps",
+    "titleTe": "ఉపరితల రసాయన శాస్త్రం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Surface Chemistry.",
+    "descriptionTe": "ఉపరితల రసాయన శాస్త్రం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Physisorption vs Chemisorption",
+        "backEn": "Physisorption: van der Waals, reversible, decreases with $T$; Chemisorption: chemical bonds, irreversible, increases then decreases with $T$",
+        "explanationEn": "Both are exothermic ($\\Delta H < 0, \\Delta S < 0$)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Freundlich Adsorption Isotherm",
+        "backEn": "$\\frac{x}{m} = k P^{1/n}$ ($n \\ge 1$, i.e., $0 \\le \\frac{1}{n} \\le 1$)",
+        "explanationEn": "Plot of $\\log(x/m)$ vs $\\log P$ is a straight line with slope $1/n$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Hardy-Schulze Rule for Coagulation",
+        "backEn": "Higher valency of opposite-charge ion $\\implies$ greater coagulating power",
+        "explanationEn": "For negative sol ($\\text{As}_2\\text{S}_3$): $\\text{Al}^{3+} > \\text{Ba}^{2+} > \\text{Na}^+$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Positive vs Negative Sols examples",
+        "backEn": "Positive: $\\text{Fe(OH)}_3, \\text{Al(OH)}_3$, Haemoglobin; Negative: $\\text{As}_2\\text{S}_3$, Gold/Silver sol, Starch, Clay",
+        "explanationEn": "Protective power of lyophilic colloids is measured by Gold Number (smaller $=$ better)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Tyndall Effect & Brownian Motion",
+        "backEn": "Tyndall: scattering of light by colloidal particles; Brownian: zig-zag motion preventing settling",
+        "explanationEn": "Observed clearly in lyophobic sols."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Shape-selective catalyst ZSM-5",
+        "backEn": "Converts alcohols directly into gasoline (petrol)",
+        "explanationEn": "Zeolites are microporous aluminosilicates."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-metallurgy",
+    "chapterEn": "General Principles of Metallurgy",
+    "chapterTe": "లోహశాస్త్ర సాధారణ సూత్రాలు",
+    "titleEn": "General Principles of Metallurgy — Key Concepts & Traps",
+    "titleTe": "లోహశాస్త్ర సాధారణ సూత్రాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for General Principles of Metallurgy.",
+    "descriptionTe": "లోహశాస్త్ర సాధారణ సూత్రాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Froth Floatation Process",
+        "backEn": "Used for sulphide ores (pine oil as collector, xanthate, $\\text{NaCN}$ as depressant)",
+        "explanationEn": "$\\text{NaCN}$ selectively prevents $\\text{ZnS}$ from coming to froth while allowing $\\text{PbS}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Calcination vs Roasting",
+        "backEn": "Calcination: heating carbonates/hydroxides in absence of air; Roasting: heating sulphides in excess air",
+        "explanationEn": "Both convert ore to oxide."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Ellingham Diagram ($\\Delta G^\\circ$ vs $T$)",
+        "backEn": "Lower line metal can reduce upper line metal oxide",
+        "explanationEn": "C to CO slope is negative (better reducing agent at high $T$)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Hall-Heroult Process (Aluminium extraction)",
+        "backEn": "Electrolyse $\\text{Al}_2\\text{O}_3$ dissolved in cryolite ($\\text{Na}_3\\text{AlF}_6$) + $\\text{CaF}_2$",
+        "explanationEn": "Cryolite lowers melting point and increases conductivity."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Mond Process vs van Arkel Method",
+        "backEn": "Mond (Ni): $\\text{Ni} + 4\\text{CO} \\to \\text{Ni(CO)}_4$; van Arkel (Zr, Ti): iodide formation & decomposition",
+        "explanationEn": "Both are vapour phase refining methods."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Zone Refining",
+        "backEn": "Used for ultra-pure semiconductors (Si, Ge, Ga, B, In)",
+        "explanationEn": "Based on higher solubility of impurities in melt than solid."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-p-block",
+    "chapterEn": "p-Block Elements",
+    "chapterTe": "p-బ్లాక్ మూలకాలు",
+    "titleEn": "p-Block Elements — Key Concepts & Traps",
+    "titleTe": "p-బ్లాక్ మూలకాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for p-Block Elements.",
+    "descriptionTe": "p-బ్లాక్ మూలకాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Haber's Process & Ostwald's Process catalysts",
+        "backEn": "Haber ($\\text{NH}_3$): Fe + Mo/$\text{K}_2\\text{O}/\\text{Al}_2\\text{O}_3$; Ostwald ($\\text{HNO}_3$): Pt/Rh gauze",
+        "explanationEn": "Contact process ($\\text{H}_2\\text{SO}_4$): $\\text{V}_2\\text{O}_5$ catalyst."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Basicity of Phosphorus oxoacids",
+        "backEn": "$\\text{H}_3\\text{PO}_2$: 1 ($\\text{monobasic}$); $\\text{H}_3\\text{PO}_3$: 2 ($\\text{dibasic}$); $\\text{H}_3\\text{PO}_4$: 3 ($\\text{tribasic}$)",
+        "explanationEn": "Only H attached to O ($-\\text{OH}$) is acidic; P-H bonds give reducing nature!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Hydrides of Group 15 & 16 boiling point & reducing character",
+        "backEn": "BP: $\\text{NH}_3 > \\text{SbH}_3 > \\text{AsH}_3 > \\text{PH}_3$; $\\text{H}_2\\text{O} > \\text{H}_2\\text{Te} > \\text{H}_2\\text{Se} > \\text{H}_2\\text{S}$",
+        "explanationEn": "Reducing power increases down the group ($\\text{BiH}_3$ strongest)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Halogen Acidic strength & Oxidizing power",
+        "backEn": "Acidic: $\\text{HI} > \\text{HBr} > \\text{HCl} > \\text{HF}$; Oxidizing: $\\text{F}_2 > \\text{Cl}_2 > \\text{Br}_2 > \\text{I}_2$",
+        "explanationEn": "Oxoacids of Cl acidic strength: $\\text{HClO}_4 > \\text{HClO}_3 > \\text{HClO}_2 > \\text{HClO}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Structures of Xenon fluorides (VSEPR)",
+        "backEn": "$\\text{XeF}_2$: linear ($sp^3d$); $\\text{XeF}_4$: square planar ($sp^3d^2$); $\\text{XeF}_6$: distorted octahedral ($sp^3d^3$)",
+        "explanationEn": "$\\text{XeO}_3$: pyramidal; $\\text{XeOF}_4$: square pyramidal."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Brown Ring Test for Nitrate ($\\text{NO}_3^-$)",
+        "backEn": "Complex formed is $[\\text{Fe(H}_2\\text{O)}_5\\text{NO}]^{2+}$",
+        "explanationEn": "Fe is in $+1$ oxidation state!"
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-d-f-block",
+    "chapterEn": "d and f Block Elements and Coordination Compounds",
+    "chapterTe": "d మరియు f బ్లాక్ మూలకాలు మరియు సమన్వయ సమ్మేళనాలు",
+    "titleEn": "d and f Block Elements and Coordination Compounds — Key Concepts & Traps",
+    "titleTe": "d మరియు f బ్లాక్ మూలకాలు మరియు సమన్వయ సమ్మేళనాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for d and f Block Elements and Coordination Compounds.",
+    "descriptionTe": "d మరియు f బ్లాక్ మూలకాలు మరియు సమన్వయ సమ్మేళనాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Spin-only magnetic moment $\\mu$",
+        "backEn": "$\\mu = \\sqrt{n(n+2)}\\text{ BM}$ ($n =$ unpaired electrons)",
+        "explanationEn": "$n=1 \\to 1.73$, $n=2 \\to 2.83$, $n=3 \\to 3.87$, $n=4 \\to 4.90$, $n=5 \\to 5.92\\text{ BM}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Lanthanoid Contraction & consequences",
+        "backEn": "Poor shielding of $4f$ electrons $\\implies$ $4d$ & $5d$ series have nearly identical radii (Zr/Hf, Nb/Ta)",
+        "explanationEn": "Basicity of lanthanoid hydroxides decreases from $\\text{La(OH)}_3$ to $\\text{Lu(OH)}_3$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Spectrochemical Series (weak to strong field ligands)",
+        "backEn": "$\\text{I}^- < \\text{Br}^- < \\text{Cl}^- < \\text{F}^- < \\text{OH}^- < \\text{H}_2\\text{O} < \\text{NH}_3 < \\text{en} < \\text{CN}^- < \\text{CO}$",
+        "explanationEn": "Strong field ligands cause pairing (low spin)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Crystal Field Splitting $\\Delta_o$ vs $\\Delta_t$",
+        "backEn": "$\\Delta_t = \\frac{4}{9}\\Delta_o$",
+        "explanationEn": "Tetrahedral complexes are almost always high-spin."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Coordination geometries of $d^8$ & $d^{10}$ complexes",
+        "backEn": "$[\\text{Ni(CN)}_4]^{2-}$: $dsp^2$ square planar (diamagnetic); $[\\text{NiCl}_4]^{2-}$: $sp^3$ tetrahedral (paramagnetic)",
+        "explanationEn": "$[\\text{Ni(CO)}_4]$: $sp^3$ tetrahedral, diamagnetic."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Isomerism in Coordination Compounds",
+        "backEn": "Linkage (ambidentate $\\text{NO}_2^-, \\text{SCN}^-$), Ionisation, Geometrical ($[MA_2B_2]$), Optical ($[M(\\text{en})_3]^{n+}$)",
+        "explanationEn": "$[\\text{Pt(NH}_3)_2\\text{Cl}_2]$ cis-isomer is Cisplatin (anticancer)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-polymers",
+    "chapterEn": "Polymers",
+    "chapterTe": "పాలిమర్లు",
+    "titleEn": "Polymers — Key Concepts & Traps",
+    "titleTe": "పాలిమర్లు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Polymers.",
+    "descriptionTe": "పాలిమర్లు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Nylon-6,6 vs Nylon-6 monomers",
+        "backEn": "Nylon-6,6: Hexamethylenediamine + Adipic acid; Nylon-6: Caprolactam",
+        "explanationEn": "Both are condensation polyamides."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Terylene (Dacron) & Glyptal monomers",
+        "backEn": "Terylene: Ethylene glycol + Terephthalic acid; Glyptal: Ethylene glycol + Phthalic acid",
+        "explanationEn": "Both are polyesters."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Bakelite & Melamine monomers",
+        "backEn": "Bakelite: Phenol + Formaldehyde (cross-linked); Melamine: Melamine + Formaldehyde",
+        "explanationEn": "Novolac is the linear polymer formed first in Bakelite."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Buna-S vs Buna-N vs Neoprene",
+        "backEn": "Buna-S: 1,3-Butadiene + Styrene; Buna-N: 1,3-Butadiene + Acrylonitrile; Neoprene: Chloroprene",
+        "explanationEn": "Natural rubber is cis-1,4-polyisoprene; vulcanization uses S ($\\sim 5\\%$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Biodegradable polymers",
+        "backEn": "PHBV (3-hydroxybutyrate + 3-hydroxyvalerate) and Nylon-2-nylon-6",
+        "explanationEn": "Nylon-2-nylon-6 uses Glycine + Aminocaproic acid."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Ziegler-Natta catalyst",
+        "backEn": "$\\text{TiCl}_4 + (\\text{C}_2\\text{H}_5)_3\\text{Al}$",
+        "explanationEn": "Used to make High Density Polythene (HDPE)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-biomolecules",
+    "chapterEn": "Biomolecules",
+    "chapterTe": "జీవాణువులు",
+    "titleEn": "Biomolecules — Key Concepts & Traps",
+    "titleTe": "జీవాణువులు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Biomolecules.",
+    "descriptionTe": "జీవాణువులు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Reducing vs Non-reducing Sugars",
+        "backEn": "All monosaccharides + Maltose + Lactose are reducing; Sucrose is NON-REDUCING",
+        "explanationEn": "Sucrose has $\\alpha$-D-glucose ($C1$) linked to $\\beta$-D-fructose ($C2$)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Glucose reactions proving structure",
+        "backEn": "$\\text{HI}$: n-hexane (straight chain); $\\text{Br}_2/\\text{H}_2\\text{O}$: gluconic acid (aldehyde); $\\text{Ac}_2\\text{O}$: pentaacetate (5 OH)",
+        "explanationEn": "Mutarotation: $\\alpha$-D-glucose ($+111^\\circ$) $\\rightleftharpoons$ equilibrium ($+52.5^\\circ$) $\\rightleftharpoons$ $\\beta$-D-glucose ($+19.2^\\circ$)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Essential Amino Acids & Zwitterion",
+        "backEn": "Essential: PVT TIM HALL (Phe, Val, Thr, Trp, Ile, Met, His, Arg, Leu, Lys)",
+        "explanationEn": "Only Glycine is optically INACTIVE among the 20 standard amino acids."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Denaturation of Proteins",
+        "backEn": "Disrupts $2^\\circ, 3^\\circ, 4^\\circ$ structures, leaving $1^\\circ$ (peptide sequence) intact",
+        "explanationEn": "Example: boiling egg white, curdling of milk."
+      },
+      {
+        "id": "c5",
+        "frontEn": "DNA vs RNA bases and sugar",
+        "backEn": "DNA: Deoxyribose, A-T, G-C; RNA: Ribose, A-U, G-C",
+        "explanationEn": "Chargaff's rule: $A = T$ and $G = C$ in double-stranded DNA."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Water-soluble vs Fat-soluble Vitamins",
+        "backEn": "Water-soluble: B-complex, C; Fat-soluble: A, D, E, K",
+        "explanationEn": "Deficiency: B1 (Beriberi), C (Scurvy), D (Rickets), K (delayed clotting)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-everyday-life",
+    "chapterEn": "Chemistry in Everyday Life",
+    "chapterTe": "నిత్యజీవితంలో రసాయన శాస్త్రం",
+    "titleEn": "Chemistry in Everyday Life — Key Concepts & Traps",
+    "titleTe": "నిత్యజీవితంలో రసాయన శాస్త్రం — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Chemistry in Everyday Life.",
+    "descriptionTe": "నిత్యజీవితంలో రసాయన శాస్త్రం కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Antacids & Antihistamines",
+        "backEn": "Antacids: $\\text{NaHCO}_3$, $\\text{Al(OH)}_3$, Ranitidine (Zantac), Cimetidine; Antihistamines: Brompheniramine, Terfenadine",
+        "explanationEn": "Ranitidine/Cimetidine prevent histamine interaction with stomach wall receptors."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Analgesics: Non-narcotic vs Narcotic",
+        "backEn": "Non-narcotic: Aspirin, Paracetamol; Narcotic: Morphine, Heroin, Codeine",
+        "explanationEn": "Aspirin also prevents platelet coagulation (heart attack prevention)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Bactericidal vs Bacteriostatic Antibiotics",
+        "backEn": "Bactericidal: Penicillin, Aminoglycosides, Ofloxacin; Bacteriostatic: Erythromycin, Tetracycline, Chloramphenicol",
+        "explanationEn": "Chloramphenicol is broad-spectrum."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Antiseptics vs Disinfectants",
+        "backEn": "Antiseptics (living tissues): Dettol (chloroxylenol + terpineol), Bithionol, $0.2\\%$ phenol; Disinfectants (non-living): $1\\%$ phenol, $\\text{Cl}_2$",
+        "explanationEn": "Concentration changes phenol from antiseptic ($0.2\\%$) to disinfectant ($1\\%$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Artificial Sweeteners relative sweetness",
+        "backEn": "Saccharin ($550\\times$), Aspartame ($100\\times$, unstable on cooking), Sucralose ($600\\times$), Alitame ($2000\\times$)",
+        "explanationEn": "Aspartame is methyl ester of Asp-Phe dipeptide (avoid in PKU)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Soaps vs Synthetic Detergents",
+        "backEn": "Soaps fail in hard water (form Ca/Mg scum); Detergents work in hard water",
+        "explanationEn": "Cationic detergent: Cetyltrimethylammonium bromide (hair conditioners)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-haloalkanes-haloarenes",
+    "chapterEn": "Haloalkanes and Haloarenes",
+    "chapterTe": "హాలోఆల్కేన్లు మరియు హాలోఅరీన్లు",
+    "titleEn": "Haloalkanes and Haloarenes — Key Concepts & Traps",
+    "titleTe": "హాలోఆల్కేన్లు మరియు హాలోఅరీన్లు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Haloalkanes and Haloarenes.",
+    "descriptionTe": "హాలోఆల్కేన్లు మరియు హాలోఅరీన్లు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "$\\text{S}_\\text{N}1$ vs $\\text{S}_\\text{N}2$ reactivity & stereochemistry",
+        "backEn": "$\\text{S}_\\text{N}2$: $1^\\circ > 2^\\circ > 3^\\circ$, inversion (Walden), polar aprotic; $\\text{S}_\\text{N}1$: $3^\\circ > 2^\\circ > 1^\\circ$, racemisation, polar protic",
+        "explanationEn": "Leaving group order: $R\\text{-I} > R\\text{-Br} > R\\text{-Cl} > R\\text{-F}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Saytzeff (Zaitsev) vs Hofmann Elimination",
+        "backEn": "Alc. $\\text{KOH}$ gives more substituted alkene (Saytzeff); Bulky base ($t\\text{-BuO}^-$) gives less substituted (Hofmann)",
+        "explanationEn": "Rate of E2/E1: $3^\\circ > 2^\\circ > 1^\\circ$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Ambident nucleophiles: $\\text{KCN}$ vs $\\text{AgCN}$; $\\text{KNO}_2$ vs $\\text{AgNO}_2$",
+        "backEn": "$\\text{KCN} \\to R\\text{-CN}$ (cyanide); $\\text{AgCN} \\to R\\text{-NC}$ (isocyanide)",
+        "explanationEn": "$\\text{KNO}_2 \\to R\\text{-ONO}$ (nitrite); $\\text{AgNO}_2 \\to R\\text{-NO}_2$ (nitro)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Finkelstein & Swarts Reactions",
+        "backEn": "Finkelstein: $R\\text{-Cl/Br} + \\text{NaI} \\xrightarrow{\\text{acetone}} R\\text{-I}$; Swarts: $R\\text{-Br} + \\text{AgF} \\to R\\text{-F}$",
+        "explanationEn": "Key halogen-exchange methods."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Why Aryl & Vinyl halides are unreactive towards $\\text{S}_\\text{N}$",
+        "backEn": "Partial double bond character due to resonance, $sp^2$ C-X bond, instability of phenyl cation",
+        "explanationEn": "Electron-withdrawing $-\\text{NO}_2$ at o/p positions activates aryl halides to $\\text{S}_\\text{N}\\text{Ar}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Freons & DDT / Chloroform oxidation",
+        "backEn": "Freon-12 is $\\text{CCl}_2\\text{F}_2$; $\\text{CHCl}_3 + \\text{O}_2 \\xrightarrow{\\text{light}} \\text{COCl}_2$ (phosgene, toxic)",
+        "explanationEn": "$\\text{CHCl}_3$ is stored in dark bottles with $1\\%$ ethanol."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-alcohols-carbonyls",
+    "chapterEn": "Alcohols, Phenols, Ethers, Aldehydes, Ketones and Acids",
+    "chapterTe": "ఆల్కహాల్స్, ఫీనాల్స్, ఈథర్లు, ఆల్డిహైడ్లు, కీటోన్లు మరియు ఆమ్లాలు",
+    "titleEn": "Alcohols, Phenols, Ethers, Aldehydes, Ketones and Acids — Key Concepts & Traps",
+    "titleTe": "ఆల్కహాల్స్, ఫీనాల్స్, ఈథర్లు, ఆల్డిహైడ్లు, కీటోన్లు మరియు ఆమ్లాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Alcohols, Phenols, Ethers, Aldehydes, Ketones and Acids.",
+    "descriptionTe": "ఆల్కహాల్స్, ఫీనాల్స్, ఈథర్లు, ఆల్డిహైడ్లు, కీటోన్లు మరియు ఆమ్లాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Lucas Test ($\\text{conc. HCl + anhydrous ZnCl}_2$) for $1^\\circ, 2^\\circ, 3^\\circ$ alcohols",
+        "backEn": "$3^\\circ$: immediate turbidity; $2^\\circ$: 5 min; $1^\\circ$: no turbidity at room temp",
+        "explanationEn": "Based on carbocation stability ($\\text{S}_\\text{N}1$)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Reimer-Tiemann & Kolbe's Reaction of Phenol",
+        "backEn": "Reimer-Tiemann ($\\text{CHCl}_3/\\text{NaOH}$): Salicylaldehyde; Kolbe ($\\text{CO}_2/\\text{NaOH}$): Salicylic acid",
+        "explanationEn": "Phenol with $\\text{Br}_2/\\text{H}_2\\text{O}$ gives white ppt of 2,4,6-tribromophenol."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Williamson Ether Synthesis limitation",
+        "backEn": "Alkyl halide MUST be $1^\\circ$; $3^\\circ$ halide gives alkene by elimination",
+        "explanationEn": "Use $3^\\circ$ alkoxide + $1^\\circ$ halide to make tert-butyl alkyl ethers."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Aldol vs Cannizzaro Reaction",
+        "backEn": "Aldol: needs $\\alpha$-H ($\\to \\beta$-hydroxy aldehyde/ketone); Cannizzaro: NO $\\alpha$-H ($\\text{HCHO, PhCHO} \\to$ alcohol + acid salt)",
+        "explanationEn": "Cannizzaro is a disproportionation reaction."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Tollens', Fehling's, and Iodoform Tests",
+        "backEn": "Tollens: all aldehydes (silver mirror); Fehling: aliphatic aldehydes only (not PhCHO!); Iodoform: $\\text{CH}_3\\text{CO}-$ or $\\text{CH}_3\\text{CH(OH)}-$",
+        "explanationEn": "Yellow ppt of $\\text{CHI}_3$ in iodoform test."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Acidic strength of Carboxylic Acids & Phenols",
+        "backEn": "EWG ($-\\text{NO}_2, -\\text{F}$) INCREASES acidity; EDG ($-\\text{CH}_3, -\\text{OCH}_3$) DECREASES acidity",
+        "explanationEn": "Carboxylic acids are stronger than phenols (react with $\\text{NaHCO}_3$ to give $\\text{CO}_2$)."
+      }
+    ]
+  },
+  {
+    "subject": "CHEMISTRY",
+    "chapterId": "chem-nitrogen-compounds",
+    "chapterEn": "Organic Compounds Containing Nitrogen",
+    "chapterTe": "నైట్రోజన్ గల కర్బన సమ్మేళనాలు",
+    "titleEn": "Organic Compounds Containing Nitrogen — Key Concepts & Traps",
+    "titleTe": "నైట్రోజన్ గల కర్బన సమ్మేళనాలు — ముఖ్య అంశాలు",
+    "descriptionEn": "High-yield EAPCET reactions, trends, and exam traps for Organic Compounds Containing Nitrogen.",
+    "descriptionTe": "నైట్రోజన్ గల కర్బన సమ్మేళనాలు కోసం EAPCET ముఖ్య ప్రతిచర్యలు మరియు నియమాలు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Basicity order of Methyl & Ethyl Amines in aqueous phase",
+        "backEn": "Methyl: $2^\\circ > 1^\\circ > 3^\\circ > \\text{NH}_3$; Ethyl: $2^\\circ > 3^\\circ > 1^\\circ > \\text{NH}_3$",
+        "explanationEn": "In gas phase, basicity is strictly $3^\\circ > 2^\\circ > 1^\\circ > \\text{NH}_3$!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Gabriel Phthalimide Synthesis",
+        "backEn": "Prepares ONLY $1^\\circ$ aliphatic amines (cannot make aniline!)",
+        "explanationEn": "Because aryl halides do not undergo $\\text{S}_\\text{N}2$ with phthalimide anion."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Hoffmann Bromamide Degradation",
+        "backEn": "$R\\text{CONH}_2 + \\text{Br}_2 + 4\\text{NaOH} \\to R\\text{NH}_2$ (1 carbon LESS than amide)",
+        "explanationEn": "Key step-down reaction in organic conversions."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Carbylamine Test (Isocyanide Test)",
+        "backEn": "Only $1^\\circ$ amines (aliphatic & aromatic) react with $\\text{CHCl}_3 + \\text{KOH}$ to give foul-smelling $R\\text{NC}$",
+        "explanationEn": "$2^\\circ$ and $3^\\circ$ amines give negative test."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Hinsberg's Reagent ($\\text{C}_6\\text{H}_5\\text{SO}_2\\text{Cl}$) to distinguish $1^\\circ, 2^\\circ, 3^\\circ$ amines",
+        "backEn": "$1^\\circ$: soluble in KOH; $2^\\circ$: insoluble in KOH; $3^\\circ$: no reaction",
+        "explanationEn": "Cleanest lab distinction test for amines."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Diazonium Salt ($\\text{ArN}_2^+\\text{Cl}^-$) key reactions",
+        "backEn": "$\\text{CuCl/HCl}$ (Sandmeyer) $\\to \\text{ArCl}$; $\\text{KI} \\to \\text{ArI}$; $\\text{H}_3\\text{PO}_2 \\to \\text{ArH}$; $\\text{HBF}_4/\\Delta \\to \\text{ArF}$",
+        "explanationEn": "Coupling with phenol (pH 9-10) gives orange dye; with aniline (pH 4-5) gives yellow dye."
+      }
+    ]
+  }
+]

@@ -1,0 +1,1442 @@
+[
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-physical-world",
+    "chapterEn": "Physical World",
+    "chapterTe": "భౌతిక ప్రపంచం",
+    "titleEn": "Physical World — Key Formulas & Traps",
+    "titleTe": "భౌతిక ప్రపంచం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Physical World.",
+    "descriptionTe": "భౌతిక ప్రపంచం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Four fundamental forces in decreasing order of relative strength",
+        "backEn": "Strong Nuclear $> $ Electromagnetic $> $ Weak Nuclear $> $ Gravitational",
+        "explanationEn": "Ratio is roughly $1 : 10^{-2} : 10^{-13} : 10^{-39}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Range of Strong Nuclear and Weak Nuclear forces",
+        "backEn": "Strong: $\\sim 10^{-15}\\text{ m}$; Weak: $\\sim 10^{-16}\\text{ m}$",
+        "explanationEn": "Gravitational and Electromagnetic forces have infinite range."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Mediating particle for Strong Nuclear vs Weak Nuclear force",
+        "backEn": "Strong: Gluons / $\\pi$-mesons; Weak: $W^\\pm, Z^0$ bosons",
+        "explanationEn": "Electromagnetic is mediated by photons."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Conservation laws in isolated systems",
+        "backEn": "Energy, Linear Momentum, Angular Momentum, Charge",
+        "explanationEn": "Mass-energy equivalence $E = mc^2$ unifies mass and energy conservation."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Physics behind Optical Fibres and SONAR",
+        "backEn": "Optical Fibres: Total Internal Reflection; SONAR: Reflection of ultrasonic waves",
+        "explanationEn": "Rocket propulsion is based on Newton's Third Law / Conservation of Momentum."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Charge-to-mass ratio ($e/m$) discovery",
+        "backEn": "J.J. Thomson ($1.76 \\times 10^{11}\\text{ C/kg}$)",
+        "explanationEn": "Millikan's oil drop experiment measured the elementary charge $e$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-units-measurements",
+    "chapterEn": "Units and Measurements",
+    "chapterTe": "ప్రమాణాలు మరియు కొలతలు",
+    "titleEn": "Units and Measurements — Key Formulas & Traps",
+    "titleTe": "ప్రమాణాలు మరియు కొలతలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Units and Measurements.",
+    "descriptionTe": "ప్రమాణాలు మరియు కొలతలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Dimensional formula of Gravitational Constant $G$",
+        "backEn": "$[M^{-1}L^3T^{-2}]$",
+        "explanationEn": "From $F = G\\frac{m_1 m_2}{r^2}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Dimensional formula of Planck's constant $h$ & Angular Momentum $L$",
+        "backEn": "Both have $[M^1L^2T^{-1}]$",
+        "explanationEn": "Frequently paired in EAPCET dimensional matching questions!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Dimensional formula of Coefficient of Viscosity $\\eta$",
+        "backEn": "$[M^1L^{-1}T^{-1}]$",
+        "explanationEn": "From $F = 6\\pi\\eta r v$ or $\\tau = \\eta \\frac{dv}{dy}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Percentage error in $Z = A^a B^b / C^c$",
+        "backEn": "$\\frac{\\Delta Z}{Z}\\% = a\\frac{\\Delta A}{A}\\% + b\\frac{\\Delta B}{B}\\% + c\\frac{\\Delta C}{C}\\%$",
+        "explanationEn": "Errors ALWAYS add, even for quantities in the denominator!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Least count of Vernier Calipers vs Screw Gauge",
+        "backEn": "Vernier: $1\\text{ MSD} - 1\\text{ VSD}$; Screw Gauge: $\\frac{\\text{Pitch}}{\\text{No. of circular scale divisions}}$",
+        "explanationEn": "Typical values: Vernier $0.01\\text{ cm}$; Screw Gauge $0.001\\text{ cm}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Dimensional formula of Permittivity $\\varepsilon_0$ and Permeability $\\mu_0$",
+        "backEn": "$\\varepsilon_0: [M^{-1}L^{-3}T^4A^2]$; $\\mu_0: [M^1L^1T^{-2}A^{-2}]$",
+        "explanationEn": "Notice $\\frac{1}{\\sqrt{\\mu_0 \\varepsilon_0}} = c$ has dimensions $[LT^{-1}]$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-motion-straight-line",
+    "chapterEn": "Motion in a Straight Line",
+    "chapterTe": "సరళరేఖా గమనం",
+    "titleEn": "Motion in a Straight Line — Key Formulas & Traps",
+    "titleTe": "సరళరేఖా గమనం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Motion in a Straight Line.",
+    "descriptionTe": "సరళరేఖా గమనం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Displacement in $n$-th second ($u, a$ constant)",
+        "backEn": "$S_n = u + \\frac{a}{2}(2n - 1)$",
+        "explanationEn": "Ratio of distances in consecutive equal intervals from rest: $1:3:5:7\\dots$"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Stopping distance $S$ for initial speed $v$ and deceleration $a$",
+        "backEn": "$S = \\frac{v^2}{2a}$",
+        "explanationEn": "Doubling speed quadruples stopping distance ($S \\propto v^2$)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Average speed for equal distances at $v_1$ and $v_2$",
+        "backEn": "$v_{\\text{avg}} = \\frac{2v_1 v_2}{v_1 + v_2}$ (harmonic mean)",
+        "explanationEn": "For equal time intervals: $v_{\\text{avg}} = \\frac{v_1 + v_2}{2}$ (arithmetic mean)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Slope and Area of Velocity-Time ($v$-$t$) graph",
+        "backEn": "Slope $=$ Acceleration; Area $=$ Displacement",
+        "explanationEn": "Area under $a$-$t$ graph gives change in velocity $\\Delta v$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Motion under gravity: body thrown up with $u$",
+        "backEn": "Max height $H = \\frac{u^2}{2g}$; Time of flight $T = \\frac{2u}{g}$",
+        "explanationEn": "Speed at any height is the same going up and coming down."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Relative velocity of $A$ with respect to $B$",
+        "backEn": "$\\vec{v}_{AB} = \\vec{v}_A - \\vec{v}_B$",
+        "explanationEn": "Same sign subtracts; opposite directions add magnitudes."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-motion-plane",
+    "chapterEn": "Motion in a Plane",
+    "chapterTe": "సమతలంలో గమనం",
+    "titleEn": "Motion in a Plane — Key Formulas & Traps",
+    "titleTe": "సమతలంలో గమనం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Motion in a Plane.",
+    "descriptionTe": "సమతలంలో గమనం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Projectile: Time of flight $T$, Max Height $H$, Range $R$",
+        "backEn": "$T = \\frac{2u\\sin\\theta}{g}$, $H = \\frac{u^2\\sin^2\\theta}{2g}$, $R = \\frac{u^2\\sin 2\\theta}{g}$",
+        "explanationEn": "Maximum range occurs at $\\theta = 45^\\circ$: $R_{\\max} = \\frac{u^2}{g}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Complementary angles $\\theta$ and $(90^\\circ - \\theta)$ for projectile",
+        "backEn": "Give the SAME horizontal range $R$",
+        "explanationEn": "And $H_1 H_2 = \\frac{R^2}{16}$, $R = 4\\sqrt{H_1 H_2}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Relation between $R$ and $H$ for a projectile",
+        "backEn": "$R\\tan\\theta = 4H$",
+        "explanationEn": "At $\\theta = 45^\\circ$, $R = 4H$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Equation of trajectory of a projectile",
+        "backEn": "$y = x\\tan\\theta - \\frac{gx^2}{2u^2\\cos^2\\theta} = x\\tan\\theta\\left(1 - \\frac{x}{R}\\right)$",
+        "explanationEn": "Path is a parabola."
+      },
+      {
+        "id": "c5",
+        "frontEn": "River-boat: shortest time vs shortest path across river of width $d$",
+        "backEn": "Shortest time $t = \\frac{d}{v_b}$ (swim $\\perp$ river); Shortest path needs $v_b > v_r$ at $\\sin\\theta = \\frac{v_r}{v_b}$",
+        "explanationEn": "For shortest path, net velocity is $\\sqrt{v_b^2 - v_r^2}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Centripetal acceleration in uniform circular motion",
+        "backEn": "$a_c = \\frac{v^2}{r} = \\omega^2 r$",
+        "explanationEn": "Net acceleration in non-uniform circular motion: $a = \\sqrt{a_c^2 + a_t^2}$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-laws-of-motion",
+    "chapterEn": "Laws of Motion",
+    "chapterTe": "గమన నియమాలు",
+    "titleEn": "Laws of Motion — Key Formulas & Traps",
+    "titleTe": "గమన నియమాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Laws of Motion.",
+    "descriptionTe": "గమన నియమాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Impulse-Momentum Theorem",
+        "backEn": "$\\vec{J} = \\int \\vec{F}\\,dt = \\Delta\\vec{p} = m(\\vec{v} - \\vec{u})$",
+        "explanationEn": "Area under $F$-$t$ graph equals impulse."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Atwood machine (masses $m_1 > m_2$ over smooth pulley)",
+        "backEn": "$a = \\frac{m_1 - m_2}{m_1 + m_2}g$; Tension $T = \\frac{2m_1 m_2}{m_1 + m_2}g$",
+        "explanationEn": "Force on pulley is $2T$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Maximum static friction & angle of repose $\\theta_r$",
+        "backEn": "$f_{\\max} = \\mu_s N$; $\\mu_s = \\tan\\theta_r$",
+        "explanationEn": "Kinetic friction $f_k = \\mu_k N$ with $\\mu_k < \\mu_s$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Maximum safe speed on a banked road (angle $\\theta$, friction $\\mu$)",
+        "backEn": "$v_{\\max} = \\sqrt{rg\\frac{\\mu + \\tan\\theta}{1 - \\mu\\tan\\theta}}$",
+        "explanationEn": "On a flat road ($\\theta=0$): $v_{\\max} = \\sqrt{\\mu r g}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Minimum force to move a block of mass $m$ on rough horizontal surface",
+        "backEn": "$F_{\\min} = \\frac{\\mu mg}{\\sqrt{1 + \\mu^2}}$ at angle $\\theta = \\tan^{-1}\\mu$",
+        "explanationEn": "Pulling at angle $\\theta$ reduces normal reaction $N$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Pseudo force in non-inertial frame with acceleration $\\vec{a}_0$",
+        "backEn": "$\\vec{F}_{\\text{pseudo}} = -m\\vec{a}_0$",
+        "explanationEn": "Applied opposite to the frame's acceleration."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-work-energy-power",
+    "chapterEn": "Work, Energy and Power",
+    "chapterTe": "పని, శక్తి మరియు సామర్థ్యం",
+    "titleEn": "Work, Energy and Power — Key Formulas & Traps",
+    "titleTe": "పని, శక్తి మరియు సామర్థ్యం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Work, Energy and Power.",
+    "descriptionTe": "పని, శక్తి మరియు సామర్థ్యం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Work-Energy Theorem",
+        "backEn": "$W_{\\text{all forces}} = \\Delta K = \\frac{1}{2}mv^2 - \\frac{1}{2}mu^2$",
+        "explanationEn": "Valid for conservative and non-conservative forces alike."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Potential energy of a spring stretched by $x$",
+        "backEn": "$U = \\frac{1}{2}kx^2 = \\frac{F^2}{2k}$",
+        "explanationEn": "Work to stretch from $x_1$ to $x_2$ is $\\frac{1}{2}k(x_2^2 - x_1^2)$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Vertical circular motion: minimum speeds at bottom and top",
+        "backEn": "Bottom: $\\sqrt{5gR}$; Top: $\\sqrt{gR}$; Mid-height: $\\sqrt{3gR}$",
+        "explanationEn": "Tension difference $T_{\\text{bottom}} - T_{\\text{top}} = 6mg$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Relation between Kinetic Energy $K$ and Momentum $p$",
+        "backEn": "$K = \\frac{p^2}{2m} \\implies p = \\sqrt{2mK}$",
+        "explanationEn": "If $p$ increases by $100\\%$, $K$ increases by $300\\%$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "1D Elastic Collision velocities ($m_1, m_2$)",
+        "backEn": "$v_1 = \\frac{m_1-m_2}{m_1+m_2}u_1 + \\frac{2m_2}{m_1+m_2}u_2$",
+        "explanationEn": "Equal masses ($m_1=m_2$) simply exchange velocities!"
+      },
+      {
+        "id": "c6",
+        "frontEn": "Coefficient of restitution $e$ and height after $n$ bounces",
+        "backEn": "$e = \\frac{v_2 - v_1}{u_1 - u_2}$; $h_n = e^{2n} h_0$",
+        "explanationEn": "Total distance travelled before stopping $= h_0\\left(\\frac{1+e^2}{1-e^2}\\right)$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-rotational-motion",
+    "chapterEn": "Systems of Particles and Rotational Motion",
+    "chapterTe": "కణాల వ్యవస్థలు మరియు భ్రమణ గమనం",
+    "titleEn": "Systems of Particles and Rotational Motion — Key Formulas & Traps",
+    "titleTe": "కణాల వ్యవస్థలు మరియు భ్రమణ గమనం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Systems of Particles and Rotational Motion.",
+    "descriptionTe": "కణాల వ్యవస్థలు మరియు భ్రమణ గమనం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Moment of Inertia of common bodies about central axis",
+        "backEn": "Ring: $MR^2$; Disc: $\\frac{1}{2}MR^2$; Solid Sphere: $\\frac{2}{5}MR^2$; Hollow Sphere: $\\frac{2}{3}MR^2$",
+        "explanationEn": "Rod about center: $\\frac{1}{12}ML^2$; about end: $\\frac{1}{3}ML^2$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Parallel and Perpendicular Axis Theorems",
+        "backEn": "Parallel: $I = I_{\\text{cm}} + Md^2$; Perpendicular (lamina): $I_z = I_x + I_y$",
+        "explanationEn": "Perpendicular axis theorem applies ONLY to planar bodies."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Rolling without slipping on incline of angle $\\theta$",
+        "backEn": "$a = \\frac{g\\sin\\theta}{1 + \\frac{k^2}{R^2}}$",
+        "explanationEn": "Solid sphere ($k^2/R^2=2/5$) reaches bottom fastest among sphere, disc, ring!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Total kinetic energy of a rolling body",
+        "backEn": "$K_{\\text{total}} = \\frac{1}{2}Mv^2\\left(1 + \\frac{k^2}{R^2}\\right)$",
+        "explanationEn": "Translational + Rotational ($\\frac{1}{2}I\\omega^2$) with $v = \\omega R$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Conservation of Angular Momentum",
+        "backEn": "$L = I\\omega = \\text{constant}$ when $\\tau_{\\text{ext}} = 0$",
+        "explanationEn": "Used for skater spinning, earth shrinking, disc dropping on disc."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Torque and Rotational Power",
+        "backEn": "$\\vec{\\tau} = \\vec{r}\\times\\vec{F} = I\\vec{\\alpha}$; $P = \\tau\\omega$",
+        "explanationEn": "Analogue of $F = ma$ and $P = Fv$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-oscillations",
+    "chapterEn": "Oscillations",
+    "chapterTe": "డోలనాలు",
+    "titleEn": "Oscillations — Key Formulas & Traps",
+    "titleTe": "డోలనాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Oscillations.",
+    "descriptionTe": "డోలనాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "SHM equation and velocity/acceleration",
+        "backEn": "$a = -\\omega^2 x$; $v = \\omega\\sqrt{A^2 - x^2}$",
+        "explanationEn": "Max speed $v_{\\max} = \\omega A$ at mean; max acc $a_{\\max} = \\omega^2 A$ at extremes."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Time period of Simple Pendulum & Second's Pendulum",
+        "backEn": "$T = 2\\pi\\sqrt{\\frac{L}{g}}$; Second's pendulum: $T = 2\\text{ s}$ ($L \\approx 1\\text{ m}$)",
+        "explanationEn": "In lift accelerating up by $a$, replace $g$ with $g+a$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Spring-mass system: series vs parallel $k_{\\text{eq}}$",
+        "backEn": "Series: $\\frac{1}{k_{\\text{eq}}} = \\frac{1}{k_1}+\\frac{1}{k_2}$; Parallel: $k_{\\text{eq}} = k_1 + k_2$",
+        "explanationEn": "Cutting a spring of $k$ into $n$ equal parts gives each part $k' = nk$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Kinetic and Potential energy in SHM",
+        "backEn": "$K = \\frac{1}{2}m\\omega^2(A^2-x^2)$, $U = \\frac{1}{2}m\\omega^2 x^2$",
+        "explanationEn": "$K = U$ at $x = \\pm \\frac{A}{\\sqrt{2}}$; Total $E = \\frac{1}{2}m\\omega^2 A^2$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Frequency of KE/PE oscillation vs SHM frequency",
+        "backEn": "$f_{\\text{KE}} = f_{\\text{PE}} = 2f_{\\text{SHM}}$",
+        "explanationEn": "KE and PE peak twice per complete oscillation."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Time to go from $x=0$ to $x=A/2$ vs $x=A/2$ to $x=A$",
+        "backEn": "$0 \\to A/2$: $\\frac{T}{12}$; $A/2 \\to A$: $\\frac{T}{6}$",
+        "explanationEn": "Derived from $x = A\\sin(\\omega t)$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-gravitation",
+    "chapterEn": "Gravitation",
+    "chapterTe": "గురుత్వాకర్షణ",
+    "titleEn": "Gravitation — Key Formulas & Traps",
+    "titleTe": "గురుత్వాకర్షణ — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Gravitation.",
+    "descriptionTe": "గురుత్వాకర్షణ కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Variation of $g$ with altitude $h$ and depth $d$",
+        "backEn": "$g_h = \\frac{gR^2}{(R+h)^2} \\approx g(1-\\frac{2h}{R})$; $g_d = g\\left(1 - \\frac{d}{R}\\right)$",
+        "explanationEn": "At $d = R$ (center of Earth), $g = 0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Escape velocity $v_e$ and Orbital velocity $v_o$ (near surface)",
+        "backEn": "$v_e = \\sqrt{2gR} = \\sqrt{\\frac{2GM}{R}} \\approx 11.2\\text{ km/s}$; $v_o = \\sqrt{gR}$",
+        "explanationEn": "Ratio $v_e = \\sqrt{2}\\,v_o$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Kepler's Third Law",
+        "backEn": "$T^2 \\propto r^3$ ($T^2 = \\frac{4\\pi^2}{GM}r^3$)",
+        "explanationEn": "Geostationary satellite: $T = 24\\text{ h}$, height $\\approx 36,000\\text{ km}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Total mechanical energy of an orbiting satellite",
+        "backEn": "$E = -\\frac{GMm}{2r} = -K = \\frac{U}{2}$",
+        "explanationEn": "Binding energy $= +\\frac{GMm}{2r}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Gravitational Potential inside & outside a solid sphere",
+        "backEn": "Outside: $-\\frac{GM}{r}$; Center: $-\\frac{3GM}{2R}$",
+        "explanationEn": "Center potential is $1.5$ times surface potential."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Variation of $g$ with latitude $\\lambda$",
+        "backEn": "$g' = g - R\\omega^2\\cos^2\\lambda$",
+        "explanationEn": "Max at poles ($\\lambda=90^\\circ$), min at equator ($\\lambda=0^\\circ$)."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-mechanical-solids",
+    "chapterEn": "Mechanical Properties of Solids",
+    "chapterTe": "ఘన పదార్థాల యాంత్రిక ధర్మాలు",
+    "titleEn": "Mechanical Properties of Solids — Key Formulas & Traps",
+    "titleTe": "ఘన పదార్థాల యాంత్రిక ధర్మాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Mechanical Properties of Solids.",
+    "descriptionTe": "ఘన పదార్థాల యాంత్రిక ధర్మాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Young's Modulus $Y$, Bulk Modulus $B$, Shear Modulus $\\eta$",
+        "backEn": "$Y = \\frac{FL}{A\\Delta L}$; $B = -\\frac{\\Delta P}{\\Delta V/V}$; $\\eta = \\frac{F/A}{\\theta}$",
+        "explanationEn": "Compressibility $K = 1/B$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Elastic potential energy per unit volume (energy density)",
+        "backEn": "$u = \\frac{1}{2} \\times \\text{stress} \\times \\text{strain} = \\frac{\\text{stress}^2}{2Y} = \\frac{1}{2}Y(\\text{strain})^2$",
+        "explanationEn": "Total energy in stretched wire $= \\frac{1}{2}F\\Delta L$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Elongation of wire under its own weight $W$",
+        "backEn": "$\\Delta L = \\frac{WL}{2AY} = \\frac{\\rho g L^2}{2Y}$",
+        "explanationEn": "Half the elongation produced if $W$ were hung at the bottom end."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Poisson's ratio $\\sigma$ theoretical & practical limits",
+        "backEn": "Theoretical: $-1 \\le \\sigma \\le 0.5$; Practical: $0 < \\sigma < 0.5$",
+        "explanationEn": "$\\sigma = -\\frac{\\Delta r / r}{\\Delta L / L}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Relation between $Y, B, \\eta, \\sigma$",
+        "backEn": "$Y = 3B(1-2\\sigma) = 2\\eta(1+\\sigma)$",
+        "explanationEn": "Also $\\frac{9}{Y} = \\frac{3}{\\eta} + \\frac{1}{B}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Thermal stress when rod is prevented from expanding",
+        "backEn": "$\\text{Stress} = Y\\alpha\\Delta T$",
+        "explanationEn": "Independent of length and cross-sectional area!"
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-mechanical-fluids",
+    "chapterEn": "Mechanical Properties of Fluids",
+    "chapterTe": "ద్రవ పదార్థాల యాంత్రిక ధర్మాలు",
+    "titleEn": "Mechanical Properties of Fluids — Key Formulas & Traps",
+    "titleTe": "ద్రవ పదార్థాల యాంత్రిక ధర్మాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Mechanical Properties of Fluids.",
+    "descriptionTe": "ద్రవ పదార్థాల యాంత్రిక ధర్మాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Bernoulli's Equation (ideal, incompressible, steady flow)",
+        "backEn": "$P + \\frac{1}{2}\\rho v^2 + \\rho gh = \\text{constant}$",
+        "explanationEn": "Speed of efflux (Torricelli): $v = \\sqrt{2gh}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Stokes' Law and Terminal Velocity $v_t$",
+        "backEn": "$F = 6\\pi\\eta r v$; $v_t = \\frac{2r^2(\\rho - \\sigma)g}{9\\eta}$",
+        "explanationEn": "Notice $v_t \\propto r^2$!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Excess pressure inside a liquid drop vs soap bubble",
+        "backEn": "Liquid drop: $\\frac{2T}{R}$; Soap bubble: $\\frac{4T}{R}$",
+        "explanationEn": "Soap bubble has two free surfaces."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Capillary rise $h$ (Jurin's Law)",
+        "backEn": "$h = \\frac{2T\\cos\\theta}{r\\rho g}$",
+        "explanationEn": "For insufficient length tube, liquid rises to top and increases meniscus radius $R$ ($hR = \\text{const}$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Work done in blowing a soap bubble of radius $R$",
+        "backEn": "$W = 8\\pi R^2 T$",
+        "explanationEn": "Liquid drop coalesce: $n$ small drops ($r$) $\\to$ big drop ($R = n^{1/3}r$), energy released $= 4\\pi T(nr^2 - R^2)$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Equation of continuity & Reynolds number",
+        "backEn": "$A_1 v_1 = A_2 v_2$; $R_e = \\frac{\\rho v D}{\\eta}$",
+        "explanationEn": "$R_e < 1000$: streamline; $R_e > 2000$: turbulent."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-thermal-properties",
+    "chapterEn": "Thermal Properties of Matter",
+    "chapterTe": "పదార్థాల ఉష్ణ ధర్మాలు",
+    "titleEn": "Thermal Properties of Matter — Key Formulas & Traps",
+    "titleTe": "పదార్థాల ఉష్ణ ధర్మాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Thermal Properties of Matter.",
+    "descriptionTe": "పదార్థాల ఉష్ణ ధర్మాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Relation between $\\alpha, \\beta, \\gamma$ of thermal expansion",
+        "backEn": "$\\alpha : \\beta : \\gamma = 1 : 2 : 3$",
+        "explanationEn": "Apparent expansion of liquid: $\\gamma_{\\text{app}} = \\gamma_{\\text{real}} - \\gamma_{\\text{vessel}}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Pendulum clock time loss/gain due to temperature change $\\Delta T$",
+        "backEn": "$\\frac{\\Delta T_{\\text{time}}}{t} = \\frac{1}{2}\\alpha \\Delta \\theta$",
+        "explanationEn": "Clock runs slow (loses time) in summer, fast in winter."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Steady-state Heat Conduction & Thermal Resistance",
+        "backEn": "$\\frac{dQ}{dt} = \\frac{kA\\Delta T}{L}$; $R_{\\text{th}} = \\frac{L}{kA}$",
+        "explanationEn": "Series: $R_{\\text{eq}} = R_1+R_2$; Parallel: $\\frac{1}{R_{\\text{eq}}} = \\frac{1}{R_1}+\\frac{1}{R_2}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Stefan-Boltzmann Law",
+        "backEn": "$P = e\\sigma A T^4$",
+        "explanationEn": "$\\sigma = 5.67 \\times 10^{-8}\\text{ W m}^{-2}\\text{K}^{-4}$; $T$ must be in Kelvin!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Wien's Displacement Law",
+        "backEn": "$\\lambda_m T = b = 2.898 \\times 10^{-3}\\text{ m}\\cdot\\text{K}$",
+        "explanationEn": "Hotter stars emit shorter wavelengths (blue-shifted)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Newton's Law of Cooling (small $\\Delta T$)",
+        "backEn": "$-\\frac{dT}{dt} = k(T - T_0)$",
+        "explanationEn": "Average form: $\\frac{T_1 - T_2}{t} = k\\left(\\frac{T_1+T_2}{2} - T_0\\right)$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-thermodynamics",
+    "chapterEn": "Thermodynamics",
+    "chapterTe": "ఉష్ణగతిక శాస్త్రం",
+    "titleEn": "Thermodynamics — Key Formulas & Traps",
+    "titleTe": "ఉష్ణగతిక శాస్త్రం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Thermodynamics.",
+    "descriptionTe": "ఉష్ణగతిక శాస్త్రం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "First Law of Thermodynamics & Sign Convention",
+        "backEn": "$\\Delta Q = \\Delta U + \\Delta W$",
+        "explanationEn": "Physics convention: $\\Delta W > 0$ when gas expands; $\\Delta U = nC_V\\Delta T$ always!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Mayer's relation and $\\gamma = C_P / C_V$",
+        "backEn": "$C_P - C_V = R$",
+        "explanationEn": "Monoatomic: $\\gamma=5/3$; Diatomic: $\\gamma=7/5$; Linear/non-linear polyatomic: $4/3$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Work done in Isothermal vs Adiabatic process",
+        "backEn": "Isothermal: $W = nRT\\ln\\frac{V_2}{V_1}$; Adiabatic: $W = \\frac{P_1V_1 - P_2V_2}{\\gamma - 1}$",
+        "explanationEn": "Adiabatic relation: $PV^\\gamma = \\text{const}$, $TV^{\\gamma-1} = \\text{const}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Slope of Adiabatic vs Isothermal $P$-$V$ curve",
+        "backEn": "$\\left(\\frac{dP}{dV}\\right)_{\\text{ad}} = \\gamma \\left(\\frac{dP}{dV}\\right)_{\\text{iso}}$",
+        "explanationEn": "Adiabatic curve is steeper by factor $\\gamma$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Carnot Engine Efficiency $\\eta$",
+        "backEn": "$\\eta = 1 - \\frac{T_2}{T_1} = \\frac{W}{Q_1}$",
+        "explanationEn": "Temperatures $T_1$ (source) and $T_2$ (sink) MUST be in Kelvin."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Coefficient of Performance (COP) of Refrigerator",
+        "backEn": "$\\beta = \\frac{Q_2}{W} = \\frac{T_2}{T_1 - T_2} = \\frac{1 - \\eta}{\\eta}$",
+        "explanationEn": "Note $\\beta$ can be greater than $1$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-kinetic-theory",
+    "chapterEn": "Kinetic Theory",
+    "chapterTe": "అణుచలన సిద్ధాంతం",
+    "titleEn": "Kinetic Theory — Key Formulas & Traps",
+    "titleTe": "అణుచలన సిద్ధాంతం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Kinetic Theory.",
+    "descriptionTe": "అణుచలన సిద్ధాంతం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Ideal Gas Pressure in terms of $v_{\\text{rms}}$",
+        "backEn": "$P = \\frac{1}{3}\\rho v_{\\text{rms}}^2$",
+        "explanationEn": "And $v_{\\text{rms}} = \\sqrt{\\frac{3RT}{M}} = \\sqrt{\\frac{3k_B T}{m}}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Ratio of $v_{\\text{rms}} : v_{\\text{avg}} : v_{\\text{mp}}$",
+        "backEn": "$\\sqrt{3} : \\sqrt{\\frac{8}{\\pi}} : \\sqrt{2} \\approx 1.73 : 1.60 : 1.41$",
+        "explanationEn": "Always $v_{\\text{rms}} > v_{\\text{avg}} > v_{\\text{mp}}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Average translational KE per molecule vs per mole",
+        "backEn": "Per molecule: $\\frac{3}{2}k_B T$; Per mole: $\\frac{3}{2}RT$",
+        "explanationEn": "Depends ONLY on absolute temperature $T$!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Law of Equipartition of Energy ($f$ degrees of freedom)",
+        "backEn": "Energy $= \\frac{f}{2}k_B T$ per molecule; $C_V = \\frac{f}{2}R$, $\\gamma = 1 + \\frac{2}{f}$",
+        "explanationEn": "Monoatomic $f=3$, Diatomic (rigid) $f=5$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Mean free path $\\lambda$",
+        "backEn": "$\\lambda = \\frac{1}{\\sqrt{2}\\pi d^2 n} = \\frac{k_B T}{\\sqrt{2}\\pi d^2 P}$",
+        "explanationEn": "At constant $P$, $\\lambda \\propto T$; at constant $V$, $\\lambda$ is independent of $T$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Mixture of non-reacting gases: $C_{V,\\text{mix}}$ and $\\gamma_{\\text{mix}}$",
+        "backEn": "$C_{V,\\text{mix}} = \\frac{n_1 C_{V1} + n_2 C_{V2}}{n_1 + n_2}$",
+        "explanationEn": "Then $C_{P,\\text{mix}} = C_{V,\\text{mix}} + R$ and $\\gamma_{\\text{mix}} = C_{P,\\text{mix}}/C_{V,\\text{mix}}$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-waves",
+    "chapterEn": "Waves",
+    "chapterTe": "తరంగాలు",
+    "titleEn": "Waves — Key Formulas & Traps",
+    "titleTe": "తరంగాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Waves.",
+    "descriptionTe": "తరంగాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Speed of transverse wave on stretched string vs sound in gas",
+        "backEn": "String: $v = \\sqrt{\\frac{T}{\\mu}}$; Gas (Laplace): $v = \\sqrt{\\frac{\\gamma RT}{M}}$",
+        "explanationEn": "Sound speed depends on $T$, NOT on pressure at constant $T$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Progressive wave equation & particle velocity",
+        "backEn": "$y = A\\sin(\\omega t - kx)$; $v_p = -v \\frac{\\partial y}{\\partial x}$",
+        "explanationEn": "Phase difference $\\Delta\\phi = \\frac{2\\pi}{\\lambda}\\Delta x$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Organ pipes: Closed vs Open fundamental frequencies",
+        "backEn": "Closed: $f_1 = \\frac{v}{4L}$ (odd harmonics only); Open: $f_1 = \\frac{v}{2L}$ (all harmonics)",
+        "explanationEn": "End correction: $L_{\\text{eff}} = L + 0.6r$ (closed), $L + 1.2r$ (open)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Beat frequency & tuning fork loading/filing",
+        "backEn": "$f_{\\text{beat}} = |f_1 - f_2|$",
+        "explanationEn": "Waxing/loading a prong lowers $f$; filing raises $f$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Doppler Effect in Sound",
+        "backEn": "$f' = f\\left(\\frac{v \\pm v_o}{v \\mp v_s}\\right)$",
+        "explanationEn": "Top signs when moving TOWARDS each other; bottom signs when moving AWAY."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Intensity $I$ and Loudness $\\beta$ (in dB)",
+        "backEn": "$I \\propto A^2 f^2$; $\\beta = 10\\log_{10}\\left(\\frac{I}{I_0}\\right)$",
+        "explanationEn": "Increasing intensity by $10\\times$ adds $10\\text{ dB}$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-ray-optics",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "chapterTe": "కిరణ దృగ్విజ్ఞానం",
+    "titleEn": "Ray Optics and Optical Instruments — Key Formulas & Traps",
+    "titleTe": "కిరణ దృగ్విజ్ఞానం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Ray Optics and Optical Instruments.",
+    "descriptionTe": "కిరణ దృగ్విజ్ఞానం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Mirror formula & Lens formula (with Cartesian sign convention)",
+        "backEn": "Mirror: $\\frac{1}{v}+\\frac{1}{u}=\\frac{1}{f}$, $m=-\\frac{v}{u}$; Lens: $\\frac{1}{v}-\\frac{1}{u}=\\frac{1}{f}$, $m=\\frac{v}{u}$",
+        "explanationEn": "Always apply signs to known values only."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Lens Maker's Formula",
+        "backEn": "$\\frac{1}{f} = (\\mu_{\\text{rel}} - 1)\\left(\\frac{1}{R_1} - \\frac{1}{R_2}\\right)$",
+        "explanationEn": "When immersed in liquid of $\\mu_l > \\mu_g$, a convex lens behaves as diverging!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Combination of thin lenses in contact & separated by $d$",
+        "backEn": "Contact: $\\frac{1}{F} = \\frac{1}{f_1} + \\frac{1}{f_2}$; Separated: $\\frac{1}{F} = \\frac{1}{f_1}+\\frac{1}{f_2}-\\frac{d}{f_1 f_2}$",
+        "explanationEn": "Powers simply add when in contact: $P = P_1 + P_2$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Critical angle $i_c$ for Total Internal Reflection (TIR)",
+        "backEn": "$\\sin i_c = \\frac{\\mu_r}{\\mu_d} = \\frac{1}{\\mu}$",
+        "explanationEn": "Ray must travel from denser to rarer medium with $i > i_c$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Prism formula & Minimum Deviation $\\delta_m$",
+        "backEn": "$A = r_1 + r_2$; $\\mu = \\frac{\\sin\\left(\\frac{A+\\delta_m}{2}\\right)}{\\sin(A/2)}$",
+        "explanationEn": "For small-angle prism: $\\delta = (\\mu - 1)A$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Magnifying power of Simple & Compound Microscope & Telescope",
+        "backEn": "Simple: $1 + \\frac{D}{f}$; Compound: $\\frac{L}{f_o}\\left(1+\\frac{D}{f_e}\\right)$; Telescope: $\\frac{f_o}{f_e}$ (normal)",
+        "explanationEn": "Length of telescope in normal adjustment $= f_o + f_e$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-wave-optics",
+    "chapterEn": "Wave Optics",
+    "chapterTe": "తరంగ దృగ్విజ్ఞానం",
+    "titleEn": "Wave Optics — Key Formulas & Traps",
+    "titleTe": "తరంగ దృగ్విజ్ఞానం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Wave Optics.",
+    "descriptionTe": "తరంగ దృగ్విజ్ఞానం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Resultant intensity of two coherent waves $I_1, I_2$",
+        "backEn": "$I = I_1 + I_2 + 2\\sqrt{I_1 I_2}\\cos\\phi$",
+        "explanationEn": "For $I_1 = I_2 = I_0$: $I = 4I_0\\cos^2(\\phi/2)$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Ratio $I_{\\max} : I_{\\min}$ in terms of amplitudes $a_1, a_2$",
+        "backEn": "$\\frac{I_{\\max}}{I_{\\min}} = \\left(\\frac{a_1 + a_2}{a_1 - a_2}\\right)^2$",
+        "explanationEn": "Also $\\frac{I_1}{I_2} = \\frac{w_1}{w_2}$ (slit widths)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "YDSE Fringe width $\\beta$",
+        "backEn": "$\\beta = \\frac{\\lambda D}{d}$",
+        "explanationEn": "In medium of refractive index $\\mu$: $\\beta' = \\frac{\\beta}{\\mu}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Shift of central fringe when thin glass plate ($t, \\mu$) is placed in one slit",
+        "backEn": "$\\Delta y = \\frac{D}{d}(\\mu - 1)t = \\frac{\\beta}{\\lambda}(\\mu - 1)t$",
+        "explanationEn": "Number of fringes shifted $= \\frac{(\\mu - 1)t}{\\lambda}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Single-slit diffraction: width of central maximum",
+        "backEn": "$2\\theta = \\frac{2\\lambda}{a}$; Linear width $= \\frac{2\\lambda D}{a}$",
+        "explanationEn": "Minima occur at $a\\sin\\theta = n\\lambda$ ($n \\ge 1$)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Brewster's Law & Malus' Law",
+        "backEn": "$\\mu = \\tan i_p$ ($i_p + r = 90^\\circ$); $I = I_0\\cos^2\\theta$",
+        "explanationEn": "After passing through first polarizer, unpolarized light becomes $I_0/2$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-electric-charges",
+    "chapterEn": "Electric Charges and Fields",
+    "chapterTe": "విద్యుత్ ఆవేశాలు మరియు క్షేత్రాలు",
+    "titleEn": "Electric Charges and Fields — Key Formulas & Traps",
+    "titleTe": "విద్యుత్ ఆవేశాలు మరియు క్షేత్రాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Electric Charges and Fields.",
+    "descriptionTe": "విద్యుత్ ఆవేశాలు మరియు క్షేత్రాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Coulomb's Law in vacuum vs dielectric ($K$)",
+        "backEn": "$F_{\\text{vac}} = \\frac{1}{4\\pi\\varepsilon_0}\\frac{q_1 q_2}{r^2}$; $F_{\\text{med}} = \\frac{F_{\\text{vac}}}{K}$",
+        "explanationEn": "Constant $\\frac{1}{4\\pi\\varepsilon_0} = 9 \\times 10^9\\text{ N m}^2\\text{C}^{-2}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Electric field of dipole on axial vs equatorial line ($r \\gg a$)",
+        "backEn": "$E_{\\text{axial}} = \\frac{2kp}{r^3}$; $E_{\\text{eq}} = \\frac{kp}{r^3}$",
+        "explanationEn": "Ratio $E_{\\text{axial}} : E_{\\text{eq}} = 2 : 1$; directions are opposite."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Torque and Potential Energy of dipole in uniform $\\vec{E}$",
+        "backEn": "$\\vec{\\tau} = \\vec{p}\\times\\vec{E}$; $U = -\\vec{p}\\cdot\\vec{E} = -pE\\cos\\theta$",
+        "explanationEn": "Stable equilibrium at $\\theta=0^\\circ$; unstable at $\\theta=180^\\circ$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Gauss's Law & Flux through one face of cube with charge $q$ at center",
+        "backEn": "$\\Phi_{\\text{total}} = \\frac{q_{\\text{in}}}{\\varepsilon_0}$; One face of cube $= \\frac{q}{6\\varepsilon_0}$",
+        "explanationEn": "If charge is at a corner of a cube, flux through cube is $\\frac{q}{8\\varepsilon_0}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Electric field due to infinite line charge ($\\lambda$) & infinite sheet ($\\sigma$)",
+        "backEn": "Line: $E = \\frac{\\lambda}{2\\pi\\varepsilon_0 r}$; Sheet: $E = \\frac{\\sigma}{2\\varepsilon_0}$",
+        "explanationEn": "Conducting surface just outside: $E = \\frac{\\sigma}{\\varepsilon_0}$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Electric field inside a uniformly charged spherical shell vs solid sphere",
+        "backEn": "Shell ($r<R$): $E = 0$; Solid sphere ($r<R$): $E = \\frac{\\rho r}{3\\varepsilon_0} \\propto r$",
+        "explanationEn": "Outside ($r>R$), both behave as point charges at the center."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-electrostatic-potential",
+    "chapterEn": "Electrostatic Potential and Capacitance",
+    "chapterTe": "స్థిరవిద్యుత్ పొటెన్షియల్ మరియు కెపాసిటెన్స్",
+    "titleEn": "Electrostatic Potential and Capacitance — Key Formulas & Traps",
+    "titleTe": "స్థిరవిద్యుత్ పొటెన్షియల్ మరియు కెపాసిటెన్స్ — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Electrostatic Potential and Capacitance.",
+    "descriptionTe": "స్థిరవిద్యుత్ పొటెన్షియల్ మరియు కెపాసిటెన్స్ కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Relation between Electric Field $\\vec{E}$ and Potential $V$",
+        "backEn": "$\\vec{E} = -\\nabla V$ (in 1D: $E = -\\frac{dV}{dx}$)",
+        "explanationEn": "Field points in the direction of decreasing potential."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Parallel plate capacitor $C$ (with dielectric slab of thickness $t$, constant $K$)",
+        "backEn": "$C = \\frac{\\varepsilon_0 A}{d - t + t/K}$",
+        "explanationEn": "Full dielectric ($t=d$): $C = K C_0$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Energy stored in a capacitor",
+        "backEn": "$U = \\frac{1}{2}CV^2 = \\frac{Q^2}{2C} = \\frac{1}{2}QV$",
+        "explanationEn": "Energy density in electric field: $u = \\frac{1}{2}\\varepsilon_0 E^2$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Dielectric inserted with battery CONNECTED vs DISCONNECTED",
+        "backEn": "Connected: $V$ const, $Q\\to KQ, C\\to KC, U\\to KU$; Disconnected: $Q$ const, $V\\to V/K, U\\to U/K$",
+        "explanationEn": "Very high-yield EAPCET conceptual question!"
+      },
+      {
+        "id": "c5",
+        "frontEn": "Common potential & energy loss on connecting two capacitors",
+        "backEn": "$V = \\frac{C_1 V_1 + C_2 V_2}{C_1 + C_2}$; $\\Delta U = \\frac{1}{2}\\frac{C_1 C_2}{C_1 + C_2}(V_1 - V_2)^2$",
+        "explanationEn": "Energy is always lost as heat/spark unless $V_1 = V_2$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Equipotential surfaces and work done",
+        "backEn": "Work done moving $q$ on equipotential surface $= 0$",
+        "explanationEn": "$\\vec{E}$ is always perpendicular to equipotential surfaces."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-current-electricity",
+    "chapterEn": "Current Electricity",
+    "chapterTe": "ప్రవాహ విద్యుత్",
+    "titleEn": "Current Electricity — Key Formulas & Traps",
+    "titleTe": "ప్రవాహ విద్యుత్ — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Current Electricity.",
+    "descriptionTe": "ప్రవాహ విద్యుత్ కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Drift velocity $v_d$ and Current $I$",
+        "backEn": "$I = n e A v_d$; $v_d = \\frac{eE\\tau}{m}$",
+        "explanationEn": "Mobility $\\mu = \\frac{v_d}{E} = \\frac{e\\tau}{m}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Resistance stretching: wire stretched to $n$ times length",
+        "backEn": "$R' = n^2 R$",
+        "explanationEn": "Since volume $AL$ is constant, $A' = A/n$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Cells in series vs parallel ($n$ identical cells $E, r$)",
+        "backEn": "Series: $E_{\\text{eq}} = nE, r_{\\text{eq}} = nr$; Parallel: $E_{\\text{eq}} = E, r_{\\text{eq}} = r/n$",
+        "explanationEn": "Max power to load $R$ when $R = r_{\\text{eq}}$ ($P_{\\max} = \\frac{E^2}{4r}$)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Kirchhoff's Laws (KCL & KVL)",
+        "backEn": "KCL: $\\sum I = 0$ (charge conservation); KVL: $\\sum \\Delta V = 0$ (energy conservation)",
+        "explanationEn": "Terminal voltage $V = E - Ir$ (discharging), $V = E + Ir$ (charging)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Wheatstone Bridge & Meter Bridge balance condition",
+        "backEn": "$\\frac{P}{Q} = \\frac{R}{S}$; Meter bridge: $\\frac{R}{S} = \\frac{l}{100 - l}$",
+        "explanationEn": "No current flows through galvanometer at balance."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Potentiometer: EMF comparison & internal resistance",
+        "backEn": "$\\frac{E_1}{E_2} = \\frac{l_1}{l_2}$; $r = R\\left(\\frac{l_1}{l_2} - 1\\right)$",
+        "explanationEn": "Potentiometer is an ideal voltmeter at null point ($I=0$)."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-moving-charges",
+    "chapterEn": "Moving Charges and Magnetism",
+    "chapterTe": "చలించే ఆవేశాలు మరియు అయస్కాంతత్వం",
+    "titleEn": "Moving Charges and Magnetism — Key Formulas & Traps",
+    "titleTe": "చలించే ఆవేశాలు మరియు అయస్కాంతత్వం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Moving Charges and Magnetism.",
+    "descriptionTe": "చలించే ఆవేశాలు మరియు అయస్కాంతత్వం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Biot-Savart Law & Magnetic field at center of circular loop ($N$ turns)",
+        "backEn": "$B = \\frac{\\mu_0 N I}{2R}$",
+        "explanationEn": "Arc subtending angle $\\theta$: $B = \\frac{\\mu_0 I \\theta}{4\\pi R}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Magnetic field due to straight wire vs infinite wire",
+        "backEn": "Infinite: $B = \\frac{\\mu_0 I}{2\\pi d}$; Finite: $B = \\frac{\\mu_0 I}{4\\pi d}(\\sin\\alpha + \\sin\\beta)$",
+        "explanationEn": "Inside a long solenoid: $B = \\mu_0 n I$ (ends: $\\frac{1}{2}\\mu_0 n I$)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Lorentz Force & Radius/Period in uniform $\\vec{B}$",
+        "backEn": "$\\vec{F} = q(\\vec{E} + \\vec{v}\\times\\vec{B})$; $r = \\frac{mv}{qB}$, $T = \\frac{2\\pi m}{qB}$",
+        "explanationEn": "Time period $T$ is independent of speed $v$ and radius $r$!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Force per unit length between two parallel current-carrying wires",
+        "backEn": "$\\frac{F}{L} = \\frac{\\mu_0 I_1 I_2}{2\\pi d}$",
+        "explanationEn": "Same direction currents ATTRACT; opposite currents REPEL."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Galvanometer to Ammeter vs Voltmeter conversion",
+        "backEn": "Ammeter: low shunt $S = \\frac{I_g G}{I - I_g}$ in parallel; Voltmeter: high $R = \\frac{V}{I_g} - G$ in series",
+        "explanationEn": "Ideal ammeter $R = 0$; ideal voltmeter $R = \\infty$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Magnetic dipole moment of current loop & revolving electron",
+        "backEn": "$M = N I A$; Electron in $n$-th Bohr orbit: $M = \\frac{n e h}{4\\pi m_e}$",
+        "explanationEn": "Torque $\\vec{\\tau} = \\vec{M}\\times\\vec{B}$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-magnetism-matter",
+    "chapterEn": "Magnetism and Matter",
+    "chapterTe": "అయస్కాంతత్వం మరియు పదార్థం",
+    "titleEn": "Magnetism and Matter — Key Formulas & Traps",
+    "titleTe": "అయస్కాంతత్వం మరియు పదార్థం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Magnetism and Matter.",
+    "descriptionTe": "అయస్కాంతత్వం మరియు పదార్థం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Magnetic field of bar magnet on axial vs equatorial line ($r \\gg l$)",
+        "backEn": "$B_{\\text{axial}} = \\frac{\\mu_0}{4\\pi}\\frac{2M}{r^3}$; $B_{\\text{eq}} = \\frac{\\mu_0}{4\\pi}\\frac{M}{r^3}$",
+        "explanationEn": "Bar magnet cut along axis: $M' = M/2$; cut $\\perp$ axis: $M' = M/2$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Relation between $\\mu_r$, $\\chi$, $B$, $H$, $I$",
+        "backEn": "$B = \\mu_0(H + I)$; $\\mu_r = 1 + \\chi$",
+        "explanationEn": "Where $\\chi = I/H$ is magnetic susceptibility."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Dia, Para, and Ferromagnetic susceptibility $\\chi$",
+        "backEn": "Dia: small negative ($\\chi < 0$, $T$-independent); Para: small positive ($\\chi \\propto 1/T$); Ferro: very large positive",
+        "explanationEn": "Curie's Law: $\\chi = C/T$; Curie-Weiss: $\\chi = C/(T - T_c)$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Earth's Magnetism elements ($B_H, B_V, \\delta$)",
+        "backEn": "$B_H = B\\cos\\delta$, $B_V = B\\sin\\delta$, $\\tan\\delta = \\frac{B_V}{B_H}$",
+        "explanationEn": "At magnetic equator $\\delta = 0^\\circ$; at magnetic poles $\\delta = 90^\\circ$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Apparent dip $\\delta'$ in a vertical plane at angle $\\alpha$ to magnetic meridian",
+        "backEn": "$\\tan\\delta' = \\frac{\\tan\\delta}{\\cos\\alpha}$",
+        "explanationEn": "In two perpendicular planes: $\\cot^2\\delta = \\cot^2\\delta_1 + \\cot^2\\delta_2$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Oscillation magnetometer time period",
+        "backEn": "$T = 2\\pi\\sqrt{\\frac{I}{M B_H}}$",
+        "explanationEn": "Used to compare magnetic moments."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-electromagnetic-induction",
+    "chapterEn": "Electromagnetic Induction",
+    "chapterTe": "విద్యుదయస్కాంత ప్రేరణ",
+    "titleEn": "Electromagnetic Induction — Key Formulas & Traps",
+    "titleTe": "విద్యుదయస్కాంత ప్రేరణ — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Electromagnetic Induction.",
+    "descriptionTe": "విద్యుదయస్కాంత ప్రేరణ కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Faraday's Law & Lenz's Law",
+        "backEn": "$\\varepsilon = -N\\frac{d\\Phi_B}{dt}$",
+        "explanationEn": "Lenz's law is a consequence of conservation of energy."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Induced charge $q$ independent of time",
+        "backEn": "$q = \\frac{\\Delta\\Phi}{R} = \\frac{N(\\Phi_1 - \\Phi_2)}{R}$",
+        "explanationEn": "Depends only on total flux change and circuit resistance!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Motional EMF in rod of length $l$ moving at $v$ or rotating at $\\omega$",
+        "backEn": "Translating: $\\varepsilon = B l v$; Rotating about one end: $\\varepsilon = \\frac{1}{2}B\\omega l^2$",
+        "explanationEn": "Use $v_{\\text{avg}} = \\omega l / 2$ for rotating rod."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Self-inductance $L$ of solenoid & Energy stored",
+        "backEn": "$L = \\mu_0 n^2 A l$; $U = \\frac{1}{2}LI^2$",
+        "explanationEn": "Energy density in magnetic field: $u = \\frac{B^2}{2\\mu_0}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Mutual inductance $M$ of two coils ($L_1, L_2$, coupling $k$)",
+        "backEn": "$M = k\\sqrt{L_1 L_2}$ ($0 \\le k \\le 1$)",
+        "explanationEn": "Coils in series aiding: $L_{\\text{eq}} = L_1 + L_2 + 2M$; opposing: $L_1 + L_2 - 2M$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Growth and decay of current in $L$-$R$ circuit",
+        "backEn": "Time constant $\\tau = \\frac{L}{R}$; $I(t) = I_0(1 - e^{-t/\\tau})$",
+        "explanationEn": "At $t = \\tau$, current reaches $63.2\\%$ of $I_0$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-alternating-current",
+    "chapterEn": "Alternating Current",
+    "chapterTe": "ఏకాంతర ప్రవాహం",
+    "titleEn": "Alternating Current — Key Formulas & Traps",
+    "titleTe": "ఏకాంతర ప్రవాహం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Alternating Current.",
+    "descriptionTe": "ఏకాంతర ప్రవాహం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "RMS and Average value of sinusoidal AC ($I = I_0\\sin\\omega t$)",
+        "backEn": "$I_{\\text{rms}} = \\frac{I_0}{\\sqrt{2}}$; $I_{\\text{avg}} (\\text{half cycle}) = \\frac{2I_0}{\\pi}$",
+        "explanationEn": "Full-cycle average of $\\sin\\omega t$ is $0$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Series LCR Impedance $Z$ and Phase angle $\\phi$",
+        "backEn": "$Z = \\sqrt{R^2 + (X_L - X_C)^2}$; $\\tan\\phi = \\frac{X_L - X_C}{R}$",
+        "explanationEn": "Where $X_L = \\omega L$ and $X_C = \\frac{1}{\\omega C}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Resonance frequency $f_r$ and Quality Factor $Q$",
+        "backEn": "$f_r = \\frac{1}{2\\pi\\sqrt{LC}}$; $Q = \\frac{1}{R}\\sqrt{\\frac{L}{C}}$",
+        "explanationEn": "At resonance, $Z = R$ (minimum), $I$ is maximum, $\\cos\\phi = 1$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Average power in AC circuit & Wattless current",
+        "backEn": "$P = V_{\\text{rms}} I_{\\text{rms}} \\cos\\phi$, $\\cos\\phi = \\frac{R}{Z}$",
+        "explanationEn": "Wattless current amplitude $= I_0\\sin\\phi$ (pure $L$ or $C$ consumes zero average power)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Ideal Transformer equations",
+        "backEn": "$\\frac{V_s}{V_p} = \\frac{N_s}{N_p} = \\frac{I_p}{I_s}$",
+        "explanationEn": "Efficiency $\\eta = \\frac{V_s I_s}{V_p I_p}$; transformers work ONLY on AC."
+      },
+      {
+        "id": "c6",
+        "frontEn": "LC Oscillations frequency",
+        "backEn": "$\\omega = \\frac{1}{\\sqrt{LC}}$",
+        "explanationEn": "Total energy oscillates between $\\frac{Q^2}{2C}$ and $\\frac{1}{2}LI^2$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-em-waves",
+    "chapterEn": "Electromagnetic Waves",
+    "chapterTe": "విద్యుదయస్కాంత తరంగాలు",
+    "titleEn": "Electromagnetic Waves — Key Formulas & Traps",
+    "titleTe": "విద్యుదయస్కాంత తరంగాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Electromagnetic Waves.",
+    "descriptionTe": "విద్యుదయస్కాంత తరంగాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Displacement current $I_d$",
+        "backEn": "$I_d = \\varepsilon_0 \\frac{d\\Phi_E}{dt} = C\\frac{dV}{dt}$",
+        "explanationEn": "Inside a charging capacitor, $I_d = I_c$ (conduction current)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Speed of EM wave in vacuum vs medium",
+        "backEn": "$c = \\frac{1}{\\sqrt{\\mu_0\\varepsilon_0}} = 3\\times 10^8\\text{ m/s}$; $v = \\frac{c}{\\sqrt{\\mu_r\\varepsilon_r}}$",
+        "explanationEn": "Refractive index $n = \\sqrt{\\mu_r \\varepsilon_r}$."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Relation between $E_0, B_0$ and direction of propagation",
+        "backEn": "$\\frac{E_0}{B_0} = c$; Propagation along $\\vec{E} \\times \\vec{B}$",
+        "explanationEn": "$\\vec{E}$ and $\\vec{B}$ are mutually perpendicular and in phase!"
+      },
+      {
+        "id": "c4",
+        "frontEn": "Average energy density of EM wave",
+        "backEn": "$u = \\frac{1}{2}\\varepsilon_0 E_{\\text{rms}}^2 + \\frac{B_{\\text{rms}}^2}{2\\mu_0} = \\varepsilon_0 E_{\\text{rms}}^2 = \\frac{1}{2}\\varepsilon_0 E_0^2$",
+        "explanationEn": "Electric and magnetic fields share energy equally ($50\\% - 50\\%$)."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Intensity $I$ and Radiation Pressure",
+        "backEn": "$I = u c$; Pressure $= \\frac{I}{c}$ (absorbed), $\\frac{2I}{c}$ (reflected)",
+        "explanationEn": "Momentum transferred $p = U/c$ (absorbed), $2U/c$ (reflected)."
+      },
+      {
+        "id": "c6",
+        "frontEn": "EM Spectrum in decreasing order of wavelength",
+        "backEn": "Radio $>$ Microwave $>$ IR $>$ Visible $>$ UV $>$ X-ray $>$ Gamma",
+        "explanationEn": "Frequency and photon energy increase from Radio to Gamma."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-dual-nature",
+    "chapterEn": "Dual Nature of Radiation and Matter",
+    "chapterTe": "వికిరణం మరియు పదార్థం ద్వంద్వ స్వభావం",
+    "titleEn": "Dual Nature of Radiation and Matter — Key Formulas & Traps",
+    "titleTe": "వికిరణం మరియు పదార్థం ద్వంద్వ స్వభావం — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Dual Nature of Radiation and Matter.",
+    "descriptionTe": "వికిరణం మరియు పదార్థం ద్వంద్వ స్వభావం కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Photon energy shortcut in eV and nm",
+        "backEn": "$E\\text{ (eV)} = \\frac{12400}{\\lambda\\text{ (\\AA)}} = \\frac{1240}{\\lambda\\text{ (nm)}}$",
+        "explanationEn": "Huge calculation shortcut for EAPCET!"
+      },
+      {
+        "id": "c2",
+        "frontEn": "Einstein's Photoelectric Equation",
+        "backEn": "$K_{\\max} = eV_0 = h\\nu - \\phi_0 = \\frac{hc}{\\lambda} - \\frac{hc}{\\lambda_0}$",
+        "explanationEn": "Stopping potential $V_0$ depends on frequency $\\nu$, NOT intensity!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Effect of Intensity vs Frequency in Photoelectric Effect",
+        "backEn": "Intensity $\\propto$ Photocurrent; Frequency $\\propto$ Max KE / Stopping potential",
+        "explanationEn": "No emission if $\\nu < \\nu_0$ (threshold frequency), regardless of intensity."
+      },
+      {
+        "id": "c4",
+        "frontEn": "de Broglie wavelength $\\lambda$ of particle with KE $K$ or voltage $V$",
+        "backEn": "$\\lambda = \\frac{h}{mv} = \\frac{h}{\\sqrt{2mK}} = \\frac{h}{\\sqrt{2mqV}}$",
+        "explanationEn": "For electron accelerated by $V$ volts: $\\lambda \\approx \\frac{12.27}{\\sqrt{V}}\\text{ \\AA}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Slope of Stopping Potential $V_0$ vs Frequency $\\nu$ graph",
+        "backEn": "$\\text{Slope} = \\frac{h}{e}$ (universal constant, same for all metals)",
+        "explanationEn": "x-intercept is threshold frequency $\\nu_0$; y-intercept is $-\\phi_0/e$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Ratio of de Broglie wavelengths of proton vs $\\alpha$-particle",
+        "backEn": "At same $V$: $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha q_\\alpha}{m_p q_p}} = \\sqrt{8} = 2\\sqrt{2}$",
+        "explanationEn": "At same $K$: $\\frac{\\lambda_p}{\\lambda_\\alpha} = \\sqrt{\\frac{m_\\alpha}{m_p}} = 2$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-atoms",
+    "chapterEn": "Atoms",
+    "chapterTe": "పరమాణువులు",
+    "titleEn": "Atoms — Key Formulas & Traps",
+    "titleTe": "పరమాణువులు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Atoms.",
+    "descriptionTe": "పరమాణువులు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Bohr radius, velocity, and energy of $n$-th orbit (H-like atom $Z$)",
+        "backEn": "$r_n = 0.529\\frac{n^2}{Z}\\text{ \\AA}$; $v_n = 2.18\\times 10^6\\frac{Z}{n}\\text{ m/s}$; $E_n = -13.6\\frac{Z^2}{n^2}\\text{ eV}$",
+        "explanationEn": "Ground state of H ($n=1, Z=1$): $E_1 = -13.6\\text{ eV}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Relation between KE, PE, and Total Energy $E$ in Bohr orbit",
+        "backEn": "$K = -E$; $U = 2E$; $U = -2K$",
+        "explanationEn": "Memorize $K : U : E = 1 : -2 : -1$!"
+      },
+      {
+        "id": "c3",
+        "frontEn": "Rydberg formula for spectral lines",
+        "backEn": "$\\frac{1}{\\lambda} = R Z^2\\left(\\frac{1}{n_1^2} - \\frac{1}{n_2^2}\\right)$, $R \\approx 1.097\\times 10^7\\text{ m}^{-1}$",
+        "explanationEn": "Lyman ($n_1=1$, UV); Balmer ($n_1=2$, Visible); Paschen ($n_1=3$, IR)."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Maximum number of emission lines from level $n$ to ground state",
+        "backEn": "$\\frac{n(n-1)}{2}$",
+        "explanationEn": "From $n=4$: $\\frac{4\\times 3}{2} = 6$ lines."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Distance of closest approach $r_0$ of $\\alpha$-particle ($K$)",
+        "backEn": "$r_0 = \\frac{1}{4\\pi\\varepsilon_0}\\frac{Z e (2e)}{K}$",
+        "explanationEn": "At closest approach, all KE converts to electrostatic PE."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Angular momentum quantization in Bohr's model",
+        "backEn": "$L = mvr = \\frac{nh}{2\\pi}$ ($n = 1, 2, 3, \\dots$)",
+        "explanationEn": "Corresponds to standing de Broglie wave $2\\pi r = n\\lambda$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-nuclei",
+    "chapterEn": "Nuclei",
+    "chapterTe": "కేంద్రకాలు",
+    "titleEn": "Nuclei — Key Formulas & Traps",
+    "titleTe": "కేంద్రకాలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Nuclei.",
+    "descriptionTe": "కేంద్రకాలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Nuclear radius $R$ and nuclear density $\\rho$",
+        "backEn": "$R = R_0 A^{1/3}$ ($R_0 \\approx 1.2\\text{ fm}$); $\\rho$ is constant (independent of $A$)",
+        "explanationEn": "Ratio of radii: $R_1/R_2 = (A_1/A_2)^{1/3}$."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Mass defect $\\Delta m$ and Binding Energy",
+        "backEn": "$\\Delta m = [Z m_p + (A-Z)m_n] - M_{\\text{nuc}}$; $\\text{BE} = \\Delta m \\times 931.5\\text{ MeV}$",
+        "explanationEn": "Binding energy per nucleon peaks near $^{56}\\text{Fe}$ ($\\approx 8.8\\text{ MeV}$)."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Radioactive Decay Law & Half-life $T_{1/2}$",
+        "backEn": "$N = N_0 e^{-\\lambda t} = N_0 \\left(\\frac{1}{2}\\right)^{t/T_{1/2}}$; $T_{1/2} = \\frac{\\ln 2}{\\lambda} = \\frac{0.693}{\\lambda}$",
+        "explanationEn": "Mean life $\\tau = \\frac{1}{\\lambda} = 1.44\\,T_{1/2}$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Activity $A$ and simultaneous decay modes ($\\lambda_1, \\lambda_2$)",
+        "backEn": "$A = \\lambda N$; $\\lambda_{\\text{eff}} = \\lambda_1 + \\lambda_2 \\implies \\frac{1}{T_{\\text{eff}}} = \\frac{1}{T_1} + \\frac{1}{T_2}$",
+        "explanationEn": "1 Curie $= 3.7 \\times 10^{10}\\text{ Bq}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "$\\alpha, \\beta^-, \\beta^+$ decay changes in $(Z, A)$",
+        "backEn": "$\\alpha$: $(Z-2, A-4)$; $\\beta^-$: $(Z+1, A)$; $\\beta^+$: $(Z-1, A)$",
+        "explanationEn": "$\\gamma$-decay changes neither $Z$ nor $A$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "$Q$-value of a nuclear reaction",
+        "backEn": "$Q = (m_{\\text{reactants}} - m_{\\text{products}})c^2 = \\text{BE}_{\\text{prod}} - \\text{BE}_{\\text{react}}$",
+        "explanationEn": "$Q > 0$ means exothermic (energy released)."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-semiconductors",
+    "chapterEn": "Semiconductor Electronics",
+    "chapterTe": "అర్ధవాహక ఎలక్ట్రానిక్స్",
+    "titleEn": "Semiconductor Electronics — Key Formulas & Traps",
+    "titleTe": "అర్ధవాహక ఎలక్ట్రానిక్స్ — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Semiconductor Electronics.",
+    "descriptionTe": "అర్ధవాహక ఎలక్ట్రానిక్స్ కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Mass Action Law in semiconductors",
+        "backEn": "$n_e n_h = n_i^2$",
+        "explanationEn": "In $n$-type: $n_e \\gg n_h$ (pentavalent dopant); in $p$-type: $n_h \\gg n_e$ (trivalent)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Temperature dependence of resistivity: Metal vs Semiconductor",
+        "backEn": "Metal: $\\rho$ increases with $T$; Semiconductor: $\\rho$ decreases exponentially with $T$",
+        "explanationEn": "At $0\\text{ K}$, pure semiconductor behaves as an insulator."
+      },
+      {
+        "id": "c3",
+        "frontEn": "Half-wave vs Full-wave Rectifier output frequency & efficiency",
+        "backEn": "HWR: $f_{\\text{out}} = f_{\\text{in}}$, $\\eta_{\\max} = 40.6\\%$; FWR: $f_{\\text{out}} = 2f_{\\text{in}}$, $\\eta_{\\max} = 81.2\\%$",
+        "explanationEn": "Zener diode is used as a voltage regulator in reverse bias."
+      },
+      {
+        "id": "c4",
+        "frontEn": "LED vs Photodiode vs Solar Cell biasing",
+        "backEn": "LED: Forward bias; Photodiode: Reverse bias; Solar Cell: Unbiased",
+        "explanationEn": "Band gap for visible LED must be $1.8\\text{ eV}$ to $3.0\\text{ eV}$."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Logic Gates: Universal Gates & De Morgan's Laws",
+        "backEn": "NAND & NOR are universal; $\\overline{A+B} = \\bar{A}\\cdot\\bar{B}$; $\\overline{A\\cdot B} = \\bar{A}+\\bar{B}$",
+        "explanationEn": "XOR output is $1$ only when inputs $A \\neq B$."
+      },
+      {
+        "id": "c6",
+        "frontEn": "CE Transistor gains $\\alpha$ and $\\beta$ relation",
+        "backEn": "$\\beta = \\frac{\\alpha}{1 - \\alpha}$, $\\alpha = \\frac{\\beta}{1 + \\beta}$; $I_E = I_B + I_C$",
+        "explanationEn": "Voltage gain $A_v = \\beta \\frac{R_L}{R_i}$."
+      }
+    ]
+  },
+  {
+    "subject": "PHYSICS",
+    "chapterId": "phys-communication-systems",
+    "chapterEn": "Communication Systems",
+    "chapterTe": "కమ్యూనికేషన్ వ్యవస్థలు",
+    "titleEn": "Communication Systems — Key Formulas & Traps",
+    "titleTe": "కమ్యూనికేషన్ వ్యవస్థలు — ముఖ్య సూత్రాలు",
+    "descriptionEn": "High-yield EAPCET formulas, constants, and exam traps for Communication Systems.",
+    "descriptionTe": "కమ్యూనికేషన్ వ్యవస్థలు కోసం EAPCET ముఖ్య సూత్రాలు మరియు షార్ట్‌కట్‌లు.",
+    "cards": [
+      {
+        "id": "c1",
+        "frontEn": "Range of Line-of-Sight (LOS) TV/transmitting antenna of height $h$",
+        "backEn": "$d = \\sqrt{2Rh}$ (single); $d_T = \\sqrt{2Rh_T} + \\sqrt{2Rh_R}$",
+        "explanationEn": "Area covered $= \\pi d^2 = 2\\pi R h$ ($R = 6400\\text{ km}$)."
+      },
+      {
+        "id": "c2",
+        "frontEn": "Amplitude Modulation (AM): Modulation Index $\\mu$",
+        "backEn": "$\\mu = \\frac{A_m}{A_c} = \\frac{A_{\\max} - A_{\\min}}{A_{\\max} + A_{\\min}}$",
+        "explanationEn": "Must keep $\\mu \\le 1$ to avoid over-modulation distortion."
+      },
+      {
+        "id": "c3",
+        "frontEn": "AM Sidebands and Bandwidth",
+        "backEn": "Sidebands: $f_c \\pm f_m$; Bandwidth $= 2f_m$",
+        "explanationEn": "Total AM power $P_t = P_c\\left(1 + \\frac{\\mu^2}{2}\\right)$."
+      },
+      {
+        "id": "c4",
+        "frontEn": "Skip / Sky wave propagation max frequency (ionosphere)",
+        "backEn": "$f_c = 9\\sqrt{N_{\\max}}$",
+        "explanationEn": "Sky wave works for $\\sim 3\\text{ MHz}$ to $30\\text{ MHz}$; $>40\\text{ MHz}$ uses space wave."
+      },
+      {
+        "id": "c5",
+        "frontEn": "Minimum height of quarter-wave antenna",
+        "backEn": "$L = \\frac{\\lambda}{4}$",
+        "explanationEn": "At higher carrier frequency $f$, $\\lambda$ is smaller so antenna is compact."
+      },
+      {
+        "id": "c6",
+        "frontEn": "Three basic elements of a communication system",
+        "backEn": "Transmitter, Communication Channel, Receiver",
+        "explanationEn": "Transducer converts physical signal to electrical and vice versa."
+      }
+    ]
+  }
+]

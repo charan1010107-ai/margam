@@ -1,0 +1,4482 @@
+[
+  {
+    "qNum": 1,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If DC R and f : D → R defined by f(x) = 2'+x+a is a surjection, then ' a ' lies in the interval.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "R"
+      },
+      {
+        "id": "b",
+        "textEn": "(0,00)"
+      },
+      {
+        "id": "c",
+        "textEn": "(-∞0,0)"
+      },
+      {
+        "id": "d",
+        "textEn": "(0,1)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "x+x+ (x) = -x+ •: J(x) is surjection, then range = Codomain Range = R Now for range, put f(x) = y. x2 +x+a y=x2-x+a x3 (У -1) - x(У +1) +aу-a =0 Now x € R → D≥0 (У+1)'-4(у-1) (ay-a) 20 → (y + 1)' - 4a(y -1)' ≥0, Vy ЄR → y' (1 - 4a) + y(2 + 8a) +1- 4a ≥ 0, Vy € R :1 - 4a ≥0 and D≤0 1 a≤fand (2+8a)2-4(1-4a)2≤0 → (1+4a)\" - (1-4a)'≤0 → (1+4a+1-4a) (1+4a-1+4a) ≤0 → 2(8a) ≤ 0 →a≤0 :: a € (-00,0)."
+  },
+  {
+    "qNum": 2,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the domain of the real valued function f(x) = - Vog1 (=T is (a,b), then 26 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "a - 1"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "a+1"
+      },
+      {
+        "id": "d",
+        "textEn": "a + 2"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, f(x) = ToB,a (27) :. Domain x - 1 1081/3 2 - x - 1 > 0 and → → → 2 - x x - 1 -1<0 2 - x x - 1 -2 + x 2 - x x - 1 2 - x → >0 < 1 2 - x <0 → 2x - 3 2 - x <0 Now, 3/2 2 Now, x € (1, ½) :. a = 1,b = g Now, 2b = 3 = a + 2"
+  },
+  {
+    "qNum": 3,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 27 + 7:12 + 12.17 + 17:22 + ... to 10 terms = k, then k =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Given, 2.7 12 • 17 12 ￾ 17 17 - 12 + 7 • 12 12 • 17 ‡+‡ -9×5 İž + - 7) +. 7+9x5) 12)=3( -52 + 10 terms. + 10 terms + 10 terms]"
+  },
+  {
+    "qNum": 4,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the system of simultaneous linear equations x + 1y - 2z = 1,x - y + 1z = 2 and x - 2y + 3z = 3 is inconsistent for 1 = 11 and 12, then 11 + 12 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "V5"
+      },
+      {
+        "id": "b",
+        "textEn": "-1"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Given, x + 1y - 2z = 1 x- Y + 1z = 2 And x - 2y + 3z = 3 : Given, system is inconsistent -2 D =0→ 1 -1 \\=0 -2 3 → 1(-3+21) - 1(3-1)-2(-2+1) =0 →21 -3-31 + 1+2=0 -21 23-2-1 =0= .11 + 12 = 1"
+  },
+  {
+    "qNum": 5,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The system of linear equation (sin 0)x + y - 2z = 0, 2x - y + (cos 0)z = 0 and -3x + (sec 0) y + 3z = 0, where 0 ‡ (2n + 1) ½, has non-trivial solution for",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "no value of 0"
+      },
+      {
+        "id": "b",
+        "textEn": "0 =nT + I,nEZ"
+      },
+      {
+        "id": "c",
+        "textEn": "0 = tan \" (1)"
+      },
+      {
+        "id": "d",
+        "textEn": "0 = tan -' (⅓)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Given, (sin 0)x + y - 2z = 0 2x - y + (cos o) z = 0 And -3x + (sec 0) y + 3z = 0 : system has non-trivial solution. 4 =0 sin 0 2 —2 —1 cos 0 = 0 sec 0 3 sin0(-3 - 1) - 1(6 + 3cos0) - 2(2sec0 - 3) = 0 → —4sin0 — 6 -3cos0 — 4sec0+ 6 = 0 →4sec0+3cos 0+ 4 sin 0 =0 → 4 + 3 cos 0 + 4 sin 0 cos 0 = 0 →4+з/1+cos20 + 2 sin 20 = 0 → 8 + 3 + 3 cos 20 + 4 sin 20 = 0 → 11 + 3 cos 20 + 4 sin 20 = 0 This equation has no solution because the maximum value of 4 sin 20 + 3 cos 20 is 5 . Since 5 + 11 + 0, there is no value of 0 that satisfies the equation."
+  },
+  {
+    "qNum": 6,
+    "subject": "MATHS",
+    "chapterEn": "Matrices",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "IfA= , then adj(adj(adj A))",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A-1"
+      },
+      {
+        "id": "b",
+        "textEn": "IA/A-1"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "2 A= : adj(adj A) = |A|-2A adj(adj(adj A)) = |adj A|'-≥ adj A =adiA=1111 (:11=- TAadj A)"
+  },
+  {
+    "qNum": 7,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The sum of all the roots of the equation -3 -2 (x- 2) 2 (x - 1) 3 = 0 is -1 1",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "13"
+      },
+      {
+        "id": "b",
+        "textEn": "2"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Given, -3 2 -1 -2 x-1 =0 1 x-2 3 →x(-6-(x-1)(x-2)) +3(-3-(x-1)) +2(-(x-2)+2) =0 → x (-6 -x +3x-2) +3(-3-x+ 1) +2(-x +2+2) = 0 →x(—x+3x—8) +3(—2—x) +2(4—x) =0 → -x3 + 3x2 - 8x - 6-3x +8- 2x =0 -3 :. Sum of roots = -1 = З."
+  },
+  {
+    "qNum": 8,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "One of the values of v24 - 70i + v-24 + 70i is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2 + 12i"
+      },
+      {
+        "id": "b",
+        "textEn": "12 - 22"
+      },
+      {
+        "id": "c",
+        "textEn": "- 12 + 22"
+      },
+      {
+        "id": "d",
+        "textEn": "- 12 - 2i"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "We have, z=V24 -70i + V -24 + 70г z2 = 24 - 70i + (-24 + 70i) +2V24 -70iv -24 + 70i = 2i(24 - 70i) = 2(24і + 70) = 4(12i + 35) z = V4V35 + 12i =2/‡/. Kez + z 1/2 1/2 = ‡2 35 +37) 1/2 +і( = ‡2(6 + і) = 1(12 1 2і) 35 +37 1/2"
+  },
+  {
+    "qNum": 9,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The set of all values of 0 such that 1-zisine is purely imaginary is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "{nП + (-1) \"1,nEz}"
+      },
+      {
+        "id": "b",
+        "textEn": "{x + (-1) ], nE%}"
+      },
+      {
+        "id": "c",
+        "textEn": "{nT + (-1) \"I,nEz}"
+      },
+      {
+        "id": "d",
+        "textEn": "{2nT I7, n€%}"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "-¿ cos 8 % = 1+2i sinø is purely imaginary .z + z = 0 1 - icos 0 1 + icos O → I + 2i sine + I - 2i sin 0 = 0 1 - 2isin0 - icos0 - 2sin 0cos 0 + 1 +i cos 0 + 2i sin 0 - 2 sin 0 cos 0 =0 (1 + 2i sin 0) (1 - 2i sin 0) → (2 - 4 sin 0 cos 0) = 0 → 2 sin 20 = 2 → sin 20 = 1 → sin 20 = sin 2 : 20=net (-1)InE= •+ (-І)»І 4,NEz."
+  },
+  {
+    "qNum": 10,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If cos a + cos ß + cos y = 0 = sin a + sin B + sin Y, then sin 2a + sin 2ß + sin 2y =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "cos(a+B) + cos(B+Y) + cos(Y+a)"
+      },
+      {
+        "id": "b",
+        "textEn": "cos' a + cos? B + cos'y"
+      },
+      {
+        "id": "c",
+        "textEn": "sin' a + sin? ß + sin' y"
+      },
+      {
+        "id": "d",
+        "textEn": "cos(2a-ß-7) +cos(2ß-y-a)+cos(27-a-ß)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "We have cos a + cos ß+ cos y =0 = sin a + sin ß + sin y Let a = cos a + i sin a b = cos ß + i sin ß c = cos y + isin y :a+b+c=(cosa+ cosB+cosy) +i(sin a + sin ß + sin y) a+b+c=0 anda-1+6-1+c1=0 : ab + bc + ca = 0 → cos(a +B) + cos(B+7) + cos(y+ a) =0 Nowa+6+c=(a+b+c)2 -2(ab + bc + ca) :: sin 2a + sin 2ß + sin 2y = 0"
+  },
+  {
+    "qNum": 11,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a is a root of the equation x? - x + 1 = 0, then (a+d) + (a +$)+ (a +I) + (a+I) +...t012 terms =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-32"
+      },
+      {
+        "id": "b",
+        "textEn": "32"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "16"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "x2 - x + 1 =0→ a .. a = -w → a = -w = -1 Now, (a + 1)3 + (a2 + 1)3 + ... to 12 terms = (=41)\" + (2+1) + (-1-1)3 +... +12 terms = [(1)3 + (1)3 + (-2)3 + (-1)3 +(-1)3 +(2)3]2 =0"
+  },
+  {
+    "qNum": 12,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the equations x2 + px + 2 = 0 and x2 + x + 2p = 0 have a common root, then the sum of the roots of the equation x2 + 2px + 8 = 0 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-3"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "6"
+      },
+      {
+        "id": "d",
+        "textEn": "-6"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "x + px + 2 = 0 x + x + 2p = 0 Let' a ' be the common root a + pa + 2 = 0 ả + a + 2p =0 a (p-1) + 2 -2p = 0 . a = 2 4+2p+2=0 2p = -6 P = -3 : Sum of roots of x2 + 2px + 8 = 0 (i.e., x2 - 6x + 8 = 0) is 6 ."
+  },
+  {
+    "qNum": 13,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If both roots of the equation x' - 5ax + 6a = 0 exceed 1 , then the range of' a 'is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(-1,0) U (25,00)"
+      },
+      {
+        "id": "b",
+        "textEn": "(25,00)"
+      },
+      {
+        "id": "c",
+        "textEn": "(-1,0)"
+      },
+      {
+        "id": "d",
+        "textEn": "R"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "x2 - 5ax + 6a = 0 : Both roots are greater than 2 . D≥0, 2a > 1,f(0) > 0 5a (5a)2 - 4(1) (6a) ≥0, 2 > 1,6a > º →a (25a-24) ≥0,a > 5,9 >0 . a Є 25,∞0)"
+  },
+  {
+    "qNum": 14,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a, ß, y and d are the roots of the equation x4 - 4x3 + 3x2 + 2x - 2 = 0 such that a and ß are integers and Y,o are irrational numbers, then a + 2,8 + y2 + 82 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "11"
+      },
+      {
+        "id": "d",
+        "textEn": "13"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "#-4 +38128-2-09 → x (x —1) - 3x (x — 1) + 2(x- 1) = 0 → (x— 1) (x\" - 3x\" + 2) =0 → (x - 1) [x(x- 1) - 2x(x- 1) - 2(x-1)] = 0 → (x-1)(x-1) (x?-2x-2) =0 .. a = 1,7 + б = 2 B = 1,Yồ = -2 :a+2ß+y+82 =1+2+(7+8)1-278 = 3+4+4 = 11"
+  },
+  {
+    "qNum": 15,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The equation having the multiple root of the equation x* + 4x3 - 16x - 16 = 0 as its roots is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x- + 2x - 3 = 0"
+      },
+      {
+        "id": "b",
+        "textEn": "x= - 3x + 2 = 0"
+      },
+      {
+        "id": "c",
+        "textEn": "x2+x -2 =0"
+      },
+      {
+        "id": "d",
+        "textEn": "x< - 4x + 3 = 0"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "We have, x* + 4x3 - 16x - 16 = 0 → x3(x — 2) + 6x(x — 2) + 12x(x — 2) + 8(x —2) = 0 → (x-2) (x3 +6x2+12x+8) =0 → (x-2) [x(x +2) +4x(x+2) +4(x+2)] =0 =(x-2) (x+2) (x2+4x+4)=0 → (x-2) (x+2)3 =0 :. Multiply roots is -2 . (a) x2 + 2x -3 =0 → (x+3) (x-1) = 0 (b) x2 -3x +2 =0 → (x-2)(x-1) =0 (c) x2+x-2=0 → (x+2) (x-1)=0 (d) x2 - 4x +3 = 0 → (x - 3)(x- 1) = 0"
+  },
+  {
+    "qNum": 16,
+    "subject": "MATHS",
+    "chapterEn": "Permutations and Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "There are 15 stations on a train route and the train has to be stopped at exactly 5 stations among these 15 stations. If it stops at atleast two consecutive stations, then the number of ways in which the train can be stopped is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1C5"
+      },
+      {
+        "id": "b",
+        "textEn": "15CS"
+      },
+      {
+        "id": "c",
+        "textEn": "15C5 -1105"
+      },
+      {
+        "id": "d",
+        "textEn": "C10-°C5"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "SI S2 S3 ..-..-...-.....- S14 S15 : Total number of ways in which train has stopped at exactly 5 stations = 15 C5 And total number of ways in which train has not stopped in consecutive stations X1 +x2+X3+X4+ X5+L=15-4=11 xi = number of station left before ¿th station x1 ≥ 0x2, x3, x4, x5 ≥ 1, and L = station left after 4 stations x1 + (x2 -1)+(x3 -1) + (x4-1) + (x5 -1) + L =11 - 4 = 7 .. Total number of solution = 7+5-1C6-1 =\"Cs : Required ways = 15 Cs - \"C5"
+  },
+  {
+    "qNum": 17,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Number of all possible ways of distributing eight identical apples among three persons is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "45"
+      },
+      {
+        "id": "b",
+        "textEn": "42"
+      },
+      {
+        "id": "c",
+        "textEn": "39"
+      },
+      {
+        "id": "d",
+        "textEn": "36"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Number of all possible ways of distributing eight identical apples among 3 persons is number of non-negative integral solution of equation is x + Y + Z = 8 ::8+3-1C3-1 = 1°Cг 10 × 9 =2×1 - = 45"
+  },
+  {
+    "qNum": 18,
+    "subject": "MATHS",
+    "chapterEn": "Permutations and Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Number of all possible words (with or without meaning) that can be formed using all the letters of the word CABINET in which neither the word CAB nor the word NET appear is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5040"
+      },
+      {
+        "id": "b",
+        "textEn": "4806"
+      },
+      {
+        "id": "c",
+        "textEn": "4800"
+      },
+      {
+        "id": "d",
+        "textEn": "5034"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The number of word in which \"CAB\" appear is CAB IN EI = 5! The number of word in which \"NET\" appear is NET CA BT = 5! The number of words in CAB and NET both appears = CAB NET 1 = 3 ! :. Required number of ways = 7! - (5! + 5! - 3!) = 5040 - (120 + 120 - 6) = 5040 - 234 = 4806"
+  },
+  {
+    "qNum": 19,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Numerically greatest term in the expansion of (2x - 3y)\" when ×=ź,У= - and n = 13 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "13•35.79"
+      },
+      {
+        "id": "b",
+        "textEn": "13•3+.7°"
+      },
+      {
+        "id": "c",
+        "textEn": "26-35.79"
+      },
+      {
+        "id": "d",
+        "textEn": "26• 31.79"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "For numerically greatest term in the expansion of (2x - 3y)\" r= n+1 1 + 39 14 x 9 9 + 49 13 + 1 = 14 1 + 19 1 + 126 58 :: r= 2 :. T3 will be numerically greatest term ::Із=13C½(2x)\"(—Зу)г 13 × 12 2 ×(2×])\"(-3×·)} = 13 x6x7\" x 72 =263579"
+  },
+  {
+    "qNum": 20,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If Co, C1, C2,..., C8 are the binomial coefficients in the expansion of (1 + x)°, then ) Zpz Cr = Cp-1 r=1",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "540"
+      },
+      {
+        "id": "b",
+        "textEn": "336"
+      },
+      {
+        "id": "c",
+        "textEn": "105"
+      },
+      {
+        "id": "d",
+        "textEn": "270"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "8-r+1 n-p+1 =→ (818+1)17)) - (2x9)3 =3×4×9×17-4×4×9×9 =4 × 9(51 - 36) = 36 × 15 = 540"
+  },
+  {
+    "qNum": 21,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "I [e+1){3+2} = =71 + b2+2, then a - b+c=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "1"
+      },
+      {
+        "id": "c",
+        "textEn": "3"
+      },
+      {
+        "id": "d",
+        "textEn": "2"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "x +3 bx + c (x+1) (x2+2) =x+1 +22+2 → x+3=a (x2+2) + (bx+e)(x+1) put x = -1 2 = a(3) → a = put x = 0 3 = 2a + c 4 c =3 -== 3 3 put x = 1 4 = Зa + (b + c)2 1=2+ (6+5)2 5 —2 1=6+ → 6 = 3 2 ::a-b+C=3 + 2 + 5 3 9 3 = 3"
+  },
+  {
+    "qNum": 22,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 3 sin 0 + 4 cos 0 = 3 and 0 # (2n + 1) ½, then sin 20 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "- 336 625"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "3 sin 0 + 4 cos 0 = 3 On squaring both sides, we get 79 sin? 0 + 16 cos? 0 + 24 sin 0 cos 0 = 9 → 9 + 7 cos' 0 + 24 sin 0 cos 0 = 9 → cos 0(7 cos 0 + 24 sin 0) = 0 → cose #0 o ‡ (2n+1)½ and 7 cos 0 + 24 sin 0 = 0 -7 tan O = 24 2 tan 0 :: sin 20 = I + tan2 0 2 × (žł) -14 × 24 1 + 376 625 -336 = 625"
+  },
+  {
+    "qNum": 23,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "cos 15° cos≥ 22½ - sin 75° sin? •52½ cos2 15° -cos2 75°",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "cos 15° cos? 22‡° -sin 75° sin? 524° cos' 15° -cos\" 75° = cos 15° (cos3 22+\" - sin 52‡) (:sin 75°=sin(90° -15\") cos' 15° -sin' 15° =cos 15° cos 15° (1+cos 45° - 1-cos 105°) = cos 30° cos 15° [cos 45° + cos (90 + 15°) 2 - (cos 15° cos 45° - sin 15° cos 15°) V5 = (2 cos 15° cos 45° - 2 cos 15° sin 15°) 2V3 1 •¡cos (60°) + cos 30° - sin 30°] 2v3"
+  },
+  {
+    "qNum": 24,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "16 sin 12° cos 18° sin 48° =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "V10-2v5"
+      },
+      {
+        "id": "b",
+        "textEn": "V10+2v5"
+      },
+      {
+        "id": "c",
+        "textEn": "V5 -1"
+      },
+      {
+        "id": "d",
+        "textEn": "V5+1"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "16 sin 12° cos 18° sin 48° = 16 sin 12° sin 72° sin 48° = 16 sin 12° sin (60 + 12°) sin (60° - 12°) 16 - sin 3 (12°) = 4 sin 36° 4 4V10-2V5 10 - 2v5 4"
+  },
+  {
+    "qNum": 25,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Number of solutions of the equation sin? 0 + 2 cos' 0 - V/3 sin 0 cos 0 = 2 lying in the interval ( -т, т ) is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2"
+      },
+      {
+        "id": "b",
+        "textEn": "3"
+      },
+      {
+        "id": "c",
+        "textEn": "4"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "sin2 0 + 2 cos' 0 - V3 sin 0 cos 0 = 2 → 1 + cos-e - V3sin 0cos 0 = 2 → 1 + cos 20 - V3 sin 20 - 2 = 0 → cos 20 - V3sin 20 = 1 Divide by V 12 + (-V3)2 = V4 = 2 on both sides → [cos 20 - · sin 20 = 1 → cos (20+]) =1 → 20+ 3 = 2nn ‡ 3,nE4 If 20 + 3 = 2nт + 3 → 0 = nП, n Є Z If 20 + 1 = 2nт - 3 → 0 = nт - 5, n Є Z ForO = nп, ifn = 0,0 = 0 € (-П, п) ForO = nт - 3, ifn = 0,0 = } € (-П, П) ifn = 1,0 = П - 3 = 3 € (-П,П) : Solutions are 0, -, 3 → Number of solutions = 3"
+  },
+  {
+    "qNum": 26,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 0 ≤ x < 4, then the number of values of x satisfying the equation tan -(2x - 1) + tan -1 2x = tan-14x - tan-1(2x + 1) is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "2"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "tan ' (2x - 1) + tan -1 2x =tan '4x - tan- (2x +1) → tan ' (2x - 1) + tan -'(2x + 1) =tan-'4x - tan-'2x → tan -1 = tan -1 → tan -1 2x - 1 + 2x + 1 1 - (2x - 1) (2x +1)) 4x - 2x 1 + (4x) (2x), 4x = tan -1 1 - 4x2 + 1 2x 1 + 8x2 2x 1 + 8x2 4x 2 - 4x2 x = 0 1 -x2 = 1+ 8x2 x2=0 →x =0 : Only one solution."
+  },
+  {
+    "qNum": 27,
+    "subject": "MATHS",
+    "chapterEn": "Hyperbolic Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If sinh - x = cosh -' y = log(1 + V2), then tan - (x + y)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "67‡°"
+      },
+      {
+        "id": "b",
+        "textEn": "75°"
+      },
+      {
+        "id": "c",
+        "textEn": "22‡°"
+      },
+      {
+        "id": "d",
+        "textEn": "15°"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "sinh -1 x = cosh -1 y = log(1 + V2) sinh - x = 1og(1 + V2) 1og (x+Vx +1) = 10g(1+V2) x= 1 And cosh-' y = log(1 + V2) → log (y+ Vy-I) =log(1+Vž) ￾￾ y = V2 Now, tan -' (x + y) = tan '(1 + V2) = 67.5°"
+  },
+  {
+    "qNum": 28,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In a LABC, if c' - a' = b(V3c - b) and b½ - a' = c(c - a) then, LABC",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "30°"
+      },
+      {
+        "id": "b",
+        "textEn": "60°"
+      },
+      {
+        "id": "c",
+        "textEn": "45°"
+      },
+      {
+        "id": "d",
+        "textEn": "90°"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "c - ả = V3bc - 62 62+c-a 2bc - = VЗbc 2bc cOSA = ·½ → A = 30° b - ả = ẻ - ac c + ả - b = ac ởtả-b =½ 2ac cos B = ¿ B = 60° LA+LB+LC=180° LC = 180° - 30° - 60° = 90°"
+  },
+  {
+    "qNum": 29,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Let ABC be a triangle right angled at B. If a = 13 and c = 84, then r+R=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "42.5"
+      },
+      {
+        "id": "b",
+        "textEn": "169"
+      },
+      {
+        "id": "c",
+        "textEn": "98"
+      },
+      {
+        "id": "d",
+        "textEn": "48.5"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Gіven, LB = 90°, a = 13, c = 84 b=85 c=84 B a=13 C =á+c - = 7225 85 × 13 x 84 13+84+85 13 × 84 182 13 × 6 13 = 6 R = 2 85 2 = 42.5 :.r + R = 6 + 425 = 48.5"
+  },
+  {
+    "qNum": 30,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a = (x + 2y - 3)Î + (2x - y + 3)j and b = (3x - 2y)î + (x - y + 1)) are two vectors such that a = 2b, then У - 5x =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "10"
+      },
+      {
+        "id": "b",
+        "textEn": "-10"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "-8"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Given, a = (x + 2y - 3) i + (2x - y + 3)j b = (3x - 2y) i + (x - y + 1)j .' a = 2b : x + 2y - 3 = 2(3x - 2y) x + 2y - 3 = 6x - 4y 5x - 6у + 3 = 0 And 2x -y+3 = 2(x-y+1) 2x - y + 3 = 2x - 2y +2 y = -1 (Using Eq. (i)) Y - 5x = -1+9=8 ... (ż)"
+  },
+  {
+    "qNum": 31,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "71 - 49 + 7k, Î - 6f + 10k, -1 - 3j + 4k, 51 - § + k are the position vectors of the points A, B, C and D respectively. If pi + gf + rk is the position vector of the point of intersection of the diagonals of the quadrilateral ABCD, then p + q + r =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4"
+      },
+      {
+        "id": "b",
+        "textEn": "5"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Position vectors of A, B, C and D are a = 7ì - 4j + 7k b =î— 6j + 10k C = -1 - 3j + 4k d = 51 - j + k respectively. : Let point of intersection of AC and BD be P D(d) A(a) : Position of vector of P is (1cta A+I/or ud + b -1i - 31j + 41K + 7Î - 4Î + 7K 1+1 = 54i - MỀ + MK +1 - 6ồ + 10k p+ 1 -1+7 5p + 1 ^+1 (C) B(b) →-X4+74-1+7=5X4+1+54+1 614 + 21 -2p = 6 3xp + 1 - M =3 ... (2) -31 -1 = -1-6 ^+1 4+1 →-314 - 44 - 31 -4 = -14 - 61 - м -6 21p - 31 + 3 p = 2 ... (ii) 41 +7 1+1 -= H + 10 →4X4 +7+74+41=Xu+101+1+10 31н - 61 + 6p = 3 1f - 21 + 2p = 1 ... (222) 1(н -2) = 1 -24 1 -2f 1= H-2 By Eq. (i) 3p 1- 2н 1 - 24 - н =3 4-2 1 н -2 → 3м - 6н +1 - 2н-н' + 2м = 3м-6 → H = +1 Ifu = 1, 1= 1andu=-1, = -1 :. Position vector of P= (-1 +7)і + (-31-4)§ + (41 +7)k ^+1 -1+7-31-4+41+7 :ptqtr ^+1 10 =X+1 = 5(At 1 = 1)"
+  },
+  {
+    "qNum": 32,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a = Î + V11j - 2k and b = Î + v11j - 10k are two vectors, then the component of b perpendicular to a is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3Î - V11Î - 4K"
+      },
+      {
+        "id": "b",
+        "textEn": "Î-V11}-5K"
+      },
+      {
+        "id": "c",
+        "textEn": "-(Î+ V11) + 6K)"
+      },
+      {
+        "id": "d",
+        "textEn": "-5î + v1Ij + 3k"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Given, a = i + v11j - 2k, b =Î+ V11j- 10k : component of b perpendicular to a is b - (a • b)â = (î+ V11}- 10k) (G+V118-2k) . (Î+ V115 - 10K) 1+V11j-2k (1 + 11 + 20) (Î+ V119- 2k) = i + v11j - 10k - =i+ V11j + v11j - 2k) =—k— 2(Î+V11k—2k) =-(і+ v11j —6k +6k)"
+  },
+  {
+    "qNum": 33,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Let a = Î + 2j + 2k and b = 2î - § + pk be two vectors. If (a, b) = 60°, then p =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "VT 3V2"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Given, a = Î + 2§ + 2k and b = 21 - § + pk a • b = |a||b|cos 0 (2-2+2p) =V9v5+p2-cos60° 2p=3V5+p2 → 4p =3V5+pz → 16p> = 9 (5 + p\") → 16pг = 45 + 9pг 45 → 7p=45→p=7 3V5 → p = VT"
+  },
+  {
+    "qNum": 34,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Let 71 be the plane determined by the vectors Î + j. Î + k and 72 be the plane determined by the vectors j - k, k - i. Let a be a non-zero vector parallel to the line of intersection of the planes 71 and 72. If b = Î + j - k, then the angle between the vectors a and b is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "cos\" (V})"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "cos-' (t)"
+      },
+      {
+        "id": "d",
+        "textEn": "cOs1 (·ž)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "For T1, n1 = a x b where, a = i + j b=i+k i j k 1 =Î-Î—k For 72, n2 = c × d where e = j - k d =k-Î i n2 = -1=Î+j+k 1 -1 0 Parallel vector line of intersection of 71 and 72 a = n1 x n2 n2 = 1 -1 1 k - 1 1 = i(-1 + 1) -j(1 + 1) + k(1 + 1) = -2j + 2k Andb=i+j-k a•b • cos 0 = a|b -2 - 2 V4+4V3 2V2v3 2 0 = cos -"
+  },
+  {
+    "qNum": 35,
+    "subject": "MATHS",
+    "chapterEn": "Measures of Dispersion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The variance of the discrete data 3, 4, 5,6, 7,8, 10, 13 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "7.5"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "9.5"
+      },
+      {
+        "id": "d",
+        "textEn": "9"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Data x; : 3,4, 5, 6,7, 8,10, 13 Exi = 3 +4 + 5 + 6 + 7+ 8 + 10 + 13 = 56 Ex? = 9 + 16 + 25 + 36 + 49 + 64 + 100 + 169 = 468 Variance Ex} n 468 (56) -585-49-95"
+  },
+  {
+    "qNum": 36,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a number x is drawn randomly from the set of numbers {1,2,3,....,50j, then the probability that number x that is drawn satisfies the inequation x + < 11 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "50"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "S = {1,2,..., 50} *x + 10 - < 11 x2 - 11x + 10 ≤ 0 (x—10)(x—1) ≤O x € |1, 10] 10 :. Required probability = 50 1 5"
+  },
+  {
+    "qNum": 37,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a coin is tossed seven times, then the probability of getting exactly three heads such that number two heads occur consecutively is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "1ź8"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "7 Toss - 3 Head 4 Tails • Required probabliry - *cs (2)' = 10 × 128 = 64"
+  },
+  {
+    "qNum": 38,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Two cards are drawn randomly from a pack of 52 playing cards one after the other with replacement. If A is the event of drawing a face card in first draw and B is the event of drawing a clubs card in second draw, then P #)=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Step 1: Find Probability of Drawing a Face Card First (P(A)) There are 12 face cards in a deck of 52 cards. So, P(4) = 52 = 13 • Step 2: Find Probability of Drawing a Club Card Second (P(B)) There are 13 clubs in the deck. So, P(B) = 52 = 4. Step 3: Find P (4) (Probability of Not Drawing a Club in Second Draw Given First Card is Face Card) We use the formula for condlitional probability: P (4) = PBA) The draws are independent, so P(BN A) = P(B) • P(A). This means P (4) = P(B) P(A) = P(B). We already have P(B), so P(B) = 1 - P(B) = 1 - 1 = 1."
+  },
+  {
+    "qNum": 39,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If X is a random variable with probability distribution P(X=k)=(2k+3)c , k = 0,1,2,..... to ∞, then P(X = 3) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "2k + 3 P(X = k) = → P(X = k) = 1 K=0 2k + 3 → • c = 1 K=0 00 s=≥ K=0 2k + 3 Зк → S = → → ￾S = - 2S 3 5 7 - + 32 + 33 +... 7 + +... 33 1 1 • +.•) =3+2 =3+1 → 1- 3 2S =4→S=6 :. 6c=1→c=б 6+3 Now, P(X = 3) = 33 1 1 • = 18*"
+  },
+  {
+    "qNum": 40,
+    "subject": "MATHS",
+    "chapterEn": "Random Variables and Probability Distributions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a possion variate X satisfies the relation P(X = 3) = P(X = 5), then P(X = 4) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "50 Bev20"
+      },
+      {
+        "id": "b",
+        "textEn": "20000 3e20"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "25 Зevz0"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": ": P(X = K) = K! P(X = 3) = P(X = 5) e>13 → - = З! 5! 120 → 1= = 20 6 →1 = V20 = 2v5 e-111 :. P(X = 4) = 4! 400 50 24e2v5 Bezv5 e-2v5 ,(V20)* 24"
+  },
+  {
+    "qNum": 41,
+    "subject": "MATHS",
+    "chapterEn": "Locus",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The equation of the locus of a point, which is at a distance of 5 units from a fixed point (1, 4) and also from a fixed line 2x + 3y - 1 = 0 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9x' + 12xy + 4y? - 30x - 108y + 222 = 0"
+      },
+      {
+        "id": "b",
+        "textEn": "9x2 - 12xy + 4y' - 30x - 98y + 220 = 0"
+      },
+      {
+        "id": "c",
+        "textEn": "9x2 + 12xy + 4y? - 22x - 108у + 222 = 0"
+      },
+      {
+        "id": "d",
+        "textEn": "9x2 - 12xy + 4y? - 22x - 98y + 220 = 0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "5 o (x,у) 5 (1, 4) → (x-1)2 + (y-4)2 = (2x + Зу - 1)* (4+9) → (x? + y? - 2x - 8y + 1 + 16) (13) = 4x' + 9y? +1 + 12xy - 6y - 4x → 9x2 + 4y' - 12xy - 22x - 98y + 220 = 0"
+  },
+  {
+    "qNum": 42,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 2x2 + xy - 6y? + k = 0 is the transformed equation of 2x2 + xy - 6y? - 13x + 9y + 15 = 0 when the origin is shifted to the point (a, b) by translation of axes, then k =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "21"
+      },
+      {
+        "id": "d",
+        "textEn": "15"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Now, equation 2x2 + xУ - 6y2 + k = 0 Old equation 2x3 + xу - 6у2 - 13x + 9у + 15 = 0 Origin is shifted to (a, b) 2(x-a) +(x-a) (y-6)-6(у-6)2 -13(x-a) +9(y-6) +15=0 :. Coefficient of x = 0 4a + b - 13 = 0 ... (ż) Coefficient of y = 0 a - 126 + 9 = 0 ... (22) Solving Eqs. (1) and (i1) we get a = 3 and b = 1 : Constant → k = 2a2 + ab - 662 - 13a + 96 + 15 Put a = 3 and b = 1 k=0"
+  },
+  {
+    "qNum": 43,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The line L = 6x + 3y + k = 0 divides the line segment joining the points (3,5) and (4,6) in the ratio -5 : 4. If the point of intersection of the lines L = 0 and x - y + 1 = 0 is P(g, h), then h =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2g"
+      },
+      {
+        "id": "b",
+        "textEn": "2g - 1"
+      },
+      {
+        "id": "c",
+        "textEn": "3g"
+      },
+      {
+        "id": "d",
+        "textEn": "9+ 1"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "5 4 A(3,5) A(4, 6) Point P = -20 + 12 30 + 20 -5+4' -5+4 = 1' -1) = (8,10) : P lies on line 6x + 3y + k = 0 6(8) + 3(10) + k = 0 k = -78 : Equation of line 6x + 3y - 78 = 0 → 2x + y - 26 = 0 :: Point of intersection of 2x + y - 26 = 0 and x - y + 1 = 0 is (g, h) = (8,9) g-h+1 =0 h=g+ 1"
+  },
+  {
+    "qNum": 44,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A straight line through the point P(1,2) makes an angle 0 with positive X-axis in anticlockwise direction and meets the line x + V3y - 2V3 = 0 at Q. If PQ = ¿, then 0 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "1 x-1=‡=COSO y-2=‡-sin0 r = 1/2 P(1,2) cos 0 x = + + 1 2 sin 0 y = + +2 2 ::. 0 lies on line x + v3y - 2v3 = 0 cos 0 V3 ‡ +1+ -sin O + 2v3 - 2v3 = 0 2 2 V3 → ‡ 2 -sin O + = cosB) = -1 → sin (0 +7) = +1 → 6 = 2 • or - 2 -2т → 0 = or 3 3"
+  },
+  {
+    "qNum": 45,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The lines x - 2y + 1 = 0, 2x - 3y - 1 = 0 and 3x - y + k = 0 are concurrent. The angle between the lines 3x - y + k = 0 and mx - 3y + 6 = 0 is 45°. If m is an integer, then m - k =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-6"
+      },
+      {
+        "id": "b",
+        "textEn": "18"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "-18"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "4,x-2у+1=0 ~ L,2x-3y-1=0 Lз3x - y+k=0 - >Concurrent —2 1 -3 -1 k → 1(-3k - 1) + 2(2k+3) + 1(-2 +9) = 0 →-3k - 1+ 4k + 6+7=0 → k = -12 L1 : 3x - У + k = 0 → 3x - y - 12 = 0 → m1 = 3 Lг : тx - 3у + 6 = 0 m → m2= tan 0 = tan 45° = m1 - m2 1 + mim2 3 - · 1+m"
+  },
+  {
+    "qNum": 46,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If tan -1(2v10) is the angle between the lines ax2 + 4xy - 2y? = 0 and a € 4, then the product of the slopes of given lines is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "ax2 + 4xy - 2y' = 0,h = 2a 2vh2 - ab tan 0 = a+b 2v4+ 2a → 2v10 = a - 2 4 + 2a → 10 = (a -2)2 → 5 (a3-1a+4) = a+2 → 5a' - 21a + 18 = 0 5a2 - 15a - 6a + 18 = 0 → 5a(a —З)—6(a—З)=0 a = 3,a = 5 . aEZ . a=3 a 3 .: mim2 = Б= -2 -3 2"
+  },
+  {
+    "qNum": 47,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the equation of the circumcircle of the triangle formed by the lines L1 =x + y = 0, Lг=2x+у—1=0,Lз=x—3у+2=0іs \\ıL1L2 + 12LгLз + 1зIз[1 = O, then 7½ + À¿ =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "4"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "L1 : x + Y = 0 L2 : 2x + y - 1 = 0 Lз : x - 3y + 2 = 0 Now, equation of circumcircle A1L142 +A24243 + 134341 =0 Л1(× + У) (2x + У - 1) + 12(2x + У - 1) (x-Зy+2) +13(x-3y+2)(x+y) =0 Coefficient of x2 = Coefficient of y? 211 + 212 + 13 = 11 -312 -313 11 + 512 + 41з = 0 512 = -11 -413 ... (i) Coefficient of xy = 0 311 - 512 - 213 = 0 512 = 311 - 213 ... (22) From Eqs. (i)and (11), :. -11 - 413 = 311 - 213 411 = -213 13 = -211 A1 And 512 = -11+811 =711 12=5→ =} : 1 +x =7×7-2=5-2=3"
+  },
+  {
+    "qNum": 48,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A circle C touches A-axis and makes an intercept of length 2 units on Y-axis. If the centre of this circle lies on the line y = x + 1, then a circle passing through the centre of the circle C is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x' +y' - 2x - 4y +1 =0"
+      },
+      {
+        "id": "b",
+        "textEn": "x2 + y2 - 26x - 20y + 19 = 0"
+      },
+      {
+        "id": "c",
+        "textEn": "x' + y - 20x - 26y + 19 = 0"
+      },
+      {
+        "id": "d",
+        "textEn": "x2 +y + 2x - 4y +1 =0"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Xintercept = U Y intercept =2 Centre lies on y = x + 1 Let equation of circle x'+y' + 2gx + 2fy+c=0 Centre (-9,-f) → -f = -g + 1 f =g-1 \"intercept = 2v g - c = 0 g=C Yintercept =2Vf2-c=2 → f2 -c=1 ... (2) f2 - 9 = 1 (f - 9) (f + 9) = 1 f+g = -1 ::J = -1, g = 0 : Centre is (0, 1). Which satisfies [: f-g =-1] x2 + y2 - 26x - 20y + 19 = 0"
+  },
+  {
+    "qNum": 49,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If m1, m2 are the slopes of the tangents drawn through the point (-1, -2) to the circle (x - 3)½ + (y - 4)½ = 4, then v3 |m1 - m2| =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1"
+      },
+      {
+        "id": "b",
+        "textEn": "2"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "4"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "(-1,-2)* Let equation of tangent be У+2 = m(x +1) → тx -y+ т -2 = 0 :. 1 st distance from centre = radius 3m - 4 + m - 2 v1+m2 =2 → (4m -6)2 = 4(1+m') → 3т2 - 12m + 8 = 0 ::V3|m1-m2|=V3VD a = V3V144-4×8×3 4 xV3 =4"
+  },
+  {
+    "qNum": 50,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A line meets the circle x2 + y½ - 4x - 4y - 8 = 0 in two points A and B. If P(2, -2) is a point on the circle such that PA = PB = 2, then the equation of the line AB is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2x + 3y = 0"
+      },
+      {
+        "id": "b",
+        "textEn": "3x + 2y = 0"
+      },
+      {
+        "id": "c",
+        "textEn": "2x + 3 = 0"
+      },
+      {
+        "id": "d",
+        "textEn": "2y+3 =0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "P (2,-2) B O (2,2) : PA = PB ДOAP= ЛOPB. (O is centre of circle x' +y' - 4x - 4у - 8 = 0 r=V4+4+8=4) : Equation of circle at P and radius 4 is (x-2)2+ (y+2)2=22 :. AB is common chord : Equation is S1 - S2 = 0 (x3+33-4x-44-8) - (x3+33-4x+4y+4+4-4) =0 → -8y - 8 - 4 = 0 → 8y + 12 = 0 2y+3 = 0"
+  },
+  {
+    "qNum": 51,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the centre (a, ß) of a circle cutting the circles x2 + y? - 2y - 3 = 0 and x2 + y? + 4x + 3 = 0 orthogonally lies on the line 2x - 3y + 4 = 0, then 2a + ß =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "-3"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": ": If two circles cut orthogonally. → 29192 + 2f1f2 = C1C2 S1 : x2 +y - 2y-3 =0 S2:x2+y+4x+3=0 S3 : x' + y' - 2ax - 2,ßx + c = 0 → centre (a,ß) ::2(-a) (0) +2(-ß)(-1) =c-3 2ß = c -3 And 2(-a) (2) + 28(0) = c + 3 -4a = c+ 3 → 4a = -c -3 On adding Eqs. (i) and (ii), we get → 4a + 2,3 = -6 2a + ß = -3 ... (i) ... (22)"
+  },
+  {
+    "qNum": 52,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The radius of a circle C1 is thrice the radius of another circle C2 and the centres of C1 and C2 are (1,2) and (3, -2) respectively. If they cut each other orthogonally and the radius of the circle C1 is 3r, then the equation of the circle with r as radius and (1, -2) as centre is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x' +y' - 2x +4y -3 =0"
+      },
+      {
+        "id": "b",
+        "textEn": "x2 +y3 - 2x + 4y +7=0"
+      },
+      {
+        "id": "c",
+        "textEn": "x'+y - 2x +4y-7=0"
+      },
+      {
+        "id": "d",
+        "textEn": "x2+y2 - 2x + 4y + 3 =0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Circle C1 → radius r1, 01(1,2), r1 = 3r' Circle C2 → radius r2, O2(3, -2), r2 = r' C1 and C2 cuts orthogonally rі + Tź = 010г → (3r)3 +812 =23+42 10p2 = 20 → p' = 2 : Equation of required circle → (x-1)' + (y +2)2 = 2 → x2 +y' - 2x + 4y +3 =0"
+  },
+  {
+    "qNum": 53,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the normals drawn at the points P (4, 2) and Q(3,3) on the parabola y½ = 3x intersect again on y½ = 3x at R, then R =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(12,6)"
+      },
+      {
+        "id": "b",
+        "textEn": "(7,-ž)"
+      },
+      {
+        "id": "c",
+        "textEn": "(Ť6,₫)"
+      },
+      {
+        "id": "d",
+        "textEn": "(T2,-=)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Given, y- = 3x Differential w.r.t. x, we get 241 = 3 → d = Žy Slope of tangent at (21,Y1) = mt = 291 Slope of normal = mn = -3 : Equation of normal У - У1 = -231 (x-x1) 3 Put (x1,Y1) = → У - - 2 4'2/ 2 (Ґ) 3 (ž—ž) → У+X=‡+ 2 = 9 4 → 4x + 4y = 9 ... (2) From Q(3,3) -2× 3 У - 3 = •(x - 3) → y + 2x = 9 ... (żi) From Eqs. (i) and (ii), we get x= 1,y== :: R= (1,ž)"
+  },
+  {
+    "qNum": 54,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 0 is the acute angle between the tangents drawn from the point (1,5) to the parabola y? = 9x, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5<O<T"
+      },
+      {
+        "id": "b",
+        "textEn": "}<0<="
+      },
+      {
+        "id": "c",
+        "textEn": "O<O<T"
+      },
+      {
+        "id": "d",
+        "textEn": "*<0<}"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "y' = 9x → a =} Equation of tangent to parabola a У = тx + - m 9 → y=тx+ 4m Since, tangents are drawn from point (1, 5) → 5 =m + 1m 4m2 - 20m + 9 = 0 m = 20+v400-141 = 20+16 → m = .. tan 0 = m1 - m2 1+ mIm2 1+ 9 16 = 13 - ~ 1.23 16 → 1< 13 < V3 → tan 4 < tan 0 < tan 3 I<0<}"
+  },
+  {
+    "qNum": 55,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Let P be a point on the ellipse + · = 1 and let the perpendicular drawn through P to the major axis meet its auxiliary circle at Q. If the normals drawn at P and Q to the ellipse and the auxiliary circle respectively meet in R, then the equation of the locus of R is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x\" + y' = 5"
+      },
+      {
+        "id": "b",
+        "textEn": "x' + y' = 13"
+      },
+      {
+        "id": "c",
+        "textEn": "x' + у' = 25"
+      },
+      {
+        "id": "d",
+        "textEn": "x' + y' = 1"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "We have, a = 3,6 = 2 P(3 cos 0, 2 sin e) (-3,0) Equation of normal at P. c358 - in6 =5 ... (i) Equation of auxiliary circle x' + y' = 13 : Normal of circle passes through centre :: Q = (3 cos 0,3 sin 0) Normal at Q to circle y = xtane → x=ycotd ... (22) Solving Eqs. (i) and (ii), we get y = 5 sin e x = 5 cos 0 (0,2) Q(3 cos0. 3 sinO) P(3\\cos0, 2 sin0) {(3,0) : Locus of Ris x2 + y = 25"
+  },
+  {
+    "qNum": 56,
+    "subject": "MATHS",
+    "chapterEn": "Parabola, Ellipse and Hyperbola",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The mid-point of the chord of the ellipse x? + ? = 1 formed on the line y = x + 1 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "($,ž)"
+      },
+      {
+        "id": "b",
+        "textEn": "(-5,5)"
+      },
+      {
+        "id": "c",
+        "textEn": "(5,5)"
+      },
+      {
+        "id": "d",
+        "textEn": "(-5,-3)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Let mid-point of chord be P (x1, 31) : Equation of chord to ellipse x2 + · = 1 is T = S1 XXІ + УУ1 - 1 = x} + - 1 4 XX1 + УУ1 = xІ + 4 Given, x - y = -1 4 X1 x} + Ÿ —1 У1 = -4x1 ... (i) And -x1 = x} + ·í By Eq. (i) - x1 =x1+ 4x1 → 5x1=-X1 x1 =5^ 4 - and y1 =5"
+  },
+  {
+    "qNum": 57,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the tangent drawn at the point P(3V2,4) on the hyperbola = 1 meets its directrix at Q(a, ß) in fourth quadrant, then ß=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5V5-9"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "12V2-20"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Tangent at P(3v2,4) on hyperbola · - = 1 is T = 0 2(3V2) - (1) = 1 V½_·=1 → 4v2x - 3y - 12 = 0 a = 3,b = 4 → e = V1 + = } Equation of directrix → x = ‡e. ... (2) 9 x= ‡ 5 9 at x = 5 → y = 12v2 - 20 y = 4v 2x - 12"
+  },
+  {
+    "qNum": 58,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If m : n is the ratio in which the point (5, -5, g) divides the segment joining the points (2, p, 2) and (p, -2, p), where p is an integer than 3m+n 3п",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2p"
+      },
+      {
+        "id": "b",
+        "textEn": "3p"
+      },
+      {
+        "id": "c",
+        "textEn": "4p"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Let m = 1 (2. p. 2) (8/5.-1:5.8:5) (p. -2, p) p1+2 1+1=5 5p\\ + 10 = 81 + 8 5p1 - 81 = -2 1(8 - 5p) = 2 ... (2) -2A+P == 1+1 -101 + 5p = -1 - 1 → 5p + 1 = 91 1= 5p +1 ... (22) 9 1p+2 ... (2ii) ^+1 Solving Eqs. (i) and (ii), we get (51) (8-5p) =2 → (5p + 1) (8 - 5p) = 18 → 40p - 25pг + 8 - 5p - 18 = 0 → -25pz + 35p - 10 = 0 → 5p2 - 7p +2 =0 :. p=1 1 = 5+1 = = 1. : m =1: =m +3 =≤+]=1=p (:PEZ)"
+  },
+  {
+    "qNum": 59,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If (a, ßy) is the foot of the perpendicular drawn from a point (-1,2, -1) to the line joining the points (2, -1,1) and (1,1 - 2), then a + ß+ Y=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "P (-1,2,-1) A (2,-1,-1) Let M be the foot of perpendicular M = (1+1,1н,-2+1) •: PM • AB = 0 (1÷2+1)0)+(Ầ÷1 -2) (-2) + ::21+3-2(-1-3) +3(-1+2) =0 →21+3+21+6-31+6=0→1=-15 1+2+1-1-21+1 ::a+B+y= 1+1 2 2 -1 =T+1 -15+1=7 M (a,ß.Y) B (1,1,-2) -21+1+1)3=0 1+1"
+  },
+  {
+    "qNum": 60,
+    "subject": "MATHS",
+    "chapterEn": "Plane",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If A(2,1, -1), B(6, -3,2), C(-3, 12, 4) are the vertices of a ДABC and the equation of the plane containing the AABC' is 53x + by + cz + d = 0, then b+c - =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-5"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "4"
+      },
+      {
+        "id": "d",
+        "textEn": "-15"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Equation of plane containing A(2,1, -1), B(6, -3,2)C(-3, 12, 4) is x-2 y-1 z+1 = 0 9 -15 -2 → (x-2) (8+45) - (y-1) (-8-27) + (z+1)(-60+36) =0 → 53x - 106 + 35y - 35 - 24z - 24 = 0 → 53x + 35y - 24z- - 165 = 0 d - 165 165 - 15 b+c 35 - 24 11"
+  },
+  {
+    "qNum": 61,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If ‹x} = x - x], where x] is the greatest integer ≤ x and cos-'(1-{x}2) sin (1-{x}) lim x→0 {x{-{x}4 = 0, then tan e",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "1"
+      },
+      {
+        "id": "c",
+        "textEn": "V3"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "cos-1 (1 - {x}2) sin-(1 - {x}) lim x→0 {x} (1 - {x}3) Ifx →0 ,{x} =1+x cos-'(1- (1+x)?) sin '(1- (1+x)) → lim x→0 (1+ x) (1- (1+x)) cos (-x2 - 2x) sin-(-x) = lim x→0- (1 + x) (-x) (x2 + 3x +3) = cos-10 13 0= І 1 → tan 0 = 6 V3"
+  },
+  {
+    "qNum": 62,
+    "subject": "MATHS",
+    "chapterEn": "Limits and Continuity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "For a ‡ 0 and 6 ‡ 0, if the real valued function f(x) = Va(6254 x)-5 is і625+bx-5 continuous at x = 0, then f(0) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "• f(x) is continuous at x = 0 :. f(0) = lim (a(625+x)1/5-5 x→0 (625+bx)1/4-5 at x = 0 (625a)1/5-5 (limit exist only when (625a) 1/5 - 5 = 0 a =5) Using L'Hospital rule, #(a(625+x)13).a f(0) = lim x→0 1(625 + bx)-3/4.6 5 (a• 625) -5a 4 (55)-4/5 ·(625)-3/46 5 (51)-3/4 4•5-4 4 5-3.6 = 56"
+  },
+  {
+    "qNum": 63,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If 3\"y\" = x3y, then the value of « at x = 1 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-3"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Зґуї = xЗУ ... (2) Atx = 1 → 3у = 1→у = з Taking log both sides in Eq. (1), we get → 1og 3* + logy\" = log x3y → xlog 3 + xlogy = 3ylog x Differential w.r.t. x, we get log3 + yde + 1ogy = + 31ogx- d Put x = 1,y = ⅓. 106 3 + 3 4 + 105 ] = 3 × ] + 3106 1 4 → з dy =1 dx → dy 1 dx"
+  },
+  {
+    "qNum": 64,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The value of x at which the real valued function f(x) = 7|2x + 1| - 19|3x - 5| is not differentiable is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1,-1"
+      },
+      {
+        "id": "b",
+        "textEn": "0,1"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "f(x) = 7|2x + 1| - 19|3x - 5| • -7(2x + 1) + 19(3x - 2), x < -= f(x) = < 7(2x + 1) + 19(3x - 5), -= ≤ x < 3 (7(2x + 1) - 19(3x - 5), x ≥ 3 43x - 102,x ≤ 2 f(x) = 71x- 88,-= ≤x < 3 -43x + 102,x ≥ 3 (43,x < ž f' (x) = 43 71,½<x< } -43,x > ⅓ :. f(x) is differentiable x = 2,3"
+  },
+  {
+    "qNum": 65,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If y = (1 - x?) tanh - x, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2xy"
+      },
+      {
+        "id": "b",
+        "textEn": "(1+x?)\""
+      },
+      {
+        "id": "c",
+        "textEn": "(X+У)"
+      },
+      {
+        "id": "d",
+        "textEn": "-(-22)2"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "y = (1 -x2) tanh-x dy = (1-x) I-x2 + tanh-x(-2x) = 1 - 2x tanh- (x) ď'y 2x = -2tanh-x - dx≥ 1 - x2 2(1 - x3) tanh -1x + x 1 - x2 -2- (Y+ x) 1 - x2"
+  },
+  {
+    "qNum": 66,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If f(x) = 10g(x2-2c+1) (x2 - 3x + 2), x € R - [1,2] and x ‡ 0, then f'(3) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "1oge 4"
+      },
+      {
+        "id": "d",
+        "textEn": "logie"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "f(x) = 10g(x3-22+1) x2 - 3x + 2 = 1og(x-1)½(x - 2)(x -1) 1 -log(x-ı)(x-2)(x—1) →(x) = ½(1+ 108(0-3)) → f'(x) = ≥ 1/108(x-1) =2 -1og(2-2) (*-1] (log(x-1))2 $ (1082- 1051 :. f'(3) = (log 2)2 1 = 21og2 1og4 = 10g1e"
+  },
+  {
+    "qNum": 67,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the normal drawn at the point P on the curve y? = x' - x + 1 makes equal intercepts on the coordinate axes, then the equation of the tangent drawn to the curve at P is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x - y = 0"
+      },
+      {
+        "id": "b",
+        "textEn": "x - Y = 4"
+      },
+      {
+        "id": "c",
+        "textEn": "x- y = 1"
+      },
+      {
+        "id": "d",
+        "textEn": "x - y = 2"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "ц=x3-x+1 dy = 3x2 - 1 2Y dx dy 3x2 - 1 dæ 2y mN = dx -2y = 3x2 - 1 : Normal makes equal intercepts •.mN = Il -29 3r2-1 - = =1 3x2 - 1 = +2y 9x* + 1 - 6x2 = 4 (x3 - x + 1) 9x1 - 4x3 - 6x2 + 4x - 3 = 0 x = 1 Y = 1 : Tangent at P(1,1) y-1= 1(x-1) → y =x → x-y =0"
+  },
+  {
+    "qNum": 68,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a balloon lying at an altitude of 30 m from an observed at a particular instant is moving horizontally. At the rate of 1 m/s away from him, then the rate at which the balloon is moving away directly from the observer at the 40 th second is (in m/s) .",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1.2"
+      },
+      {
+        "id": "b",
+        "textEn": "0.9"
+      },
+      {
+        "id": "c",
+        "textEn": "0.6"
+      },
+      {
+        "id": "d",
+        "textEn": "0.8"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "→ 1 m/s t=0 According to the question, x2 + (30)2 = H2 Differential w.r.t. t, we get 2x da = 2H → x 4 = H .. t = 40 → x = 40 H = V30⅔ + 40% = 50 :: 40 × 1 = 50 đt dt = = = 0.8 m/s"
+  },
+  {
+    "qNum": 69,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The approximate value of V6560 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "80.9939"
+      },
+      {
+        "id": "b",
+        "textEn": "80.9838"
+      },
+      {
+        "id": "c",
+        "textEn": "78.9939"
+      },
+      {
+        "id": "d",
+        "textEn": "30 m At t=40 78.9838"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Let y = Vx - dy dx 2vx dy dx |x=6561 2v6561 x¿ = 6561 xF = 6560, Ax = -1 dy :. Ду = dx' A.x. V6560 - V6561 = 2 × 81 . V 6560 = 81 - 162 = 81 - 0.00617 = 80.9939 2 × 81"
+  },
+  {
+    "qNum": 70,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A real valued function f : 4, ∞) → R is defined as І(x) = (x2 +x +1) (23. -3x-4) , then f is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "monotonically decreasing function"
+      },
+      {
+        "id": "b",
+        "textEn": "monotonically increasing function"
+      },
+      {
+        "id": "c",
+        "textEn": "increasing in (4,5) and decreasing in (5, c)"
+      },
+      {
+        "id": "d",
+        "textEn": "decreasing in (4,5) and increasing in (5, ∞)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "П(x) = (x3 + x +1) 23-32-1 Letg(x) =x'+ x+1, h(x) =x'- 3x-4 9 (x) = 2x + 1, h(x) = 2x -3 • x > 4 g (x) > 0 and h'(x) > 0 : both g(x) and h(x) are increasing :. f(x) is monotonically increasing function."
+  },
+  {
+    "qNum": 71,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a normal is drawn at a variable point P(x, y) on the curve 9x2 + 16y? - 144 = 0, then the maximum distance from the centre of the curve to the normal is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1"
+      },
+      {
+        "id": "b",
+        "textEn": "7"
+      },
+      {
+        "id": "c",
+        "textEn": "12"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "9x≥ + 16y' = 144 - = 1 Let point P on ellipse = P(4 cos 0, 3 sin 0) Normal at P → 4x cos e 4x cos 0 Зу sin e Зу sin 0 = 16 - 9 - 7= 0 Distance from origin D= —7 16 cos2g + _9 sin' e -7 V16 sec' 0 + 9 cosec? 0 for maximum value of D, P = 16 sec? 0 + 9 cosec? 0 will be minimum dб = 32 sec? 0 tan 0 - 18 cosec 0 cot 0 = 0 → → → → sin 0 cos3 0 sin* 0 cos+ 0 18 32 9 16 COS Ø sin' e tan? 0 = I → cot20 = 3 sec₴ 0 = ],cosec в = 3 D max = V16×·+9×} 7 V49 = 1"
+  },
+  {
+    "qNum": 72,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "fe-x(x3—2x»+3x—4)dx=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-e-× (x3 — x2 + 5x - 1) + C"
+      },
+      {
+        "id": "b",
+        "textEn": "e* (x3-x2+5x-1) +C"
+      },
+      {
+        "id": "c",
+        "textEn": "ex (x3+x2+5x+1) +C"
+      },
+      {
+        "id": "d",
+        "textEn": "-ex (x3+x2+5x+1) +C"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "I= e= (28-26 +3x-4) di Let - x = t -dx =dt I=é (-+-28-3t-4) (-dt) = fé (t +28 +3t+1)dt =e (t3 +3t-4-2t +5t+5-1) dt = Jé (8+3t) dt + fé (-8-2t) dt+ /é(5t +5)dt - féât =et té (-t) te (5t)-e+C =e (t3-t+5t-1) +C =e*(-x3-x3-5x-1) +C =-ex(x3+x2+5x+1) +C"
+  },
+  {
+    "qNum": 73,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "/ (1 + tan? x) (1 + 2x tanx) dx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x sec x + C"
+      },
+      {
+        "id": "b",
+        "textEn": "xtan\" x + C"
+      },
+      {
+        "id": "c",
+        "textEn": "xsec' x + C"
+      },
+      {
+        "id": "d",
+        "textEn": "x tan x + C'"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "/ (1 + tan'x) (1 + 2x tanz)dx = / (sec'x + 2x tan xsec? x) dx = J scể x dx + J 2ợ tan x scç'x dx 'tan\" x = tan x + 2x - / tan' x - dx + C = tanx + xtan' x - / (sec'x - 1) dx + C = tanx + xtan? x - tanx + x + C =x (tan≥ x + 1) + C = x sec? x + C"
+  },
+  {
+    "qNum": 74,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "để1 đx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "(tan 'x) _ 1utan>x+1-2° +C 8(1+x2)"
+      },
+      {
+        "id": "c",
+        "textEn": "(La-\"2) - 2(171 - a|1789 +C"
+      },
+      {
+        "id": "d",
+        "textEn": "(tane)\" + 1atan(1=-1+23 +C"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "tan-1x -dx (1 + x2)¿ Put x = tan 0 → dx = sec2 0d0 I = / tan'0. 0 • sec2 Ode sec+ 0 =/0. tan2 0 sec2 0 - 20 = / o (sin 0) 20 ={o - cos 20 2 =z / 0(1 - cos20) do = = / 020 - / Ocos2020 O sin 20 cos 20 +C 2 4 02 1 · Tsin 20 - § cos 20 + C (tan-'x) tan - x (tan-1x)2 1+ x? 4xtan-x + 1 - x2 8 (1 + x') 11-x2 81+x2+C +C 000000000000"
+  },
+  {
+    "qNum": 75,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "log x (1+x)з dx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "·[]tž + 1÷ - 10g (x +x)] +C"
+      },
+      {
+        "id": "b",
+        "textEn": "·148-10707-108 (1+x3) +C"
+      },
+      {
+        "id": "c",
+        "textEn": "ÉIte +1709-1og (1+22) +C"
+      },
+      {
+        "id": "d",
+        "textEn": "11-179 +108 (177) +0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "log x I= 1 (I+ 2) de •log x (1 + x)3 dx I = log x (1 + x) 3 dx - Mà1 (]+a)ade) de = 2 log x (1 + x)z dx. log x 2 \\ (1+x)2) +ž/G 1+x (I + 2)z) die log x (1 + x)2 +1082-108(1-2)+5+I) +0 = 1 (Ite - 1709 +108 (172)) +C"
+  },
+  {
+    "qNum": 76,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Soň/¾ dx = 5 cos2 x+ 16 sin? x+ 8 sin x cos x",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "tan-' (⅖)"
+      },
+      {
+        "id": "b",
+        "textEn": "2 tan ' (⅔)"
+      },
+      {
+        "id": "c",
+        "textEn": "} tan(g)"
+      },
+      {
+        "id": "d",
+        "textEn": "·tan-'(])"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "dx І= 5 cos2 x + 16 sin? x + 8 sinx cos x sec? xdx 5 + 16 tan' x + 8 tan x Put, tan x = t → sec? xdx = dt x=]o dt 16t2 + 8t + 5 dt 16 1 ++ =t + 16 dt (t+1)+18-76 - Iбlo dt (++7)+ (2) t +I = I6 × [tan tan\" (⅓) -tan\"(ž) an () -an (6)"
+  },
+  {
+    "qNum": 77,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "p18 (x+2) Vx- зdx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Зvš"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "І = fзв (x+2)Vx-3dx Put x-3 =t dx = 2tdt І= | 2dt (t2+5) •t 2 V5 (tan-] =(37)= = 2 v5 dt +2+5 v5"
+  },
+  {
+    "qNum": 78,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If [.] denotes the greatest integer function, then f' [x?] dx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5+V2+V3"
+      },
+      {
+        "id": "b",
+        "textEn": "5+V2-V3"
+      },
+      {
+        "id": "c",
+        "textEn": "5-V2-V3"
+      },
+      {
+        "id": "d",
+        "textEn": "5-V2+V3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "I= f, ()de = A Ade+ fis 'zde + fs 3dx = (V2-1) +2(V3-V2) +3(2-V3) =V2-1+2V3-2V2+6-3V3 =5- V2-V3"
+  },
+  {
+    "qNum": 79,
+    "subject": "MATHS",
+    "chapterEn": "Differential Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The differential equation of a family of hyperbolas whose axes are parallel to coordinate axes, centres lie on the line y = 2x and eccentricity is V/3 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(2x - У)У2 + УЇ - 2Y1 = Уї + 2"
+      },
+      {
+        "id": "b",
+        "textEn": "(У - 2x)У2 + У1 + 2Y1 = Y1 +2"
+      },
+      {
+        "id": "c",
+        "textEn": "(3 - 2x)Y2 - 31 +2Y1 = 31-2"
+      },
+      {
+        "id": "d",
+        "textEn": "(У + 2x) Y2 + Y1 + 2Y1 = У1 - 2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Let centre (h, k) lies on y = 2x → k = 2h (x-k)2 _ (1-2k)2 = 1 → (8-k)\" _ (y-2h) = 1 :e=V3→6=2a} On differentiating w.r.t. x, we get dy 4(x-K) - 2(y- 2h) dx = 0 → (y - 2h)У1 = 2(x - h) ... (ż) Again, differentiating, (y - 2h)y2 = 2 - 31 LX - YY1 From Eq. (i), h = 2(1-y1) : Differentiating equation is 2X - УУ1 У-2 (2(1-31)))92=2-31 → (У - УУ1 - 2x + УУ1)У2 = 2 +3} - 291 - 31 → (У - 2x)Y2 + Y] + 291 = 91 +2"
+  },
+  {
+    "qNum": 80,
+    "subject": "MATHS",
+    "chapterEn": "Differential Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The general solution of the differential equation (x3 - y3) dx = (x2y - xy?) dy is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "У = x log(cx + У|)"
+      },
+      {
+        "id": "b",
+        "textEn": "y = log(c|x + y|)"
+      },
+      {
+        "id": "c",
+        "textEn": "xУ = log(c|x + У|)"
+      },
+      {
+        "id": "d",
+        "textEn": "x+ У+ log|x+У|c =0"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Given, (x3 - y') dx = (x'y - xy?) dy dy x3 - у dx x'у - xЦ dy = X + xY +y dx xY Homogeneous differential equation Put y = vx dy dv dx = v + x đx xdv 1+0+02 →0+ = dx dv →X- dx dx → 0+1 v+1-1 →- dx dv = v+1 On taking integration both sides, we get 0+1 v- In|v+1| = Inx+Inc →v = In |x(v + 1)c| →= = 10g[(У + x)c] →Y = xlog(cx + У|)"
+  },
+  {
+    "qNum": 81,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The energy associated with electron in first orbit of hydrogen atom is -2.18 x 10- J. The frequency of the light required (in Hz ) to excite the electron to fifth orbit is ( h = 6.6 × 10-34Js )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2.17 × 1016"
+      },
+      {
+        "id": "b",
+        "textEn": "3.17 × 1014"
+      },
+      {
+        "id": "c",
+        "textEn": "2.17 × 1015"
+      },
+      {
+        "id": "d",
+        "textEn": "3.17 × 1015"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Energy in the nth orbit is given by En = Ё For n = 5, Eg = -2.18 × 10-18 J (S* = -8.72 × 10-20 J ДĐ = Đ5 - Đ1 = (-8.72 × 10-20) - (-2.18 × 10-18) = 2.0928 × 10-18 J AE • = 2.0928 × 10-18 n 6.6 × 10-31 = 3.17 × 1015 Hz"
+  },
+  {
+    "qNum": 82,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In Sr(Z = 38), the number of electrons with l = 0 is x, number of electrons with l = 2 is y • (x - y) is equal to (l = Azimuthal quantum number)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "-2"
+      },
+      {
+        "id": "d",
+        "textEn": "2"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Step 1: Write the electron configuration of Strontium (Sr, Z = 38) Sr(Z = 38) = 1s 2s' 2p° 3s' 3p° 4s' 3d' 4p° 53' Step 2: Count electrons with l = 0 Electrons with 1 = 0 are in s orbitals. Add up all the electrons in s orbitals: x = 2(1s) + 2(2s) + 2(3s) + 2(4s) + 2(58) = 10 So, x = 10 Step 3: Count electrons with l = 2 Electrons with 1 = 2 are in d orbitals. Look for the d orbital electrons: y = 10 (from 3d!°) So, y = 10 Step 4: Find x - y Subtract to get: x - y = 10 - 10 = 0 Step 5: Find y • (x - y) Multiply y and x - y: y • (x - y) = 10 × 0 = 0"
+  },
+  {
+    "qNum": 83,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements and Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Match the following. List-I (Element) A. B. C. D. CI S List-ll (AegH) (in kJmol-' ) IV. V. -200 -349 -141 -328 +48 The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A-II, B-IV, C-I, D-III"
+      },
+      {
+        "id": "b",
+        "textEn": "A-V, B-IV, C-II, D-I"
+      },
+      {
+        "id": "c",
+        "textEn": "A-III, B-IV, C-II, D-I"
+      },
+      {
+        "id": "d",
+        "textEn": "A-III, B-II, C-IV, D-I"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Let's determine the electron gain enthalpies for the given elements based on periodic trends and known values. Electron gain enthalpy (AegH) is the energy change when an electron is added to a neutral gaseous atom. A more negative value indicates a greater tendency to accept an electron (more exothermic process). General Trends: 1. Group 17 (Halogens) have the most negative electron gain enthalpies. Among halogens, chlorine (CI) generally has a more negative electron gain enthalpy than fluorine (F) because F's small size leads to significant interelectronic repulsion when an incoming electron is added, making it less favorable than CI. • Chlorine (CI): Expect a very large negative value. • Fluorine (F): Expect a large negative value, but slightly less negative than CI. 2. Group 16 (Chalcogens) also have negative electron gain enthalpies. Similar to halogens, sulfur (S) generally has a more negative electron gain enthalpy than oxygen (O) due to O's small size and resulting interelectronic repulsion. • Sulfur (S): Expect a negative value. • Oxygen (O): Expect a negative value, but less negative than S. Let's examine the provided values in List-II: I. -200 kJmol-' I1. -349 kJmol-' III. -141 kJmol-' IV. -328 kJmol-1 V. +48 k.Jmol' (This is a positive value, meaning energy is required to add an electron, which is characteristic of elements like noble gases or alkaline earth metals, but not O, F, CI, S for the first electron gain). Now let's match the elements: 1. Chlorine (CI): It is known to have the most negative electron gain enthalpy among all elements. Among the given negative values, -349 kJmol-' is the most negative. • So, C (CI) → II (-349 kJmol-'). 2. Fluorine (F): It has a very large negative electron gain enthalpy, but due to its smaller size and interelectronic repulsion, it's slightly less exothermic than C1. The second most negative value is -328 kJmol-'. • So, B (F) → IV (-328 kJmol-'). 3. Sulfur (S): Belonging to Group 16, its electron gain enthalpy is exothermic, and it should be more negative than Oxygen. Comparing the remaining negative values (-200 and -141), -200 kJmol-' is more negative. • So, D (S) → I (-200 kJmol-'). 4. Oxygen (O): Also in Group 16, its small size leads to interelectronic repulsion, making its electron gain enthalpy less negative (less exothermic) than that of Sulfur. The remaining negative value is -141 kJmol-'. • So, A (O) → III (-141 kJmol-'). Let's summarize the matching: • A (O) → III (-141 kJmol') • B (F) → IV (-328 kJmol-') • C (CI) → II (-349 kJmol') • D (S) → 1 (-200 kJmol\") Comparing this with the given options: Option C: A-III, B-IV, C-II, D-I This matches our derived assignments. The final answer is Option C"
+  },
+  {
+    "qNum": 84,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements and Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Observe the following data ( A H1, A H2 and Aeg H represent the first, second ionisation enthalpies and electron gain enthalpy respectively) Element Д¡Hı (kJmoI-') A, H2 (kJmol-\") AegH (kJmol-\") 520 7300 -60 490 3051 -48 1681 3374 -328 IV 2372 5251 +48 Using the data identify the most reactive metal.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "IV"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Among the given elements, element Il is most reactive metals. The reason is that, it has low Ist ionisation enthalpy, high 2nd ionisation enthalpy and low electron gain enthalpy."
+  },
+  {
+    "qNum": 85,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding and Molecular Structure",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The sum of bond order of Oż, Oz, O2 and O2t is equal to",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Bond order - Bonding electrons - Non-bonding electrons B.O. of O2 = ¿[10 - 6] = 2 1 O½ = 2(10 - 5 = 2.5 Ož = ¿ (10 - 7) = 1.5 O?+ = ž(10 -4) =3 Sum of B.O. of O2, 0½, Oz and O2+ = 2 + 2.5 + 1.5 + 3 = 9"
+  },
+  {
+    "qNum": 86,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding and Molecular Structure",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Observe the following statements Statement-I Hybridisation is not same in both SF6 and BrF 5. Statement-II BrF5 is square pyramidal while SF6 is octahedral in shape. The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Both statement I and II are correct."
+      },
+      {
+        "id": "b",
+        "textEn": "Statement I is correct, but statement Il is not correct."
+      },
+      {
+        "id": "c",
+        "textEn": "Statement I is not correct, but statement IIl is correct."
+      },
+      {
+        "id": "d",
+        "textEn": "Both statement I and II are not correct."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Statement I is not correct but statement II is correct. The correct form of statement I is, Both SF& and BrF5 has same hybridisation i.e., sp\"d'."
+  },
+  {
+    "qNum": 87,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "At T( K) root mean square (rms) velocity of argon (molar mass 40 g mol ) is 20 ms. The average kinetic energy of the same gas at T(K) (in Jmol-1) is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "16"
+      },
+      {
+        "id": "b",
+        "textEn": "4"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The root mean square (rms) speed of argon gas is given as 20 ms-. The molar mass of argon is 40 g mol-1 '. This can also be written as 0.040 kg mol (because 1000 g = 1 kg). The formula for average kinetic energy per mole of a gas is: E = ¿ Murms› where M is the molar mass in kg/mol and Urms is the rms speed. Substitute the values: E = 1 × 0.040 x (20)2 Calculate (20)½ = 400, so: E = = × 0.040 x 400 = × 0.040 = 0.020, so: E = 0.020 × 400 = 8 So, the average kinetic energy per mole of argon is 8 .J mol- at this temperature."
+  },
+  {
+    "qNum": 88,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "4.0 g of a mixture containing Na2CO3 and NaHCO3 is heated to 673 K . Loss in mass of the mixture is found to be 0.62 g . The percentage of sodium carbonate in the mixture is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "42"
+      },
+      {
+        "id": "b",
+        "textEn": "58"
+      },
+      {
+        "id": "c",
+        "textEn": "48"
+      },
+      {
+        "id": "d",
+        "textEn": "52"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The decomposition reaction is, 2NaHCOз - Heaty Na2CO3 + CO2 + H20. Total mass of mixture = 4 g Mass loss = 0.62 g From reaction 168 gNaHCOз —→ 62 g loss 1 gNaHCO3 —→ 0.369 g loss Let x = mass of NaHCO3 x = 162 × 0.62 = 1.68 g Mass of NaCOз = 4.0 - 1.68 = 2.32 g %Na,CO3 = 21.0 × 100 = 58%"
+  },
+  {
+    "qNum": 89,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Thermodynamics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "At 298 K, if the standard Gibbs energy change A,G° of a reaction is -115 kJ , the value of log10 K, will be (R = 8.314JK-' mol ')",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "+20.15"
+      },
+      {
+        "id": "b",
+        "textEn": "-20.15"
+      },
+      {
+        "id": "c",
+        "textEn": "-10.30"
+      },
+      {
+        "id": "d",
+        "textEn": "+10.30"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Gibbs' free energy is given by AG° = -RTIn(K) -115000 J = -8.314 × 298 × In Kp → 46.42 1og10 (Kp) = 2.303 10g10 (Kp) = +20.15"
+  },
+  {
+    "qNum": 90,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "200 mL of an aqueous solution of HC1(pH = 2) is mixed with 300 mL of aqueous solution of NaOH (pH = 12) and is diluted to 1.0 L . The pH of the resulting solution is ( pH = 2 )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "10.3"
+      },
+      {
+        "id": "b",
+        "textEn": "11.0"
+      },
+      {
+        "id": "c",
+        "textEn": "11.3"
+      },
+      {
+        "id": "d",
+        "textEn": "11.7"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "For HC1, [H†] = 10-PH, HCI = 10-2M For NaOH , [OH-] = 10-PO# , NaOH = 10-2M Moles ofH† = [H†] × Vнcı = 10-≥ × 0.2 = 0.002 mol Moles of OH = [OH-] × VNaOH = 10-2 x 0.300 = 0.003 mol Moles of OH- remaining = Moles of OH - Moles of H+ = 0.003 - 0.002 = 0.001 mol Moles of OH- remaining OHfinal 0.001 Vfinal = = 0.001M pOH = - 1og_OH-| final = - 1og(0.001) = 3 pH = 14 - pOH = 14 - 3 = 11"
+  },
+  {
+    "qNum": 91,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrogen",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Identity the electron rich hydrides from the following",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "B2H6, AIH3"
+      },
+      {
+        "id": "b",
+        "textEn": "NaH, MgH2"
+      },
+      {
+        "id": "c",
+        "textEn": "HCI, H2 S"
+      },
+      {
+        "id": "d",
+        "textEn": "CH4, SiH4"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Among the given options, HCI and H2 S are electron rich hydrides. Electron rich hydrides are those compounds where the central atom has more electron than required to form single covalent bonds with its surrounding atoms."
+  },
+  {
+    "qNum": 92,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The incorrect statement about Castner-kellner cell process is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "sodium hydroxide is prepared."
+      },
+      {
+        "id": "b",
+        "textEn": "brine solution is the electrolyte."
+      },
+      {
+        "id": "c",
+        "textEn": "mercury acts as anode and carbon rod acts as cathode."
+      },
+      {
+        "id": "d",
+        "textEn": "chlorine gas liberates at anode."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Statement given in option (c) is incorrect about Castner-Kellner cell process. It's correct form is, mercury acts as cathode and carbon rod acts as anode."
+  },
+  {
+    "qNum": 93,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The incorrect statement about Castner-kellner cell process is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "sodium hydroxide is prepared."
+      },
+      {
+        "id": "b",
+        "textEn": "brine solution is the electrolyte."
+      },
+      {
+        "id": "c",
+        "textEn": "mercury acts as anode and carbon rod acts as cathode."
+      },
+      {
+        "id": "d",
+        "textEn": "chlorine gas liberates at anode."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The Castner-Kellner cell process is an electrolytic method for the industrial production of sodium hydroxide, chlorine, and hydrogen from brine. Let's evaluate each statement: • Option A: sodium hydroxide is prepared. In the Castner-Kellner cell, sodium ions are reduced at the mercury cathode to form sodium amalgam. This amalgam is then reacted with water in a separate decomposer unit to produce sodium hydroxide (NaOH) and hydrogen gas. So, this statement is correct. • Option B: brine solution is the electrolyte. The cell uses an aqueous solution of sodium chloride (NaCI), which is commonly known as brine, as the electrolyte. So, this statement is correct. • Option C: mercury acts as anode and carbon rod acts as cathode. In the Castner-Kellner cell: • Anode: Graphite (carbon) rods are used as the anode, where chloride ions are oxidized to chlorine gas (2CF (aq) → Cl(g) + 2c). • Cathode: A flowing layer of mercury acts as the cathode, where sodium ions are reduced to form sodium amalgam (Na*(aq) + e → Na(in Hg)). Therefore, the statement that mercury acts as the anode and carbon rod acts as the cathode is incorrect. The roles are reversed. • Option D: chlorine gas liberates at anode. As mentioned above, at the graphite anode, chloride ions are oxidized to produce chlorine gas. So, this statement is correct. The incorrect statement is C. The final answer is"
+  },
+  {
+    "qNum": 94,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrogen",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Which of the following is an incorrect statement about the compounds of group 13 elements?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "All the trihalides exist except TII3."
+      },
+      {
+        "id": "b",
+        "textEn": "Trihalides on hydrolysis form tetrahedral species."
+      },
+      {
+        "id": "c",
+        "textEn": "Diborane is an example of electron precise hydride."
+      },
+      {
+        "id": "d",
+        "textEn": "Hydrolysis of diborane gives boric acid."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Among the given statements, statement given in option (c) is incorrect about compounds of group 13 elements. It's correct form is, Diborane (B2H6) is an example of electron deficient hydride."
+  },
+  {
+    "qNum": 95,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Redox Reactions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The incorrect statement about the oxidation states of group 14 elements is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "In addition to +4, +2 carbon also shows negative oxidation states."
+      },
+      {
+        "id": "b",
+        "textEn": "Tin in +2 state acts as a reducing agent."
+      },
+      {
+        "id": "c",
+        "textEn": "Lead in +2 state acts as good reducing agent."
+      },
+      {
+        "id": "d",
+        "textEn": "Lead in +4 state acts as a good oxidising agent."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Among the given statements, statement given in option (c) is incorrect about oxidation state of group 14 elements, it's correct form is lead in +2 state is not a good reducing agent. This is because it readily accepts two more electrons to achieve the stable +4 oxidation state."
+  },
+  {
+    "qNum": 96,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In drinking water, if the maximum prescribed concentration of copper is xmgdm -3 , the maximum prescribed concentration of zinc will be",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The maximum prescribed concentration of zinc in drinking water is 15mgdm -. The maximum prescribed concentrations of copper is 1mgdm Thus, the correct option is 4"
+  },
+  {
+    "qNum": 97,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The empirical formula of the compound ' D 'formed in the given reaction sequence is Br2/CCL4 C2H4 → A (i) Alc•KOH → B (ii) NaNH2 Cyclic →C Cl2 (excess) polymerisation DryAICIa3, dark.cold",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CHCI"
+      },
+      {
+        "id": "b",
+        "textEn": "CCI"
+      },
+      {
+        "id": "c",
+        "textEn": "CH2CI"
+      },
+      {
+        "id": "d",
+        "textEn": "CHCI2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The complete reaction mechanism is, as follows, Cl,_Br; CCT , C:H,Br (Compound A) (1 ale. KOU f) 2NaN1: Cyelie CHa- (Conspoued A) Polymerisation — HC = CH + 2 Naßr - 2NH (Product I) AKIl dunk | - IC. GCL (Produst 1)) C6Cl6 is the molecular formula of product D. Thus, its, empirical formula is CCI."
+  },
+  {
+    "qNum": 98,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Which one of the following mixtures can be separated by steam distillation technique?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "n-Hexane +n-Heptane"
+      },
+      {
+        "id": "b",
+        "textEn": "CHC13 + Aniline"
+      },
+      {
+        "id": "c",
+        "textEn": "Aniline +H20"
+      },
+      {
+        "id": "d",
+        "textEn": "Glucose +NaCI"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Aniline and H2O can be separated by using steam distillation. They have different boiling point, thus can be seperated by using vapour formation."
+  },
+  {
+    "qNum": 99,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Some Basic Principles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The IUPAC name of the following compound is HO : CH CH2",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3-methenyl-6-methyloct -7-yn-5-ol"
+      },
+      {
+        "id": "b",
+        "textEn": "2-ethyl-5-methylhept -1-en-6-yn-4-ol"
+      },
+      {
+        "id": "c",
+        "textEn": "2-ethyl-5-methylhept-1-yn-6-en-4-ol"
+      },
+      {
+        "id": "d",
+        "textEn": "3-methyl-6-ethylhept-6-en-1-yn-4-o1"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The correct IUPAC name of HO : CH CH2 2-ethyl-5-methylhept-1-en-6-yn-4-ol"
+  },
+  {
+    "qNum": 100,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "An alkyne has the molecular formula C6H10. The number of 1 -alkyne isomers (excluding stereoisomers) possible for it is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2"
+      },
+      {
+        "id": "b",
+        "textEn": "5"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "4"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The number of 1-alkyne isomer possible for the compound with the molecular formula C6H10 is 4 . This are as follows, • CH= C— CHг — CHг— CHг— CHз (1-hexyne) • CH = C - CH (CH3) - CH2 - CH3 (3-methyl-1-pentyne) • CH = C — CH2 — CH(CHз) - CH3 (4-methyl-1-pentyne) • CH = C - C(CH3)2 - CH3 (3,3-dimethyl-1-butyne) Thus, 4 isomers are possible."
+  },
+  {
+    "qNum": 101,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Solid State",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A metal crystallises in two cubic phases, fcc and bcc with edge lengths 3.5A and 3A respectively. The ratio of densities of fcc and bcc is approximately",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1.36"
+      },
+      {
+        "id": "b",
+        "textEn": "1.26"
+      },
+      {
+        "id": "c",
+        "textEn": "2.16"
+      },
+      {
+        "id": "d",
+        "textEn": "6.13"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Density (d) = N1xai Ratio of density of fcc and bcc, → dicc Zafee × abec dbcc Zbec × afec dfec 3 dbcc =2x (3.š) ~ 1.26"
+  },
+  {
+    "qNum": 102,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Solutions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Observe the following data given in the table ( KH = Henry's law constant) Gas COz Ar HCHO CH4 (Kн bar at 298 K) 1.67 40.3 1.83 × 10-5 0.413 The correct order of their solubility in water is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CO2 > CH4 > HCHO > Ar"
+      },
+      {
+        "id": "b",
+        "textEn": "Ar > HCHO > CH4 > COг"
+      },
+      {
+        "id": "c",
+        "textEn": "HCHO > CH4 > CO2 > Ar"
+      },
+      {
+        "id": "d",
+        "textEn": "CO2 > HCHO > CH4 > Ar"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Using Henry's law, Solubility of gas in liquid o Kn Lower the value of Kn, higher will be the solubility. Thus, the correct order of solubility is HCHO > CH1 > CO2 > Ar"
+  },
+  {
+    "qNum": 103,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The Gibbs energy change of the reaction (in kJmol-1 ) corresponding to the following cell Cr Cr†(0.1M)||Fe?†(0.001M) Fe (Given Eest Cr = -0.75 V; Epe+ Fe = -0.45 V, IF = 96,500Cmo1-1)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-150.9"
+      },
+      {
+        "id": "b",
+        "textEn": "-173.7"
+      },
+      {
+        "id": "c",
+        "textEn": "+150.9"
+      },
+      {
+        "id": "d",
+        "textEn": "+173.7"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Fcell = Ec cathode - E'anode = (-0.45) + (O.75) = 0.30 V For the reaction: 2Cr + 3Fe+ C73+12 [Fє₴+]3 Ecell = 0.30 → 2Cr3+ + 3Fe (O.1)½ = 10¢ (0.001)½ 0.059 -log 10¢ = 0.030 • ~ 0.2607 V 0.059 6 × 4 Gibb's free energy, AG° =-nFE° = 6 × 96500 × 0.2607 × 10-3 = - 150.9 kJ/mol"
+  },
+  {
+    "qNum": 104,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Kinetics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "For a first order decomposition of a certain reaction, rate constant is given by the equation. log k (s-1) = 7.14 - 1×101 k -. The activation energy of the reaction (in kJmol-1 ) is (R = 8.3JK-' mol-\")",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "161.1"
+      },
+      {
+        "id": "b",
+        "textEn": "171.1"
+      },
+      {
+        "id": "c",
+        "textEn": "181.1"
+      },
+      {
+        "id": "d",
+        "textEn": "191.1"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, log K (s-1) = 7.14 - 1 × 104 K R = 8.3JK -' mol -' T Ea =? Using Arrhenius equation, log k = 1og A - 2.303RT Comparing 2.303R = 1 × 104 Calculating; Ea = 2.303 × R × 1 × 10+ = 191.47 ~ 191.1 kJ/mol"
+  },
+  {
+    "qNum": 105,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The source of an enzyme is malt and that enzyme converts X into Y. X and Y respectively are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "starch, maltose"
+      },
+      {
+        "id": "b",
+        "textEn": "maltose, glucose"
+      },
+      {
+        "id": "c",
+        "textEn": "proteins, peptides"
+      },
+      {
+        "id": "d",
+        "textEn": "glucose, fructose"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Malt contain enzyme that converts starch into maltose specifically the enzyme diastase is responsible for breaking down starch into maltose Diastase/ (C6H1005) n Amylose → n × C12H22011 Starch Maltose (X) (Y)"
+  },
+  {
+    "qNum": 106,
+    "subject": "CHEMISTRY",
+    "chapterEn": "General Principles of Isolation of Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In the extraction of iron using blast furnace to remove the impurity (1), chemical (Y) is added to the ore. I and Y are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "S102, MgCO3"
+      },
+      {
+        "id": "b",
+        "textEn": "FeO, SiO2"
+      },
+      {
+        "id": "c",
+        "textEn": "SiO2, CaCO3"
+      },
+      {
+        "id": "d",
+        "textEn": "SiO2, FeCO3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Iron is made from its ore in a blast furnace. The iron ore has an impurity called X. To remove X, another chemical, Y, is added to the mixture. The chemical Y is calcium carbonate (CaCO3). When Y is heated (A), it breaks down into calcium oxide (CaO) and carbon dioxide (CO2): CaCO3 → CaO + CO2 Next, calcium oxide (CaO) reacts with the impurity, silicon dioxide (SiO2), which is X, to form a liquid waste called slag: SiO≥ CaO + (impurity x)→ CaSiO3 ( Slag ) So, X is silicon dioxide (SiO2), and Y is calcium carbonate (CaCO3)."
+  },
+  {
+    "qNum": 107,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Thionyl chloride on reaction with white phosphorus gives a compound of phosphorus ' C'which on hydrolysis gives an oxo acid ' O'. The correct statement about C and O are I. Shape of' C' is pyramidal II. ' O ' is a dibasic acid III. ' O ' is a monobasic acid IV.' C'' on reaction with acetic acid given ' O'",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I and II only"
+      },
+      {
+        "id": "b",
+        "textEn": "II and IV only"
+      },
+      {
+        "id": "c",
+        "textEn": "I, III and IV only"
+      },
+      {
+        "id": "d",
+        "textEn": "I, II and IV only"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Statment given in I, II and IV are correct, while III is incorrect. Its correct form is given in statement II. The reaction involved are as follows. P4 + 8SOCL —*4PCI + 4S0: + 2S2Cl2 (C) PCl; + 3H;0—→H;PO≥ + 3HCI"
+  },
+  {
+    "qNum": 108,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements and Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Which one of the following statements is not correct?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Chlorine oxidises ferrous salts to ferric salts in acidic medium."
+      },
+      {
+        "id": "b",
+        "textEn": "Chlorine oxidises iodine to periodic acid in water."
+      },
+      {
+        "id": "c",
+        "textEn": "Chlorine acts as a bleaching agent due to oxidation."
+      },
+      {
+        "id": "d",
+        "textEn": "Chlorine is manufactured by Deacon's process."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Option A: Chlorine oxidises ferrous salts to ferric salts in acidic medium. • Ferrous (Fe?t) has an oxidation state of +2. Ferric (Fe3t) has an oxidation state of +3. • Chlorine (Cl2) is a strong oxidizing agent. • In acidic medium, chlorine readily oxidizes Fe?+ to Fe3+: 2Fe?t + Cl2 → 2Fe3+ + 2C1- • This statement is correct. Option B: Chlorine oxidises iodine to periodic acid in water. • Iodine (I½) has an oxidation state of 0. • Periodic acid (HIO4) has iodine in a +7 oxidation state. • When chlorine reacts with iodine in the presence of water, it typically oxidizes iodine to iodic acid (HIO3), where iodine is in a +5 oxidation state: I½ + 5CI + 6H20 → 2H1O3 + 10HCI • To obtain periodic acid (HIO4), a much stronger oxidizing agent than chlorine (like hot concentrated nitric acid, or by electrolysis, or certain peroxo compounds) is generally required, or specific conditions like strongly alkaline medium with hypochlorite. Simple \"chlorine in water\" does not usually produce periodic acid from iodine. • Therefore, this statement is incorrect. Option C: Chlorine acts as a bleaching agent due to oxidation. • When chlorine dissolves in water, it forms hypochlorous acid (HOCI): Cl2 + H20 = HCI + HOC1 • Hypochlorous acid is a powerful oxidizing agent. It decomposes to release nascent oxygen ([O]), which oxidizes colored substances into colorless ones, thereby achieving bleaching. HOC1 → HC1 + [0] Colored substance + [O] → Colorless substance • Thus, the bleaching action of chlorine is indeed due to oxidation. • This statement is correct. Option D: Chlorine is manufactured by Deacon's process. • Deacon's process is an industrial method for the production of chlorine. It involves the catalytic oxidation of hydrogen chloride gas with atmospheric oxygen, usually using copper(II) chloride as a catalyst at high temperatures: 4HCI(g) + Oz(g) = 2CL(g) + 2H0(g) • While electrolysis of brine is the predominant modern method, Deacon's process is a known and historically significant method for chlorine manufacturing. • This statement is correct. Based on the analysis, Option B is the incorrect statement. The final answer is"
+  },
+  {
+    "qNum": 109,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Consider the following. Assertion (A) Phosphorus can form both phosphorus (III) and phosphorus (V) chlorides but nitrogen cannot form nitrogen (V) chloride. Reason (R) The electronegativity of nitrogen is more than that of phosphorus. The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Both (A) and (R) are correct, (R) is the correct explanation of (A)."
+      },
+      {
+        "id": "b",
+        "textEn": "(A) is correct, but (R) is not correct."
+      },
+      {
+        "id": "c",
+        "textEn": "Both (A) and (R) are correct, (R) is not the correct explanation of (A)."
+      },
+      {
+        "id": "d",
+        "textEn": "(A) is not correct, but (R) is correct."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Both the Assertion and the Reason are correct statements, but the Reason does not explain the Assertion properly. Phosphorus can make both phosphorus(III) chloride and phosphorus(V) chloride because phosphorus has empty d-orbitals in its outer shell. This lets phosphorus use these orbitals to form more than four bonds, so it can form compounds like PC15 (phosphorus(V) chloride). Nitrogen cannot form nitrogen(V) chloride (NC15) because nitrogen does not have d-orbitals in its valence shell. It can only make up to four bonds, so it cannot expand its octet to form five bonds like phosphorus can. Therefore, the main reason why phosphorus can form PC15 but nitrogen cannot form NC15 is the availability of d-orbitals in phosphorus, not the difference in electronegativity."
+  },
+  {
+    "qNum": 110,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Eмэм (in V) is highest for",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Fe"
+      },
+      {
+        "id": "b",
+        "textEn": "Mn"
+      },
+      {
+        "id": "c",
+        "textEn": "Cr"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Eмзt/мэ+ is highest for Mn ie., = +1.57 V It is due to stability of Mn?t ion which has a half filled d-orbitals."
+  },
+  {
+    "qNum": 111,
+    "subject": "CHEMISTRY",
+    "chapterEn": "d and f Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Arrange the following complexes in the increasing order of their spin only magnetic moment (in B.M) I. [Fe(CN)6]*- II. [MnC14½- III. [Mn(CN)6]*- IV. [Cr(NH) 3) 6]3+",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "<<I<"
+      },
+      {
+        "id": "b",
+        "textEn": "M<|<I<"
+      },
+      {
+        "id": "c",
+        "textEn": "I<IV<II<|II"
+      },
+      {
+        "id": "d",
+        "textEn": "I<|<IV<II"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The magnetic moment of a complex depends on the number of unpaired electrons present in it. Formula: The spin-only magnetic moment is given by f = Vn(n + 2) where n is the number of unpaired electrons. Counting Unpaired Electrons for Each Complex: I. [Fe(CN)6]* : Here, n = 0. This means there are no unpaired electrons. II. [MnCL4] : Here, n = 5. There are five unpaired electrons. III. [Mn(CN)6]* : Here, n = 1. There is one unpaired electron. IV. [Cr(NH3)6]3† : Here, n = 3. There are three unpaired electrons. The complexes with more unpaired electrons will have higher magnetic moments. So, the order from least to greatest magnetic moment is: I<I|I<IV<|I"
+  },
+  {
+    "qNum": 112,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Some Basic Principles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Neoprene is the polymer of a monomer X. IUPAC name of X is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1, 3-butadiene"
+      },
+      {
+        "id": "b",
+        "textEn": "2-methyl-1, 3-butadiene"
+      },
+      {
+        "id": "c",
+        "textEn": "2-iodo-1, 3-butadiene"
+      },
+      {
+        "id": "d",
+        "textEn": "2-chloro-1,3-butadiene"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The monomer of neoprene is chloroprene. It's IUPAC name is, 2-chloro-1,3-butadiene."
+  },
+  {
+    "qNum": 113,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "On prolonged heating with HI, glucose gives a compound ' C' which can be obtained by Wurtz reaction using sodium metal and compound' D'.Identify' D'",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CI"
+      },
+      {
+        "id": "b",
+        "textEn": "CI"
+      },
+      {
+        "id": "c",
+        "textEn": "CI"
+      },
+      {
+        "id": "d",
+        "textEn": "CI"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "CHO (CHOH), WLACH; CH:- CH: CH:- CH2- CH; (Compound () CHЬOH Glucose CH,CH.CH.CI (Compound D) Thus, compound '1' is / Na metal Wurtz reaction → CH;CH.CH.CH.CH.CH; (Compound C) - ()"
+  },
+  {
+    "qNum": 114,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Match the following C D List-I (Chemical) Bithionol Saccharin Sodium benzoate III Norethindrone IV List-II (Type) Artificial sweetener Antifertility drug Antiseptic Food preservative The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A-III, B-I, C-IV, D-II"
+      },
+      {
+        "id": "b",
+        "textEn": "A-II, B-I, C-IV, D-!!!"
+      },
+      {
+        "id": "c",
+        "textEn": "A-III, B-II, C-IV, D-I"
+      },
+      {
+        "id": "d",
+        "textEn": "A-IV, B-I, C-II, D-III"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "• A. Bithionol: Bithionol is an antiseptic. It is commonly added to soaps to reduce its antiseptic properties. • Therefore, A matches with III (Antiseptic). • B. Saccharin: Saccharin is one of the oldest and most widely used artificial sweeteners. • Therefore, B matches with I (Artificial sweetener). • C. Sodium benzoate: Sodium benzoate is a common food preservative, particularly in acidic foods. • Therefore, C matches with IV (Food preservative). • D. Norethindrone: Norethindrone is a synthetic progestin that is used as a contraceptive (birth control pill). It is an antifertility drug. • Therefore, D matches with II (Antifertility drug). Combining these matches, we get: A - II B-1 C - IV D -II This combination matches Option A. The final answer is A"
+  },
+  {
+    "qNum": 115,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Alcohols, Phenols and Ethers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "What is the product' Z ' in the following reaction sequence? Cu2C12 CoH5 N,CI HCI CH3CI Na/dry ether > Y _Cl2/FC> Z Dark",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CH2CI"
+      },
+      {
+        "id": "b",
+        "textEn": "CHз"
+      },
+      {
+        "id": "c",
+        "textEn": "CH2CI CI"
+      },
+      {
+        "id": "d",
+        "textEn": "CHCIz"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The complete reaction sequence is T N Dry <ther Tolene CHI p-erlototolnene"
+  },
+  {
+    "qNum": 116,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Identify the compounds A and B involved in the formation of given aldol OH A + B OH, CH,CH2 - CH - CH - CHO CHз",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CH; CH¿CH2OH, CH; CH,CHO"
+      },
+      {
+        "id": "b",
+        "textEn": "CHзCOCHз, CH3CH,CHO"
+      },
+      {
+        "id": "c",
+        "textEn": "CH&CH2CHO, CH&CH2CHO"
+      },
+      {
+        "id": "d",
+        "textEn": "CHЗ - CH - CHO,CH,CHO"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The complete reaction sequence is as follows, CH CHCH.CHO - CH-CH.CHO SL- CHCH: - CH - CH - CHO"
+  },
+  {
+    "qNum": 117,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In which of the following, intramolecular hydrogen bonding is present?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Resorcinol"
+      },
+      {
+        "id": "b",
+        "textEn": "Catechol"
+      },
+      {
+        "id": "c",
+        "textEn": "Quinol"
+      },
+      {
+        "id": "d",
+        "textEn": "o-cresol"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Among the given options, intramolecular hydrogen bonding is present in catechol. OH OH"
+  },
+  {
+    "qNum": 118,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The products C and D are (i)CHMglsr +1 20°aH:PC →g ()O% 358K Mape: (i11 Zn 10 *C•D",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Ethanoic acid, ethanal"
+      },
+      {
+        "id": "b",
+        "textEn": "Ethanol, propanone"
+      },
+      {
+        "id": "c",
+        "textEn": "Ethanal, propanone"
+      },
+      {
+        "id": "d",
+        "textEn": "Propanal, propanone"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Major product ()0. Ti Zn H4> cHьCнO + EhOICY Hc>C-0 Propanone +$35"
+  },
+  {
+    "qNum": 119,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Identify the incorrect match with respect to compounds to be distinguished and reagent used",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CH:OH, CH&CH2OH •.• - I2 + NaOH solution)"
+      },
+      {
+        "id": "b",
+        "textEn": "CH: CH;CH:OH, CH: - C - OH (Anhydrous ZnCL + Conc. HCI) CH:"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "CHз - C= CH, CH3 - C=C - CH3 •••- (Na) NO: CHI - CHOJCH.CO- (HN - NH \\}NO≥)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Incorrect match with respect to compounds to be distinguished and reagent used is given in option (d). It is because 2,4 -dinitrophenylhydrazine confirms the presence of carbonyl group ( C = O ) which is present in both aldehydes and ketones. Thus, this reagent cannot be used to distinguish given compounds."
+  },
+  {
+    "qNum": 120,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Amines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The reagent which is used to distinguish primary, secondary and tertiary amines from the mixture is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Fehling's reagent"
+      },
+      {
+        "id": "b",
+        "textEn": "Tollen's reagent"
+      },
+      {
+        "id": "c",
+        "textEn": "Lucas reagent"
+      },
+      {
+        "id": "d",
+        "textEn": "Hinsberg's reagent"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Hinsberg's reagent is used to distinguish between primary, secondary and tertiary amines from a mixture."
+  },
+  {
+    "qNum": 121,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The phenomenon of physics that deals with the constitution and structure of matter at the minute scales of atoms and nuclei is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "microscopic domain"
+      },
+      {
+        "id": "b",
+        "textEn": "macroscopic domain"
+      },
+      {
+        "id": "c",
+        "textEn": "classical physics"
+      },
+      {
+        "id": "d",
+        "textEn": "thermodynamics"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Microscopic domain of physics is the phenomenon that deals with the constitution and structure of matter at the minute scales of atoms and nuclei."
+  },
+  {
+    "qNum": 122,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the length of a rod is measured as 830600 mm, then the number of significant figures in the measurement is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "4"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The measured length is 830600 mm. Because there is no decimal point in this number, the zeros at the end (the last two zeros) are not counted as significant figures. So, only the digits 8, 3, 0, and 6 are significant. Therefore, the number of significant figures in 830600 mm is 4."
+  },
+  {
+    "qNum": 123,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A particle initially at rest is moving along a straight line with an acceleration of 2 ms2. At a time of 3 s after the beginning of motion, the direction of acceleration is reversed. The time from the beginning of the motion in which the particle returns to its initial position is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(3 + V3)s"
+      },
+      {
+        "id": "b",
+        "textEn": "(2+ V2)s"
+      },
+      {
+        "id": "c",
+        "textEn": "3(2 + V2)s"
+      },
+      {
+        "id": "d",
+        "textEn": "2(3 + V3)s"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Distance covered by the particle in first 3 seconds. 1 § = ut + zat' =0x3+- 2 = 9 m x 2 x 32 Velocity of particle after 3 s . v=u+ at =0+2×3=6 m/s After t = 3 s, direction of acceleration is reversed, so new acceleration, a' = -2 m/s Since, particle returns to its initial position, thus, S1 + S2 = 0 82 = -81 = -8 = -9 m \".$z = ut + za'(t)? 1 - 9 = 6t + z x (-2) (t)2 → (t)2 -6t' -9=0 → t' = --6) ‡ V36 + 36 2×1 = 3 + 3V2 → t' = (3+ 3V2)s The total time from the beginning of the motion until the particle returns to its initial position, T =3 +ť' =3+3+3V2 =6+3v2 = 3(2 + V2)s"
+  },
+  {
+    "qNum": 124,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Plane",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a body projected with a velocity of 19.6 ms-' reaches a maximum height of 9.8 m , then the range of the projectile is (Neglect air resistance)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "19.6 m"
+      },
+      {
+        "id": "b",
+        "textEn": "78.4 m"
+      },
+      {
+        "id": "c",
+        "textEn": "39.2 m"
+      },
+      {
+        "id": "d",
+        "textEn": "9.8 m"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Step 1: Write the formula for maximum height The formula for the highest point a projectile can reach is: H = u sin'e 2g where H is maximum height, u is the starting speed, 0 is the angle of projection, and g is gravity. Step 2: Put in the given values We know H = 9.8 m, u = 19.6 ms-1, and g = 9.8 ms-2. We put these in the formula: 9.8 = (19.6) 2 sin≥ 0 2×9.8 Step 3: Simplify to find sin? 0 Multiply both sides by 2 × 9.8: 9.8 = 19.6 × 19.6 × 2x9.8 → 9.8 = 39.2 sin? e Divide both sides by 19.6, sin? 0 = ¿ Step 4: Find the angle 0 sin 0 = T = sin 45°, so 0 = 45°. Step 5: Write the formula for range R The tormula for how far the projectile lands (range) is: R = u' sin 20 Step 6: Put in the numbers Since u = 19.6 ms-1, 0 = 45°, and g = 9.8 ms -≥, R = (19.6)? xsin(2×45°) sin(90°) = 1, so R = (19.6)2×1 9.8 R = 384.16 = 39.2 m"
+  },
+  {
+    "qNum": 125,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A force separately produces accelerations of 18 ms≥, 9 ms-≥ and 6 ms in three bodies of masses P, Q and R respectively. If the same force is applied on a body of mass P + Q + R, then the acceleration of that body is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3 ms -2"
+      },
+      {
+        "id": "b",
+        "textEn": "6 ms -2"
+      },
+      {
+        "id": "c",
+        "textEn": "2 ms -2"
+      },
+      {
+        "id": "d",
+        "textEn": "33 ms-2"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Let mp, mo, and mp be the masses of the bodies P, Q, and R. Step 1: Write the formula for mass using force and acceleration. We know that F = m × a. Rearranging, m = . Step 2: Find the mass of each body. For P, mp = 18 For Q, mQ = F For R‚mR=‡ Step 3: Add all the masses to get total mass. mPQR =mP+ mQ + mR So,mpQR=Í§+Ę+Ę Find a common denominator: mpQR = 1g + 2F + 3F = 6F = F Step 4: Find the acceleration of the combined mass with the same force. Acceleration, aPQR = mPQR = 1/3) The F cancels out: aPQR = 3 m/s2"
+  },
+  {
+    "qNum": 126,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A body of mass 500 g is falling from rest from a height of 3.2 m from the ground. If the body reaches the ground with a velocity of 6 ms, then the energy lost by the body due to air resistance is (Acceleration due to gravity = 10 ms-≥ )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "14 J"
+      },
+      {
+        "id": "b",
+        "textEn": "7J"
+      },
+      {
+        "id": "c",
+        "textEn": "21 J"
+      },
+      {
+        "id": "d",
+        "textEn": "28 J"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Initial energy of body Ei = mgh = 0.5 x 10 × 3.2 = 16 J Final energy of the body Ef = [mơ = { × 0.5 × 62 = 9J : Loss of energy due to air resistance AU = U; - Uf = 16 - 9 =7J"
+  },
+  {
+    "qNum": 127,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A body of mass' m ' moving with a velocity of' v'collides head on with another body of mass '2 m ' at rest. If the coefficient of restitution between the two bodies is' e', then the ratio of the velocities of the two bodies after collision is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1-že"
+      },
+      {
+        "id": "b",
+        "textEn": "1+ze"
+      },
+      {
+        "id": "c",
+        "textEn": "1+Že"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "According to conservation of linear momentum → mv + 2m x 0 = mv1 + 2mv2 0 = 01 + 202 ... (2) Coefficient of restitution V2 - V1 e = Ц1 - И2 02 - 01 → e e= 0-0 → ev = V2 - V1 → V1 = V2 - ev ... (iї) From Eqs. (i) and (ii), we get v = 02 - ev + 202 U = 302 - ev → v(1+ e) = 302 v(1+e) → V2 = ... (гii) Now, from Eq. (ii) and (iii), we get, v(1+e) 01 = v(1 - 2e) - ev = v(1 - 2e) → V1 = Thus, v2 V = e Ite"
+  },
+  {
+    "qNum": 128,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A thin uniform circular disc of mass 72 kg and radius 2 m is rotating about an axis passing through its centre and perpendicular to its plane. The work done to increase the angular speed of the disc from 90rev/min to 120rev/min is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "35 J"
+      },
+      {
+        "id": "b",
+        "textEn": "70 J"
+      },
+      {
+        "id": "c",
+        "textEn": "140 J"
+      },
+      {
+        "id": "d",
+        "textEn": "210 J"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Step 1: Find the moment of inertia of the disc. The moment of inertia (I) for a disc about its center is I = ÷ MR2 Here, the mass M = 2 kg, and the radius R = 2 m. So, I = 2 × = x (2)2 = 1x · ×4= 7 kgm2 Step 2: Change revolutions per minute (rev/min) to angular speed (rad/s). The first speed is 90 rev/min. To convert to radians per second: W1 = 90 × = 37 rad/s The second speed is 120 rev/min: w2 = 120 × 2n = 47 rad/s Step 3: Use the rotational kinetic energy formula to find work done. The work done to increase speed equals the change in rotational kinetic energy: Work Done = ДKE = [I(w½ - w}) Plug in the values: Work = 2 × „2 (4)2 - (3г)2 Calculate: (4п)≥ = 16т\" (3п)2 = 9т2 So, 1672 - 972 = 772 Therefore, Work = ¿ × „2 × 77\" = 10 × 7 = 70 J"
+  },
+  {
+    "qNum": 129,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A solid cylinder of mass 2 kg, length 40 cm and radius 10 cm is placed in contact with a solid sphere of mass 0.5 kg and radius 10 cm such that the centres of the two bodies lie along the geometrical axis of the cylinder. The distance of the centre of mass of the system of two bodies from the centre of the sphere is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "27 cm"
+      },
+      {
+        "id": "b",
+        "textEn": "15 cm"
+      },
+      {
+        "id": "c",
+        "textEn": "24 cm"
+      },
+      {
+        "id": "d",
+        "textEn": "18 cm"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Let the centre of the sphere be at origin ( x = 0 ). Then, the centre of the cylinder lies at a distance of x = 0.3 m from the sphere centre. CM of the system mIX1 + M2X2 Xcм = m1+ m2 2 x 0.3 + 0.5 x 0 2 + 0.5 0.6 XcM = 2.5 = 0.24 m or XCM = 24 cm (From the centre of sphere)"
+  },
+  {
+    "qNum": 130,
+    "subject": "PHYSICS",
+    "chapterEn": "Oscillations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the amplitude of a damped harmonic oscillator becomes half of its initial amplitude in a time of 10 s , then the time taken for the mechanical energy of the oscillator to become half of its initial mechanical energy is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2.5 s"
+      },
+      {
+        "id": "b",
+        "textEn": "20 s"
+      },
+      {
+        "id": "c",
+        "textEn": "10 s"
+      },
+      {
+        "id": "d",
+        "textEn": "S s"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Understanding the Amplitude Change: The formula for how the amplitude (4) of a damped oscillator changes over time is: A(t) = Ave-ot/ 2m where Ao is the starting amplitude, b is the damping constant, m is the mass, and t is time. We are told the amplitude drops to half its original valuc in 10 seconds. So, 4(t) = 42 when t = 10 s. Setting Up the Equation: We set 2 = Ape-10b/2m Divide both sides by 4o to get: 2 = e -106/2m Take the natural logarithm of both sides: In(2) = 2m So, m = (2) Now, How Long for Energy to Halve? Mechanical energy E is proportional to the square of amplitude: E x A'. It also decays exponentially, but at twice the rate: E(t) = Ege-bt/m We're looking for time when E(t) = 2 So, F = Eoe-bt/m Divide by Ep: 1 = e-bt/m Take the natural log: In(2) = Wt Plug in the Value of fracom: From before, # = (2) , so substitute this into the energy equation: In(2) = In2 t Divide both sides by -5 In(2) : t = 5 seconds Final Answer: It takes 5 seconds for the mechanical energy to become half of its original value."
+  },
+  {
+    "qNum": 131,
+    "subject": "PHYSICS",
+    "chapterEn": "Gravitation",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A body is projected from the Earth's surface with a speed V5 times the escape speed (Ve)• The speed of the body when it escapes from the gravitational influence of the Earth is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2Vo"
+      },
+      {
+        "id": "b",
+        "textEn": "Ve"
+      },
+      {
+        "id": "c",
+        "textEn": "ЗVe"
+      },
+      {
+        "id": "d",
+        "textEn": "5Ve"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Step 1: Use the conservation of energy When an object moves in Earth's gravity, its total energy (kinetic plus potential) stays the same if no energy is lost. Step 2: Write the energy equation The equation is: ¿mV? - GMm = {mV? +0 Here, Vi is the speed at the start, and Vf is the speed far away from Earth (where gravity is almost zero). Step 3: Substitute the initial speed The body is thrown with speed Vi = V5Ve, where Ve is escape velocity. Step 4: Plug in values and simplify ‡m(V5Ve)° _ 2Rm = ‡mV} → {mV2 - gRm = {mV} → ¿V¿ - дR = ¿V} Step 5: Express gR in terms of Ve Remember, Ve = v2gR. Square both sides to get V2 = 2gR. So, gR = ½. Step 6: Substitute and solve for Vf Plug gR = ½ into the previous equation: $V2 -· ={V} (5-1)½ = {V? 1· ={V? Multiply both sides by 2: 4V2 = V} Take square root: Vf = 2Ve"
+  },
+  {
+    "qNum": 132,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Plane",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A metal rod of area of cross-section 3 cm? is stretched along its length by applying a force of 9 × 104 N. If the Young's modulus of the material of the rod is 2 × 10\"Nm-?, the energy stored per unit volume in the stretched rod is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "13.5 × 10ãJm-3"
+      },
+      {
+        "id": "b",
+        "textEn": "9 × 105Jm -3"
+      },
+      {
+        "id": "c",
+        "textEn": "225 × 10\"Jm -3"
+      },
+      {
+        "id": "d",
+        "textEn": "4.5 × 10\"Jm-3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The energy stored per unit volume in a stretched rod u = × stress × strain 2 1 × stress × 2 stress Y 1 2 ( stress )½ 2 2 9×10* 1 3×10-4 2 × 1011 = 2.25 × 10\"Jm 2 (Æ) Y 9 × 106 2 × 10\"1"
+  },
+  {
+    "qNum": 133,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "An air bubble rises from the bottom to the top of a water tank in which the temperature of the water is uniform. The surface area of the bubble at the top of the tank is 125% more than its surface area at the bottom of the tank. If the atmospheric pressure is equal to the pressure of 10 m water column, then the depth of water in the tank is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "16.25 m"
+      },
+      {
+        "id": "b",
+        "textEn": "27 m"
+      },
+      {
+        "id": "c",
+        "textEn": "19 m"
+      },
+      {
+        "id": "d",
+        "textEn": "23.75 m"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Step 1: Find Surface Area Relationship The bubble's surface area at the top is 125% more than at the bottom. This means: Atop = Abottom + 1.25Abottom = 2.25Abottom Step 2: Connect Surface Area and Volume The volume (V) of a bubble is related to its surface area (A) by: V x A3/2 Step 3: Express Volume Change Let V1 be the volume at the bottom, and V½ at the top. Then, #= (47)312 = (225)312 =3.375 Step 4: Use Boyle's Law for Pressure and Volume Since the water temperature is the same, Boyle's law applies: p1V1 = p2V½ P1 = 7 = 3.375 Step 5: Write Out Pressure at Bottom and Top At the bottom, pressure is P1 = atmospheric pressure + pressure from water column with height h Atmospheric pressure is equal to water pressure from 10 m column. So: p1 = 10 + h At the top, the pressure is just the atmospheric pressure: p2 = 10 Step 6: Set Up the Equation and Solve for h So, P1 = 10th Set equal to 3.375: 10+h = 3.375 10 + h = 33.75 h = 23.75 m"
+  },
+  {
+    "qNum": 134,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If W1 is the work done in increasing the radius of a soap bubble from 'r' to ' 2r' and W2 is the work done in increasing the radius of the soap bubble from ' 2r ' to ' 3r ', then W1 : W2 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3:5"
+      },
+      {
+        "id": "b",
+        "textEn": "1: 1"
+      },
+      {
+        "id": "c",
+        "textEn": "2:3"
+      },
+      {
+        "id": "d",
+        "textEn": "3:4"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "To find the work done to make a soap bubble bigger, we use the formula: W = 2T • ДA Step 1: Find Change in Surface Area for W1 The surface area of a sphere is 4rr2. When the radius goes from r to 2r, the change in area is: 4A = 47 (2r)2-47p2 This simplifies to: = 167p2 - 4тp2 = 12тp2 Step 2: Find Work Done W1 Plug the change in area into the work formula: W1 = 2T • 12пp2 = 24тTr2 Step 3: Find Change in Surface Area for W2 Now, change the radius from 2r to 3r: ДA = 4т (3r)2-4т(2r)2 = 36пp2 - 16пp2 = 20пp2 Step 4: Find Work Done W2 Plug in this change in area: W2 = 2T • 20пp2 = 40тTp2 Step 5: Ratio W1 : W2 W1:W2= 24:40 =3:5"
+  },
+  {
+    "qNum": 135,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "To increase the length of a metal rod by 0.4% the temperature of the rod is to be increased by (Coefficient of linear expansion of the metal = 20 x 10-6°C-)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "373 K"
+      },
+      {
+        "id": "b",
+        "textEn": "473 K"
+      },
+      {
+        "id": "c",
+        "textEn": "200 K"
+      },
+      {
+        "id": "d",
+        "textEn": "100 K"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "We know that AL = L x AT →AT=A - (Æ)‡ = 0.004 x 20 × 10-* = 0.002 × 105 = 200 K"
+  },
+  {
+    "qNum": 136,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The power of a refrigerator that can make 15 kg of ice at 0°C from water at 30°C in one hour is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "6600 W"
+      },
+      {
+        "id": "b",
+        "textEn": "1925 W"
+      },
+      {
+        "id": "c",
+        "textEn": "2200 W"
+      },
+      {
+        "id": "d",
+        "textEn": "4620 W"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Heat released from water to bring it at 0°C, Q1 = mcwAT = 15 x 4200 × 30 = 1.89 × 10€ J Heat released to convert water at 0°C to ice at 0°C, Q2 = mLf = 15 x 3.34 × 105 = 5.01 × 10° J Total heat released Q=Q1+Qz = 1.89 × 10° + 5.01 × 10€ = 6.9 × 10° J : Power of refrigerator, P = 7 6.9 x 10€ = Ix60 x 60 = 1916.67 W Which is nearest to 1925 W"
+  },
+  {
+    "qNum": 137,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Three moles of an ideal gas undergoes a cyclic process ABCA as shown in the figure. The pressure, volume and absolute temperature at points A, B and C are respectively (P1, V1, I1), (P2, 3V1, T1) and (P2, V1, T2). Then, the total work done in the cycle ABCA is (R = Universal gas constant). PT B ЗV.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "RT1|3 In(3) + 2|"
+      },
+      {
+        "id": "b",
+        "textEn": "RT1|3 In(2)|"
+      },
+      {
+        "id": "c",
+        "textEn": "3RT1|n(3)|"
+      },
+      {
+        "id": "d",
+        "textEn": "RT131n(3) - 2]"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, process AB is isothermal Work done by the gas in isothermal process AB is, = WAB = nRT1 In = nRT1|n / ЗV -) = nRT1ln3 = 3RT1 In(3) Compression work of process BC on the gas is Wвc=pДV=Pг(Vı—ЗV) = -2p3V1 = -572 (3V)) = —→ ￾ЗRT1 {:.pг(3V1) = 3RT1} = -2RT1 Work done in process C'A = pAV = 0 Total work done in cyclic process ABCA is, WABCA = WAB + WBC + WCA = 3RT11n 3 - 2RT1 = RT1(31n(3 - 2)"
+  },
+  {
+    "qNum": 138,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermodynamics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The pressure of a mixture of 64 g of oxygen, 28 g of nitrogen and 132 g of carbon dioxide gases in a closed vessel is p. Under isothermal conditions if entire oxygen is removed from the vessel, the pressure of the mixture of remaining two gases is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Step 1: Calculate moles of each gas noг= 64 = 2 moles 32 28 NN2 = 28 = 1 mole 132 ncO2 = 44 = 3 moles Step 2: Add up all the moles for the total initial amount ni = noz + NN2 + NCOz = 2 + 1 + 3 = 6 moles Step 3: Find out how many moles are left after removing all the oxygen gas Only nitrogen (N2) and carbon dioxide (CO2) are left. nf = nN, + nco, = 1+3 = 4 moles Step 4: Relate pressure and moles using the formula pV = n.RT Since temperature and volume stay the same, the pressure is directly proportional to the number of moles. So, Bj = mý The starting pressure is p, so ฿ =& So, the final pressure is Pf = 4p"
+  },
+  {
+    "qNum": 139,
+    "subject": "PHYSICS",
+    "chapterEn": "Oscillations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A sound wave of frequency 210 Hz travels with a speed of 330 ms-1 along the positive X-axis. Each particle of the wave moves a distance of 10 cm between the two extreme points. The equation of the displacement function ( s) of this wave is ( x in metre, t in second)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "s(x, t) = 0.10 sin 4x - 1320t|m"
+      },
+      {
+        "id": "b",
+        "textEn": "s(x, t) = 0.05 sin [4x - 1320t|m"
+      },
+      {
+        "id": "c",
+        "textEn": "s(x, t) = 0.05 sin|1320x - 4t m"
+      },
+      {
+        "id": "d",
+        "textEn": "s(x,t) = 0.10 sin|1320x - 4t|m"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Step 1: Find the amplitude. The total distance from one extreme point to the other is 10 cm. So the amplitude is half of this: 5 cm = 0.05 m Step 2: Find the angular frequency ((w)). The frequency f is 210 Hz. Angular frequency: w = 2n f = 2 × 7 × 210 = 44 × 30 = 1320 rad/s. Step 3: Find the wave number (k). The speed v is 330 m/s. Wave number: k = w = 330 = 4 rad/m. Step 4: Write the equation of the wave. The standard equation for a wave traveling along the positive X-axis is s(x, t) = A sin(kx - wt). Here, A = 0.05 m, k = 4 rad/m, and w = 1320 rad/s, so: s(x, t) = 0.05 sin(4x - 1320t)"
+  },
+  {
+    "qNum": 140,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A string vibrates in its fundamental mode when a tension 11 is applied to it. If the length of the string is decreased by 25% and the tension applied is changed to F2p the fundamental frequency of the string increases by 100%, then T (Linear density of the string is constant)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Step 1: Formula for Fundamental Frequency The basic formula for the frequency of a vibrating string is: f=ŻV‡ Here, f is frequency, I is the length of the string, I is the tension, and u is mass per unit length (which stays the same in this problem). Step 2: Frequency with Initial Length and Tension The first frequency, with length l and tension T1 is: F=ŹV Step 3: Frequency After Changing Length and Tension The length of the string is shortened by 25%, so the new length is 75% of l, or fl. The new tension is T2 and the new frequency becomes 2 f1 (it increases by 100%): 291 = 2(70) se Step 4: Set Up the Equation Now, make it easier by expressing 2f1 in terms of the formula: 2/1 = (3/2111 Because splitting the denominator gives 2 × 2(⅖) = 73/27 • Step 5: Plug f1 from Step 2 into the New Equation Replace f1 in the new formula using the old frequency formula: 2 (IV=) = 3/2TV Step 6: Simplify the Equation Multiply both sides to clear out the denominators: I =3N Multiply both sides by 3l: 3V#=2V Step 7: Get Rid of Square Roots by Squaring Both Sides Square each side to eliminate the square roots: 9] =17 The u cancels out: 971 = 4T2 Step 8: Find 7 Divide both sides by 4T1 to solve for : · = 1"
+  },
+  {
+    "qNum": 141,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "An object of height 3.6 cm is placed normally on the principal axis of a concave mirror of radius of curvature 30 cm . If the object is at a distance of 10 cm from the principal focus of the mirror, then the height of the real image formed due to the mirror is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5.4 cm"
+      },
+      {
+        "id": "b",
+        "textEn": "3.6 cm"
+      },
+      {
+        "id": "c",
+        "textEn": "1.8 cm"
+      },
+      {
+        "id": "d",
+        "textEn": "2.7 cm"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Focal length of concave mirror f= ¿ = -½ =-15 cт Object distance from the pole of the mirror u = -(f + 10) = -(-15 + 10) = 5 cm According to question, for real image formed by a concave mirror, the object must be placed beyond the focal point. If the object is 10 cm from the principle focus and the focal length is 15 cm, the object distance from the pole is и = - (15 + 10) = -25 cm Using mirror formula, 1 1 = + → 1 -15 = + -25 25 15 -37.5 cm hi ho .m = hi -37.5 → 3.6 -25 →h; = -5.4 cm The negative sign indicates that the image is real and inverted."
+  },
+  {
+    "qNum": 142,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Monochromatic light of wavelength 6000A incidents on a small angled prism. If the angle of the prism is 6°, the refractive indices of the material of the prism for violet and red lights are respectively 1.52 and 1.48, then the angle of dispersion produced for this incident light",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "30°"
+      },
+      {
+        "id": "b",
+        "textEn": "36°"
+      },
+      {
+        "id": "c",
+        "textEn": "24°"
+      },
+      {
+        "id": "d",
+        "textEn": "0°"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "To find the angle of dispersion, we use the formula: б = (n1 - N2)A Here, n1 and n2 are the refractive indices for violet and red lights, and A is the prism's angle. Plug in the values: n1 = 1.52, n2 = 1.48, A = 6°. 8 = (1.52 - 1.48) × 6 = 0.04 × 6 = 0.24° So, the angle of dispersion is 0.24°, which is about 0.2°."
+  },
+  {
+    "qNum": 143,
+    "subject": "PHYSICS",
+    "chapterEn": "Mechanical Properties of Solids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "In Young's double slit experiment, if the distance between Sth bright and 7th dark fringes is 3 mm, then the distance between 5th dark and 7th bright fringes is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "6 mm"
+      },
+      {
+        "id": "b",
+        "textEn": "3 mm"
+      },
+      {
+        "id": "c",
+        "textEn": "5 mm"
+      },
+      {
+        "id": "d",
+        "textEn": "4 mm"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Step 1: Find the position equations for the fringes. The position of the nth bright fringe is given by: Yn = nd So, for the 5th bright fringe: 35 = 2 The position of the nth dark fringe is: Yn = (2n-1)D1 For the 7th dark fringe: y7 = (2×7-1)DX Step 2: Use the given distance between 5th bright and 7th dark fringes. Distance between the 7th dark and 5th bright fringe: yr - y5 = 12d - 52 First, make the denominators the same: 13DA 1AДЛ = ЗДЛ =3 × 10-ª m The distance given in the question is 3 mm: Step 3: Find the value of Divide both sides by 3: 21 = 1 × 10-3 Now multiply both sides by 2: D = 2 × 10-3 m So, a = 2 mm ... (i) Step 4: Find the positions needed for the second distance. Position of the 7th bright fringe: y'/ = 1D Position of the Sth dark fringe: y'⅕ = {2×5-1)D = QDX Step 5: Calculate the distance between 5th dark and 7th bright fringes. Y4 - ⅓ = 70 - 2d Make denominators the same: 12d - 24 = 2d Step 6: Find the final answer using the value from earlier. From (i), a = 2 mm, so: 2d = ½ × 2 mm = 5 mm Final Answer: Distance between 5th dark and 7th bright fringes is 5 mm."
+  },
+  {
+    "qNum": 144,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "Four electric charges 2uC, Q, 4uC and 12uC are placed on A-axis at distance x = 0,1 cm, 2 cm and 4 cm respectively. If the net force acting on the charge at origin is zero, then Q =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-3.5pC"
+      },
+      {
+        "id": "b",
+        "textEn": "-1.75pC"
+      },
+      {
+        "id": "c",
+        "textEn": "-2.75pC"
+      },
+      {
+        "id": "d",
+        "textEn": "-5.5pC"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "2uC Q + lem - 2 cm 4 cm Net force on the charge at origin = 0 2×10-*Q 1x10-2)7 + 2x10-\"x4x1( (2×10-2) → ATEO + 2x10-*x12×10-6 (4×10-*) 4 × 10-6 12 × 10-€ → 10-1 + 4x 10-1 16 × 10-1 → Q + 10-° + × 10-° = 0 =0 = 0 →Q + ]×10°=0 →Q=-]X10°C=-]HF=-1.75HF"
+  },
+  {
+    "qNum": 145,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If a particle of mass 10 mg and charge 2uC at rest is subjected to a uniform electric field of potential difference 160 V , then the velocity acquired by the particle is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9 ms -1"
+      },
+      {
+        "id": "b",
+        "textEn": "4 ms -1"
+      },
+      {
+        "id": "c",
+        "textEn": "6 ms-1"
+      },
+      {
+        "id": "d",
+        "textEn": "8 ms -1"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "According to work energy theorem, W = qAV KEf - KEi = qДV 1 [mv - 0 = 2 × 10-6 x 160 1 × 10-5v2 = 3.2 × 10-1 →v=64→v=8т/s"
+  },
+  {
+    "qNum": 146,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The potential difference between points C and D of the electrical circuit shown in the figure is - 1.8 A 60 T 1.3 A 80 AAA 40 1A G",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "28 V"
+      },
+      {
+        "id": "b",
+        "textEn": "32 V"
+      },
+      {
+        "id": "c",
+        "textEn": "24 V"
+      },
+      {
+        "id": "d",
+        "textEn": "20 V"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "E 4 A www 80 ywwr 30 1.8 A- B Using, EI = 0, at B, Івc = 4 + 1.8 = 5.8 A Also, At C, IcD = 5.8 - 1.3 - 1 = 3.5 A So, potential difference between C and D is VCD = IcD × RCD = 3.5 × 8 = 28.0 V"
+  },
+  {
+    "qNum": 147,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The length of a potentiometer wire is 2.5 m and its resistance is 80. A cell of negligible internal resistance and emf of 2.5 V is connected in series with a resistance of 24252 in the primary circuit. The potential difference between two points separated by a distance of 20 cm on the potentiometer wire is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1.6 mV"
+      },
+      {
+        "id": "b",
+        "textEn": "4.8 mV"
+      },
+      {
+        "id": "c",
+        "textEn": "6.4 mV"
+      },
+      {
+        "id": "d",
+        "textEn": "3.2 mV"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Total resistance, R = 242 + 8 = 2502 : Current in the primary circuit, І = ₽ = 250 = 0.01 A Potential drop across the potentiometer wire, V'= I x Rwire = 0.01 × 8 = 0.08 V : Potential gradient, K = 1 = 2.5 = 0.032 V/m : Potential difference between two points separated by a distance of 20 cm, V\" = K × 1 = 0.032 × 0.2 = 0.0064 V = 6.4× 10-3 V = 6.4тV"
+  },
+  {
+    "qNum": 148,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The magnetic field due to a current carrying circular coil on its axis at a distance of V/2 d from the centre of the coil is B. If d is the diameter of the coil, then the magnetic field at the centre of the coil is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "18B"
+      },
+      {
+        "id": "b",
+        "textEn": "27B"
+      },
+      {
+        "id": "c",
+        "textEn": "ЗB"
+      },
+      {
+        "id": "d",
+        "textEn": "9B"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "HOIRZ 2(R2 +22)3/2 here, x v2d=V2(2R) = 2V2R HOIRZ 2R2 + (2VZ)2 3/2 HOIRZ 2|R2 +8R2 3/2 (: d = 2R) HOIRZ 2|(3R)213/2 HOIRZ 2 × (3R)3 MOI B= 54R = 27 1 B= 27 • × Bc → BC = 27B IHOI 2R"
+  },
+  {
+    "qNum": 149,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A square coil of side 10 cm having 200 turns is placed in a uniform magnetic field of 2 T such that the plane of the coil is in the direction of magnetic field. If the current through the coil is 3 mA, then the torque acting on the coil is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "12 × 10-3Nm"
+      },
+      {
+        "id": "b",
+        "textEn": "24 × 10-3Nm"
+      },
+      {
+        "id": "c",
+        "textEn": "6 × 10-3Nm"
+      },
+      {
+        "id": "d",
+        "textEn": "zero"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Torque, т = NLAB sin O = 200 × 3 x 10-3 x (10 × 10-2)2 x 2 x sin 90° = 12 × 10-3 N - m"
+  },
+  {
+    "qNum": 150,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The magnetic field at a point P on the axis of a short bar magnet of magnetic moment M is B. If another short bar magnet of magnetic moment 2 M is placed on the first magnet such that their axes are perpendicular and their centres coincide. The resultant magnetic field at the point P due to both the magnets is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "ЗB"
+      },
+      {
+        "id": "b",
+        "textEn": "V3B"
+      },
+      {
+        "id": "c",
+        "textEn": "VžB"
+      },
+      {
+        "id": "d",
+        "textEn": "2B"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "On the axial position of bar magnet B1 = 1T x 2 Similarly, B2 = 40 x p3 here m' = 2m •• B2 = Ho 2m - • p3 Since, B1 = B2 = B :. Bresultant = V Bị+ B¿^ = V B' + B° = V2B"
+  },
+  {
+    "qNum": 151,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A circular coil of area 3 × 10-2 m°, 900 turns and a resistance of 1.89 is placed with its plane perpendicular to a uniform magnetic field of 3.5 × 10-5 T. The current induced in the coil when it is rotated through 180° in half a second is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2.1 mA"
+      },
+      {
+        "id": "b",
+        "textEn": "1.8 mA"
+      },
+      {
+        "id": "c",
+        "textEn": "1.5 mA"
+      },
+      {
+        "id": "d",
+        "textEn": "2.7 mA"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Aф Induced emf, e = -N At 900 (Ф2-Ф) Дt -900 (BA cos 180° - BA cos 0°) -2BA 2BA = -900 = 900 × Дt Дt 900 x 2 × 3.5 x 10- x 3 × 10-2 0.5 = 3.78 × 10-3 V e . F = 3.78 x 10-3 R 1.8 = 2.1 × 10-3 A = 2.1 mA"
+  },
+  {
+    "qNum": 152,
+    "subject": "PHYSICS",
+    "chapterEn": "Electromagnetic Induction",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "An electric bulb, an open coil inductor, an AC source and a key are all connected in series to form a closed circuit. They key is closed and after some time an iron rod is inserted into the interior of the inductor, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "the glow of the bulb increases."
+      },
+      {
+        "id": "b",
+        "textEn": "the glow of the bulb remains unchanged."
+      },
+      {
+        "id": "c",
+        "textEn": "the glow of the bulb decreases."
+      },
+      {
+        "id": "d",
+        "textEn": "the bulb does not glow."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "When iron rod is inserted into interior of the inductor, then its self inductance increases. Since, XI = WL i.c., XI x L Thus, due to increase in the value of L, XI, also increases. Hence, current decreases. Thus, the glow of the bulb decreases."
+  },
+  {
+    "qNum": 153,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the rate of change in electric flux between the plates of a capacitor is 97 × 10⅔Vms-, then the displacement current inside the capacitor is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.36p A"
+      },
+      {
+        "id": "b",
+        "textEn": "0.25M A"
+      },
+      {
+        "id": "c",
+        "textEn": "3.14p A"
+      },
+      {
+        "id": "d",
+        "textEn": "4H A"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Displacement current do ID = E0 dt = 8.854 × 10-12 × 9т × 103 = 0.25 × 10-° A = 0.25M A"
+  },
+  {
+    "qNum": 154,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "20 kV electrons can produce X- rays with a minimum wavelength of",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "O.248Å"
+      },
+      {
+        "id": "b",
+        "textEn": "0.41Å"
+      },
+      {
+        "id": "c",
+        "textEn": "0.099 nm"
+      },
+      {
+        "id": "d",
+        "textEn": "0.062 nm"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "To find the smallest (minimum) wavelength of X-rays made by 20 kV electrons, use this formula: Amin = h = he where: h = Planck's constant = 6.626 × 10-34 Js c = speed of light = 3 × 108 m/s e = charge of electron = 1.6 × 10-19 C V = voltage = 20,000 V = 20 × 103 V Plug in the numbers: Amin = 6.626×10-31x3×108 1.6×10-19 ×20× 103 Solve the calculation: Amin = 0.062 × 10-9 m We can also write this as: Amin = 0.062 nm"
+  },
+  {
+    "qNum": 155,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "The ratio of wavelengths of second line in Balmer series and the first line in Lyman series of hydrogen atom is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2:1"
+      },
+      {
+        "id": "b",
+        "textEn": "9:4"
+      },
+      {
+        "id": "c",
+        "textEn": "4 : 1"
+      },
+      {
+        "id": "d",
+        "textEn": "3 :2"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "‡=R(-#) For the second line of Balmer series, n1 = 2 and n2 = 4 3R =R(·-16) = 38 → Xв = 36 For the first line of Lyman series, n1 = 1 and n2 = 2 : À=R(È-ž) =R(1-1) - 3R 4 :. XL = 3R 4 -= 1 .. Aв : Aд = 4 : 1"
+  },
+  {
+    "qNum": 156,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "A radioactive material of half-life 2.5 hours emits radiation that is 32 times the safe maximum level. The time (in hours) after which the material can be handled safely is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "10"
+      },
+      {
+        "id": "b",
+        "textEn": "25"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "12.5"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The safe level of radiation is 32 times less than what the material gives off now. Each time a half-life (2.5 hours) passes, the radiation becomes half of what it was before. We can write this as: (½)\" = 2 where n is the number of half-lives needed until the radiation is safe. We know $ = (½)' . So, n = 5. This means it takes 5 half-lives to reach a safe level. Calculating total time: -=5→t=5×T1/2 Each half-life is 2.5 hours, so total time is: t = 5 x 2.5 = 12.5 hours"
+  },
+  {
+    "qNum": 157,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the number of uranium nuclei required per hour to produce a power of 64 kW is 7.2 × 101, then the energy released per fission is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.64 × 10-10 J"
+      },
+      {
+        "id": "b",
+        "textEn": "3.2 x 10-3 J"
+      },
+      {
+        "id": "c",
+        "textEn": "0.32 × 10-10 J"
+      },
+      {
+        "id": "d",
+        "textEn": "3.2 × 10- J"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "E=Pxt =64 × 103 x (60 × 60) =64 × 10⅔ × 3.6 × 103 =2.3 × 10° J E Energy released per fission = N 2.304 × 108 = 0.32 × 10 -10 J 7.2 x 1018"
+  },
+  {
+    "qNum": 158,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "According to a graph drawn between the input and output voltages of a transistor connected in common emitter configuration, the region in which transistor acts as a switch is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "cutoff or saturation region"
+      },
+      {
+        "id": "b",
+        "textEn": "active region"
+      },
+      {
+        "id": "c",
+        "textEn": "active or saturation region"
+      },
+      {
+        "id": "d",
+        "textEn": "cutoff or active region"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "To use transistor as a switch in a common emitter configuration, the transistor operates in cutoff and saturation region. In cutoff region, the transistor is \"off\" and acts like an open switch, allowing no current to flow between the collector and emitter. In saturation region, the transistor is \"on\" and acts like a closed switch (short circuit) between the collector and emitter, allowing maximum current to flow. In active region, transistor works as an amplifier."
+  },
+  {
+    "qNum": 159,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "If the energy gap of a semiconductor used for the fabrication of an LED is nearly 1.9 eV , then the color of the light emitted by the LED",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "white"
+      },
+      {
+        "id": "b",
+        "textEn": "red"
+      },
+      {
+        "id": "c",
+        "textEn": "green"
+      },
+      {
+        "id": "d",
+        "textEn": "blue"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "hc x=È 6.62 x 10-34 × 3 × 108 1.9 × 1.6 × 10-19 = 6.53 × 10-7 m ~ 653 nm The visible light spectrum ranges approximately 400 nm (violet) to 700 nm (red). A wavelength of 653 nm falls with in the red part of the spectrum. Therefore, the colour of the light emitted by the LED is red."
+  },
+  {
+    "qNum": 160,
+    "subject": "PHYSICS",
+    "chapterEn": "Communication Systems",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 3 May 2025 Shift 1",
+    "stemEn": "When the receiving antenna is on the ground, the range of a transmitting antenna of height 980 m is (Radius of the Earth = 6400 km )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "56 km"
+      },
+      {
+        "id": "b",
+        "textEn": "112 km"
+      },
+      {
+        "id": "c",
+        "textEn": "72.4 km"
+      },
+      {
+        "id": "d",
+        "textEn": "224 km"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Range, d = V2Rh = V 2 × 6400 x 103 x 980 = 112 x 103 m = 112 km"
+  }
+]

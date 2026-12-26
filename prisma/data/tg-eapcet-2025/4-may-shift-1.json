@@ -1,0 +1,2242 @@
+[
+  {
+    "qNum": 1,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The radius of second orbit of hydrogen atom is same as that of orbit (n) of an ion (x), n and x are respectively.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4, Be?+"
+      },
+      {
+        "id": "b",
+        "textEn": "3,Li*+"
+      },
+      {
+        "id": "c",
+        "textEn": "4, Be3+"
+      },
+      {
+        "id": "d",
+        "textEn": "2, He+"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Formula for orbit radius: The radius of the nth orbit in a hydrogen-like ion is: Tn = nao Here, rn is the radius of the orbit, n is the orbit number, ao is the Bohr radius, and Z is the atomic number. Radius for Hydrogen atom (Z = 1): For the second orbit of hydrogen (n = 2): TH = 2a2 = 400 Radius for other ion: For an ion x with atomic number Z and orbit number n: Tx = nan Set radii equal to each other: Since the radii are equal: n'as = 400 Solve for n?: Divide both sides by ao: ⅘ =4 Multiply both sides by Z: nŻ = 4Z Find values for n and Z: Try Z = 4 (which is for Be3+): n' = 4 × 4 = 16 So, n = 4. Answer: The orbit number n is 4, and the ion x is Be+"
+  },
+  {
+    "qNum": 2,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "An electromagnetic radiation of wavelength 331.5 nm is made to strike the surface of a metal. Electrons are emitted with a kinetic energy of 12 × 105 J mol-'. The work function (in eV ) of the metal is (h = 6.63 x 10-34Js, N1 = 6 × 1023 mol')",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1.5"
+      },
+      {
+        "id": "b",
+        "textEn": "3.0"
+      },
+      {
+        "id": "c",
+        "textEn": "3.5"
+      },
+      {
+        "id": "d",
+        "textEn": "2.5"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "According to the question, given values are Planck's constant, h = 6.63 × 10-34Js NA = 6 × 1023 mol-1 Wavelength, 1 = 331.5 nm = 331.5 × 10-9 m Kinetic energy (per mole) = 1.2 × 10' J/mol The energy of a single photon is given by the formula, E = he Substituting the given values, 6.63 × 10-34 x 3 × 108 331.5 × 10-9 = 6.00 × 10-19 J Energy per mole of photons, Emol = 6.00 × 10-19 x 6 x 1023 = 3.6 x 10ã J/mol Using photoelectric equation (per mole) Work function (mol) = Emol - KE = 3.6 × 10-* - 1.2 × 105 = 2.4 × 10° J/mol Since, 1eV = 96,485 J/mol ф = 2.4x10° ~ 2.5eV 96485"
+  },
+  {
+    "qNum": 3,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Match the following List-I (Element) (A) Cd (B) Eu (C) Se (D) Ba The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "IV"
+      },
+      {
+        "id": "b",
+        "textEn": "List-II (Block)"
+      },
+      {
+        "id": "c",
+        "textEn": "f-block"
+      },
+      {
+        "id": "d",
+        "textEn": "s-block"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Let's determine the block for each element provided: (A) Cd (Cadmium) Cadmium (atomic number 48) is located in Group 12, Period 5 of the periodic table. Its electron configuration is [Kr] 4d'° 5s'. Elements in Groups 3 through 12, where the d-orbitals are being filled, are known as d-block elements. Cadmium fits this description. So, (A) Cd matches with (III) d-block. (B) Eu (Europium) Europium (atomic number 63) is a lanthanide element. Lanthanides and actinides are typically placed below the main body of the periodic table and comprise the f-block elements, where the f-orbitals are being filled. Its electron configuration is [Xe] 4f' 6s?. So, (B) Eu matches with (I) f-block. (C) Se (Selenium) Selenium (atomic number 34) is located in Group 16, Period 4 of the periodic table. Its electron configuration is [Ar] 3d' 4s? 4p*. Elements in Groups 13 through 18, where the p-orbitals are being filled, are known as p-block elements. Selenium fits this description. So, (C) Se matches with (IV) p-block. (D) Ba (Barium) Barium (atomic number 56) is located in Group 2, Period 6 of the periodic table. Its electron configuration is [Xe] 6s?. Elements in Group 1 (alkali metals) and Group 2 (alkaline earth metals), where the s-orbitals are being filled, are known as s-block elements. Barium fits this description. So, (D) Ba matches with (II) s-block. Combining the matches: A - !!I B-1 C-IV D-II"
+  },
+  {
+    "qNum": 4,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In long form of periodic table an element' E' has atomic number 78 . The period and group number of the element are x and y respectively. (x + y) is equal to",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "18"
+      },
+      {
+        "id": "b",
+        "textEn": "15"
+      },
+      {
+        "id": "c",
+        "textEn": "17"
+      },
+      {
+        "id": "d",
+        "textEn": "16"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The given atomic number 78 corresponds to the element platinum (Pt). The electronic configuration of platinum is Pt(Z = 78) = [Xe]4f1152°6s1 From the electronic configuration, the highest principal quantum number is 6 (from 6s' ), so the period number x = 6 For d-block elements, the group number is obtained by adding the electrons that is present in the (n - 1)d and ns- orbitals. Here, 5d°6s', 10 electrons Hence, the group number y = 10 Therefore, the sum x + y = 6 + 10 = 16."
+  },
+  {
+    "qNum": 5,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In which of the following options, the molecules are correctly arranged in the increasing order of their bond angles?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "NH3 < Oз < H,0 < S0г"
+      },
+      {
+        "id": "b",
+        "textEn": "H20 < Oз < NH3 < SO2"
+      },
+      {
+        "id": "c",
+        "textEn": "H20 < NH3 < SO2 < 03"
+      },
+      {
+        "id": "d",
+        "textEn": "H20 < NH3 < 03 < S02"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The structure of the given molecules with their bond angles are given below. 104.5\" 107° H H2O H NHз Q: :0 :Ö: SO2 Hence, the increasing order of bond angle is H2O < NH3 < O3 SO2 (~104.5) (~107)(~116.8) 2199"
+  },
+  {
+    "qNum": 6,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding and Molecular Structure",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In which of the following the compounds are correctly arranged in the decreasing order of boiling points?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "HF > H20 > NH3 > PH3"
+      },
+      {
+        "id": "b",
+        "textEn": "H20 > HF > NH3 > PH3"
+      },
+      {
+        "id": "c",
+        "textEn": "H20 > HF > PH3 > NH3"
+      },
+      {
+        "id": "d",
+        "textEn": "HF > NH3 > H20 > PH3"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The boiling point order is primarily determined by hydrogen bonding strength and network. H2O forms the most extensive hydrogen bond network due to two lone pairs. HF possesses very strong individual hydrogen bonds, but a less extensive network. NH3 exhibits weaker hydrogen bonding compared to H2O and HF . PH3 lacks hydrogen bonding, having only weaker dipole-dipole forces. Hence, the correct order is H20 > HF > NH3 > PHз"
+  },
+  {
+    "qNum": 7,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The force (F) required to maintain the flow of layers of a liquid is equal to ( A = area of contact of layers dz = distance between the layers du = change in velocity n = coefficient of viscosity)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "nae A"
+      },
+      {
+        "id": "b",
+        "textEn": "Ntu . A"
+      },
+      {
+        "id": "c",
+        "textEn": "NA di"
+      },
+      {
+        "id": "d",
+        "textEn": "nĩ đu"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The force (F) required to maintain the steady flow of liquid layers is defined by Newton's law of viscosity. This force is directly proportional to the area of contact (A) and the velocity gradient (da), with the proportionality constant being the coefficient of viscosity ( n). Mathematically, this relationship is expressed as F=nA₫"
+  },
+  {
+    "qNum": 8,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Redox Reactions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Consider the following redox reaction in basic medium. xCr(OH) з + y(103)- + z(OH) - → a(CrO4)\"- + 6(I) - + c (H2O) The incorrect option about it is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "x+ У= 3"
+      },
+      {
+        "id": "b",
+        "textEn": "a +b =7"
+      },
+      {
+        "id": "c",
+        "textEn": "z = 4"
+      },
+      {
+        "id": "d",
+        "textEn": "6 = 1"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The balanced chemical equation: 2Cr(OH)з + 103 + 40H → 2Cr0% +I + 5H20 Match the given general form to the balanced equation: xCr(OH)з + y(103)- + z(OH)- → a(CrO4)2- + 6(I)- + c(H20) Compare the numbers of each substance: From the balanced equation, x = 2, y = 1, z = 4, a = 2, b = 1, c = 5 Check the answer: Option (b) is wrong because a + b = 2 + 1 = 3, not 7."
+  },
+  {
+    "qNum": 9,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Thermodynamics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The entropy and enthalpy changes for the reaction CO(g) + H2O(g) = CO2(g) + H2(g) at 300 K and 1 atm are respectively -42.4JK-' and -41.2 kJ . The temperature at which the reaction will go in the reverse direction is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "761.8 K"
+      },
+      {
+        "id": "b",
+        "textEn": "671.8 K"
+      },
+      {
+        "id": "c",
+        "textEn": "961.8 K"
+      },
+      {
+        "id": "d",
+        "textEn": "971.8 K"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, AS = -42.4JK-1 AH = -41.2 kJ = -41200 J Using the equation, AG = AH - TAS At equilibrium, AG = 0, So Tea = 25 • -41200 J Іeą= -42.4JK-T ~ 971.8 K"
+  },
+  {
+    "qNum": 10,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Equilibrium",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The volume of water required to dissolve 0.1 gPbCI2 to get a saturated solution (in mL) is (Given Ksp (PbCI2) = 3.2 × 10-; Atomic mass of Pb = 207u )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "150"
+      },
+      {
+        "id": "b",
+        "textEn": "100"
+      },
+      {
+        "id": "c",
+        "textEn": "120"
+      },
+      {
+        "id": "d",
+        "textEn": "180"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given that, Mass of PbCl2 to dissolve = 0.1 g Ksp (PbC12) = 3.2 × 10-8 Atomic mass of Pb = 207u Atomic mass of Cl = 35.5u For PbC12 (s) = Pb2t (ag) + 2C1- (ag), the Ksp expression is Ksp = [Pb2+] [C1-]2 = (S) (25)? = 453 3.2 × 10-8 = 453 S3 = 8 × 10-9 S = 2 × 10-3 mol/L =(2 × 10-3 mol/L) × (278.0 g/mol) =0.556 g/L Mass of PbC12 Volume (L) = Solubility (g/L) 0.1 g ~ 0.17985 L 0.556 g/L So, volume ~ 180 mL"
+  },
+  {
+    "qNum": 11,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "1 mL of \" x volume\" H202 solution on heating gives 20 mL of oxygen gas at STP. The (w/v)% corresponding to \" x volume\" of H202 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3.03"
+      },
+      {
+        "id": "b",
+        "textEn": "6.06"
+      },
+      {
+        "id": "c",
+        "textEn": "9.09"
+      },
+      {
+        "id": "d",
+        "textEn": "30.3"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The problem states that 1 mL of the H202 solution yields 20 mL of oxygen gas at STP. By definition, \" x volume\" H202 means that 1 mL of the solution produces x mL of O2 at STP. Therefore, the volume strength, x, is 20 . The decomposition of hydrogen peroxide is: 2H202 —→ 2H20 + 02 From the stoichiometry, 2 moles of H202(2 × 34 g = 68 g) produce 1 mole of O2(22.4 L at STP). If an H202 solution has a volume strength of'x', it means 1 L(1000 mL) of the solution produces 'x'L of O2 at STP. Mass of H2O2 required to produce ' x 'L of O2. 68 gH202 Mass of H20г = × (x LO2) 22.4 LO2 68x 22.4 8 This mass of H2O2 is present in 1000 mL of the solution. The (w/v)% is calculated as Mass of solute (g) (г/v)% = × 100 Volume of solution (mL) 68x (w/v)% = 22.4 × 100 1000 68x 68x (w/v)% = 22.4× 10 = 224 = 17x 56 By substituting x = 20, (w/V)% = 6.06%."
+  },
+  {
+    "qNum": 12,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Identify the correct statement from the following I. LiF is less soluble in water than NaF II. Both LiCI and MgC12 are insoluble in ethanol III. Both Li and Mg form nitrides IV. Na2CO3 gives CO2 on heating",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "I and IV"
+      },
+      {
+        "id": "b",
+        "textEn": "I and III"
+      },
+      {
+        "id": "c",
+        "textEn": "I and II"
+      },
+      {
+        "id": "d",
+        "textEn": "Il and III"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Statement I and III are correct while II and IV are incorrect. The correct forms of II and IV are as follows. II. LiCI is soluble in ethanol due to its polar nature and small size. MgC1, is sparingly soluble but not completely insoluble. IV. Na2CO3 does not decompose to CO2 just by heating under normal conditions."
+  },
+  {
+    "qNum": 13,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The major ingredient (51%) in Portland cement is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CazSiO4"
+      },
+      {
+        "id": "b",
+        "textEn": "Caзбі05"
+      },
+      {
+        "id": "c",
+        "textEn": "CaзAl30в"
+      },
+      {
+        "id": "d",
+        "textEn": "CaSO1￾2H≥O"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The major ingredient (~ 51%) in Portland cement is tricalcium silicate Ca3SiO5, also called C3 S). It is mainly responsible for the early strength development of cement by rapidly reacting with water to form calcium silicate hydrate and calcium hydroxide. Its high percentage ensures quick setting and hardening of concrete structure."
+  },
+  {
+    "qNum": 14,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrogen",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Boron trifluoride on reaction with lithium aluminium hydride in ether gives LiF° AIF3 and X. X on reaction with NH3 gives Y. Y on further heating gives a compound Z. The number of o-bonds and n-bonds in Z are x and y respectively. (x + y) is equal to",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "15"
+      },
+      {
+        "id": "b",
+        "textEn": "12"
+      },
+      {
+        "id": "c",
+        "textEn": "14"
+      },
+      {
+        "id": "d",
+        "textEn": "18"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Step 1: Reaction with Lithium Aluminium Hydride When boron trifluoride (BF3) reacts with lithium aluminium hydride (LiAIH4) in ether, it forms lithium fluoride (LiF), aluminium fluoride (AIF3), and diborane (B2H6): Ether 4BF3 + 3LiAIH4 → 3LiF + 3AIF3 + B2H6 Step 2: Naming the Product X So, here X = B,H6 (which is called diborane). Step 3: Reaction of X with Ammonia Diborane (B,H6) reacts with ammonia (NH3) to first form an adduct, which is a combined compound: [B,H6 • 2NH3]. Step 4: Heating to Get Z When this adduct is heated, it breaks down to give borazine (B3N,H6), which is compound Z, and hydrogen gas (H2): 2 B2H6 + 2 NH3 → B2H6 • 2 NH3 2 B3N3H6(4) + H2 Step 5: Counting Sigma (ơ) and Pi (n) Bonds in 2 Borazine (B3N&H6) is a ring, and its bonds are: There are 6 sigma (o) bonds between B and N in the ring. There are 3 sigma (o) bonds between B and H. There are 3 sigma (o) bonds between N and H. So, the total number of ơ bonds (x) is: 6 + 3 + 3 = 12. There are 3 pi (7) bonds (y) in the ring. So, x + y = 12 + 3 = 15."
+  },
+  {
+    "qNum": 15,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Polymers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Consider the following sequence of reaction 2CH}C1 + Si → X 573 K H2O →Y polymerisation → Z The repeating structural unit in Z is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CHзSi-"
+      },
+      {
+        "id": "b",
+        "textEn": "(CHз)≥Sі-O"
+      },
+      {
+        "id": "c",
+        "textEn": "CHз"
+      },
+      {
+        "id": "d",
+        "textEn": "-Si-O"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The reaction involved is as follows Cu H2O 2CH,C1 + Si → (CH3)2SiC12 573 K → (CH3)2Si(OH)2(Y) + 2HC1 (X) Polymerisation (CHз)¿Si(OH)2(Y) - Si(CH3)2 - O|- Thus, repeating unit in Z is - [Si(CH3)2 - O]-"
+  },
+  {
+    "qNum": 16,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Which of the following is not the common component of photochemical smog?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Ozone"
+      },
+      {
+        "id": "b",
+        "textEn": "Formaldehyde"
+      },
+      {
+        "id": "c",
+        "textEn": "Acrolein"
+      },
+      {
+        "id": "d",
+        "textEn": "Sulphur dioxide"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Photochemical smog is formed by the reaction of sunlight with pollutants like nitrogen oxides (NOx ) and hydrocarbons (VOCS). Among the given compounds, only sulphur dioxide (SO2) is not a typical component of photochemical smog. Instead, it is mainly associated with classical smog."
+  },
+  {
+    "qNum": 17,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Identify the compound (Z) in the following reaction sequence Br (i) Alc. KOH, X- HO (ii) NaNH: y Isomcrisation, Z Hg'/H 333 K",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "propanal"
+      },
+      {
+        "id": "b",
+        "textEn": "propanone"
+      },
+      {
+        "id": "c",
+        "textEn": "propanoic acid"
+      },
+      {
+        "id": "d",
+        "textEn": "propanamide"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The reaction sequence is as follows Br Br 11g 71.333 K () Ale: KOШ,H;C - C = CH (in) NaNH: Propyne + H,C - C = CH, Isumerisation OH Propanone Propanone (2) So, Z is propanone."
+  },
+  {
+    "qNum": 18,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Some Basic Principles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The correct IUPAC name of the following compound is CN Br NH2 OH",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5-amino-4-hydroxy-1-bromo-1-cyanopentan-4-ol"
+      },
+      {
+        "id": "b",
+        "textEn": "1-amino-6-bromo-3-hydroxy-4-oxopentanenitrile"
+      },
+      {
+        "id": "c",
+        "textEn": "6-amino-2-bromo-5-hydroxy-3-oxohexanenitrile"
+      },
+      {
+        "id": "d",
+        "textEn": "6-amino-2-bromo-5-hydroxy-3-oxopentanenitrile"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The IUPAC nomenclature of the given compound CN Br NH2 OH 6-amino-2-bromo-5-hydroxy-3-oxohexanenitrile."
+  },
+  {
+    "qNum": 19,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Biomolecules",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Which purification method is generally used for a high boiling organic liquid compound which decompose below its boiling point?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Distillation"
+      },
+      {
+        "id": "b",
+        "textEn": "Distillation under reduced pressure"
+      },
+      {
+        "id": "c",
+        "textEn": "Steam distillation"
+      },
+      {
+        "id": "d",
+        "textEn": "Fractional distillation"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Distillation under reduced pressure (vacuum distillation) is generally used for the purification of high-boiling organic liquids that decompose at or below their normal boiling points. In this method, the external pressure is reduced so that the liquid boils at a lower temperature than its normal boiling point. This prevents thermal decomposition and allows safe purification of heat-sensitive liquids such as glycerol, aniline, and nitrobenzene."
+  },
+  {
+    "qNum": 20,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Match the following List-J (Reaction) (A) CH- C- CH TE TRK List-I (Major produet) 1 C g CH EI-O. PL (B) CH,COONa Telectrulyais> \" e g. cH (C) CH- CH- CHHOT > I CH, CH CH (D) CH: - CH - CH: DIKM, 273K> IV CH: - CH: V CH, The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A-II, B-IV, C-I, D-III"
+      },
+      {
+        "id": "b",
+        "textEn": "A-II, B-V, C-I, D-III"
+      },
+      {
+        "id": "c",
+        "textEn": "A-III, B-IV, C-II, D-I"
+      },
+      {
+        "id": "d",
+        "textEn": "A-II, B-I!I, C-IV, D-I"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The correct match is A-II, B-IV, C-I, D-III."
+  },
+  {
+    "qNum": 21,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements and Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Sodium metal crystallises in a body centred cubic lattice with edge length of xA. If the radius of sodium atom is 1.86A the value of x is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4.29"
+      },
+      {
+        "id": "b",
+        "textEn": "3.29"
+      },
+      {
+        "id": "c",
+        "textEn": "2.39"
+      },
+      {
+        "id": "d",
+        "textEn": "3.93"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Sodium crystallises in a body centred cubic (bcc) lattice with an atomic radius of 1.86A. Let, the edge length of the unit cell be xÅ. In a bcc lattice, the body diagonal is equal to 4r, where r is the atomic radius. The body diagonal is also equal to v3x. So, V3x =4× 1.86 V3x = 7.44 7.44 V3 7.44 1.732 ~ 4.29A. Therefore, the edge length x is 4.29A."
+  },
+  {
+    "qNum": 22,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In a mixture of liquids A and B, if the mole fractions of component A in vapour phase and liquid mixture are x1 and x2 respectively, then the total vapour pressure of liquid mixture is (Where p1 and pg are the vapour pressure of pure A and B)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "P3t2"
+      },
+      {
+        "id": "c",
+        "textEn": "PA×2 X1"
+      },
+      {
+        "id": "d",
+        "textEn": "PAEI"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Dalton's Law: The fraction of vapour pressure from A in the total vapour is equal to its mole fraction in the vapour. PA = X1 PTotal SO, PA = X1PTotal ... (2) Raoult's Law: The vapour pressure of A above the liquid equals its mole fraction in the liquid multiplied by its pure vapour pressure. PA =PAX2 ... (22) Combine Both Laws: From equation (i) and (ii), set pa equal: XIPTotal = PAX2 Solve for the total vapour pressure: PTotal = Pizz"
+  },
+  {
+    "qNum": 23,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A current of 0.5 ampere is passed through molten AlC13 for 96.5 seconds. The mass of aluminium deposited at cathode is xmg and volume of chlorine liberated (at STP) at anode is y mL. x and y are respectively.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "18.0,22.4"
+      },
+      {
+        "id": "b",
+        "textEn": "13.5, 16.8"
+      },
+      {
+        "id": "c",
+        "textEn": "9.0, 11.2"
+      },
+      {
+        "id": "d",
+        "textEn": "4.5, 5.6"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, Current I = 0.5 A Time t = 96.5 s Q = i × t = 0.5 × 96.5 = 48.25C 2. Aluminium at cathode A13+ + 3e → A1 Equivalents of A1 = F = 96500 = 5 × 10-4 Mass = Equivalent weight × Equivalents = 9 × 5 × 10-4 = 4.5mg 3. Chlorine at anode 2CI → Cl2 + 2e Moles C12 = x1 = 2.5 × 10-4 Volume at STP = 2.5 × 10-4 x 22.4 × 1000 = 5.6 mL"
+  },
+  {
+    "qNum": 24,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Equilibrium",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "R → P is a first order reaction. For this reaction a graph of In|R] (on y- axis) and time (on x-axis) gave a straight line with negative slope. The intercept on y-axis is equal to ( k = rate constant)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "In[R]o"
+      },
+      {
+        "id": "b",
+        "textEn": "Ro"
+      },
+      {
+        "id": "c",
+        "textEn": "k × 2.303"
+      },
+      {
+        "id": "d",
+        "textEn": "2.303"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Given, R —→ P (first order) Integrated rate law for first order is given by the equation, In|R = In|Ro - kt Comparing with y = mx + c In|R] = -kt + In|R]o Slope = -k (negative) Intercept on y-axis = In |RJo"
+  },
+  {
+    "qNum": 25,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Surface Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The correct statements about the properties of colloidal solutions are A. Tyndall effect is used to distinguish between a colloidal solution and a true solution. B. Zeta potential is related to movement of colloidal particles. C. Brownian motion in colloidal solution is faster if the viscosity of the solution is very high. D. Brownian motion stabilises the sols.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A and B"
+      },
+      {
+        "id": "b",
+        "textEn": "B and C"
+      },
+      {
+        "id": "c",
+        "textEn": "A and D"
+      },
+      {
+        "id": "d",
+        "textEn": "B and D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Statement A and D are correct while B and C are incorrect. The correct form of B and C are B as follow. (B) Zeta potential is related to stability of colloidal particles (C) Brownian motion becomes slower if the viscosity is high. Higher viscosity resists the random motion of particles."
+  },
+  {
+    "qNum": 26,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The ore of which metal is concentrated by leaching?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Zn"
+      },
+      {
+        "id": "b",
+        "textEn": "Cu"
+      },
+      {
+        "id": "c",
+        "textEn": "Al"
+      },
+      {
+        "id": "d",
+        "textEn": "Fe"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Aluminium is extracted from its ore bauxite. The concentration of bauxite is done by the leaching process using concentrated NaOH ."
+  },
+  {
+    "qNum": 27,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Arrange the following molecules in the correct order of their bond angles S8 P1 S6 03 B D",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "$A"
+      },
+      {
+        "id": "b",
+        "textEn": "$B"
+      },
+      {
+        "id": "c",
+        "textEn": "$C"
+      },
+      {
+        "id": "d",
+        "textEn": "$B"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The structure of S8, P4, S6 and O3 are given below. S Sg (Crown like structure) P‡ (Tetrahedral) 102.2\" 116.8° (Chair like structure) So, the increasing order of their bond angles is P4 < S6 < S8 < Oз. Os (Bent)"
+  },
+  {
+    "qNum": 28,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "What are the products formed when ammonium dichromate is thermally decomposed?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "NO2, Cr203, H2"
+      },
+      {
+        "id": "b",
+        "textEn": "N2O, Cr2O3, H2O"
+      },
+      {
+        "id": "c",
+        "textEn": "N2, CrO3, H20"
+      },
+      {
+        "id": "d",
+        "textEn": "N2, Cr2O3, H2O"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "When ammonium dichromate is thermally decomposed, it produces nitrogen gas, chromium (III) oxide and water vapour. (NH1)гCrzOт(s)—→ CrгOз(s)+Nг(g)+4HгO(g)"
+  },
+  {
+    "qNum": 29,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Sulphur dioxide on reaction with chlorine in the presence of charcoal gives compound (A). This on reaction with white phosphorus gives SO2 and compound (B). The correct statement about ' B 'is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "the shape of' B'is pyramidal."
+      },
+      {
+        "id": "b",
+        "textEn": "' B'on hydrolysis gives phosphorus acid."
+      },
+      {
+        "id": "c",
+        "textEn": "' B'in solid state exists as an ionic solid."
+      },
+      {
+        "id": "d",
+        "textEn": "In ' B'all bonds are equivalent."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The reactions involved are as follows. SO2 + Cla Charal, SOCh +SO2CI2 - → PCI$ + SO2 (white phosphorus) PCLs(B) in solid state exists as [PCL] PCIJas ionic lattice. PC15 on hydrolysis gives phosphoric acid. PC15 + 4H20 —→ H3PO4 + 5HC1 (Phosphoric acid) In PC15, the all bonds are not equivalent. CI CI CI— TPJ120° 90° CI CI Trigonal bipyramidal Paining of electrons takes place. Thus, option (c) is correct."
+  },
+  {
+    "qNum": 30,
+    "subject": "CHEMISTRY",
+    "chapterEn": "d and f Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In which of the following transition metal ion (aquated) is not correctly matched with its colour?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Fe'+ -Green"
+      },
+      {
+        "id": "b",
+        "textEn": "Cu2+ - Blue"
+      },
+      {
+        "id": "c",
+        "textEn": "Fe3+ - Pink"
+      },
+      {
+        "id": "d",
+        "textEn": "V3+ -Green"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Among the given ions, Fe?+, Cu?t and V3+ are correctly matched with their colour. The colour of Fe3t (aquated) is yellow."
+  },
+  {
+    "qNum": 31,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Which one of the following complex ions is diamagnetic in nature?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "[CoF&]"
+      },
+      {
+        "id": "b",
+        "textEn": "[Co(Ox)з]\""
+      },
+      {
+        "id": "c",
+        "textEn": "[Mn(CN)6]3-"
+      },
+      {
+        "id": "d",
+        "textEn": "[Fe(CN)6]3-"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The atomic number of Co is 27 . Its electronic configuration is [Ar]3d'4s'. In [Co(ox) 3]\"- , the oxidation state of Co is +3 . Orbitals or Co' 1 1 1 1 - 1 3d\" 4s In the presence of C20? (strong field ligand in case of Co3+ ) pairing of electrons takes place. [Co(ox)3]3 = ox ox 1|1И xxxx ox ox ox xx xX d'sp\" It has no unpaired electron, so it is diamagnetic."
+  },
+  {
+    "qNum": 32,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Polymers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Polymer X is an example of polyester and Y is an example of polyamide X and Y are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "novolac, terylene"
+      },
+      {
+        "id": "b",
+        "textEn": "dacron, nylon 6,6"
+      },
+      {
+        "id": "c",
+        "textEn": "nylon 6, terylene"
+      },
+      {
+        "id": "d",
+        "textEn": "tetlon, terylene"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Dacron and nylon 6,6 are the examples of polyester and polyamides respectively."
+  },
+  {
+    "qNum": 33,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Biomolecules",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The general structure of alpha amino acid can be represented as H2N — CH - CO¿H R Which amino acid is not correctly matched with R given?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "R = -CH2 - C6H4 - OH(P)- (Tyrosine)"
+      },
+      {
+        "id": "b",
+        "textEn": "R = -CH2 - SH - (Cysteine)"
+      },
+      {
+        "id": "c",
+        "textEn": "R = -CH2 - CH2 - S - CH3-(Serine)"
+      },
+      {
+        "id": "d",
+        "textEn": "R =-CH2- C- NH2 - (Asparagine)"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "The given general formula is H2N - CH - COOH R Then, R = -CH2 - C&H40H (para position) gives tyrosine. When R = CH2 - SH -→ Cysteine When R = CH2 - CONH2 - Asparagine. When R = -CH2 - CH2 - S - CH3 Methionine not serine. As serine has the R group : -CH2 - OH"
+  },
+  {
+    "qNum": 34,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Consider the following. Assertion (A) Aspirin is useful in the prevention of heart attacks. Reason (R) Aspirin acts as anti-blood clotting agent The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Both A and R are correct and R is the correct explanation of A."
+      },
+      {
+        "id": "b",
+        "textEn": "A is correct and R is not correct."
+      },
+      {
+        "id": "c",
+        "textEn": "Both A and R are correct and R is not the correct explanation of A."
+      },
+      {
+        "id": "d",
+        "textEn": "A is incorrect and R is correct."
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "• Assertion (A): Aspirin is useful in the prevention of heart attacks. This assertion is correct. Low-dose aspirin is widely used to prevent heart attacks and strokes, especially in individuals at risk orThose who have already experienced such events. • Reason (R): Aspirin acts as an anti-blood clotting agent. This reason is also correct. Aspirin works by inhibiting the aggregation (clumping) of platelets, which are components in the blood responsible for forming clots. By doing so, it reduces the risk of harmful blood clots forming in arteries, which can lead to heart attacks or strokes. • Relationship between A and R: Heart attacks are often caused by blood clots blocking the flow of blood to the heart muscle. Since aspirin acts as an anti-blood clotting agent (by preventing platelet aggregation), it directly helps to prevent these clots from forming. Therefore, Reason (R) provides the correct explanation for why Aspirin is useful in the prevention of heart attacks (Assertion A). Thus, both A and R are correct, and R is the correct explanation for A. The final answer is Option A"
+  },
+  {
+    "qNum": 35,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Chlorobenzene when subjected to fittig reaction gives a compound ' X'. The sum of o and a - bonds in X is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "30"
+      },
+      {
+        "id": "b",
+        "textEn": "28"
+      },
+      {
+        "id": "c",
+        "textEn": "18"
+      },
+      {
+        "id": "d",
+        "textEn": "29"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Fittig Reaction When chlorobenzene react with sodium metal in dry ether it gives biphenyl. 2C,H‹CI + 2Na Dry sthơt → C6Hs - C&Hs + 2Na Structure of X is The number of o and r bonds in both phenyl ring are 23 and 6 respectively. Therefore, their sum is 23 + 6 = 29."
+  },
+  {
+    "qNum": 36,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Cumene on oxidation in air gives a compound, X. This on reaction with dilute acid gives Y and Z. Y reacts with sodium metal and not Z. What is Z",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CHз-C-H"
+      },
+      {
+        "id": "b",
+        "textEn": "CH3 - CH2 - C - CH3"
+      },
+      {
+        "id": "c",
+        "textEn": "CHз - C- CH3"
+      },
+      {
+        "id": "d",
+        "textEn": "CHз—C—O—CHз"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Cumene on oxidation in air gives cumene hydroperoxide via radical chain mechanism. CHз CHз H - C- CH3 HзC—C—O—OH + 0г (X) OH dil. acid +CHз—C—CHз Acetone Phenol Phenol (Y) reacts with sodium metal (Na) form sodium phenoxide and hydrogen gas. Acetone does not reacts with sodium metal. So Z is acetone (propanone)."
+  },
+  {
+    "qNum": 37,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Aldehydes, Ketones and Carboxylic Acids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The reaction of benzene with CO and HCI in the presence of anhydrous AIC13 gives a compound X • X can also be obtained from which of the following reaction?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "CN"
+      },
+      {
+        "id": "b",
+        "textEn": "(i) LIAIH4"
+      },
+      {
+        "id": "c",
+        "textEn": "(ii) H}O"
+      },
+      {
+        "id": "d",
+        "textEn": "CH3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Benzene reacts with CO and HCI in presence of AICI3 gives a compound X (benzaldehyde). CHO + CO + HCI-Anhy. AICB, X can also be obtained by the following given process. COCI CHO H¿/Pd-BaSO‡ Rosenmund reduction X) Hence, option (c) is correct."
+  },
+  {
+    "qNum": 38,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Biomolecules",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "What is the product ' Z 'in the given sequence of reactions? Aniline_dNaNO HCLX_O NaOI * Y ICICOLO ./ 273-278 K (ii) CO: (m) HBO warm (ui) H",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "OCOCH3 OH"
+      },
+      {
+        "id": "b",
+        "textEn": "OCOCH3 COOH"
+      },
+      {
+        "id": "c",
+        "textEn": "OCH3 OH"
+      },
+      {
+        "id": "d",
+        "textEn": "COCH3 OH"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The reaction sequence involved is as follows. NHг OH (ї) NaNOЛHCI 273-278 K (ıi) HOwam Aniline OH COOH (CTCOO"
+  },
+  {
+    "qNum": 39,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The ratio of o bonds to a bonds in Q is SO,H (i) NaOH (iї) H'",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3:1"
+      },
+      {
+        "id": "b",
+        "textEn": "1:3"
+      },
+      {
+        "id": "c",
+        "textEn": "4: 1"
+      },
+      {
+        "id": "d",
+        "textEn": "2:1"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "() NaOH (і) CO: OCOCH; COOH NazCr202→0 H½SO‡ OH SO,H (i) NaOH (i) H (P) NazCraO→ H¿SO¾ (Q) The number of o bonds is 12 and a bonds is 4. The ratio of o and a bonds is 3 : 1."
+  },
+  {
+    "qNum": 40,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "What is the major product' Z ' in the given reaction sequence? NO: FeHCI →XNaNO/HCLу_HșPOą 273 K HO →Z",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "OH"
+      },
+      {
+        "id": "b",
+        "textEn": "CI"
+      },
+      {
+        "id": "c",
+        "textEn": "OH"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "The reaction involved is as follows NO2 NI2 FerHCI NaNO:HC, 273 K H›PO: 1:O (2.) The major product Z is benzene."
+  },
+  {
+    "qNum": 41,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Match the \"Technology\" given in List-I with the \"Principle of physics\" given in List-II. List-I (Technology) (A) Steam engine (B) (C) (D) Electron microscope Non-reflecting coatings Tokamak",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "II"
+      },
+      {
+        "id": "b",
+        "textEn": "IV"
+      },
+      {
+        "id": "c",
+        "textEn": "List-lI (Principle of physics)"
+      },
+      {
+        "id": "d",
+        "textEn": "Magnetic confinement of"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "• A) Steam engine: A steam engine operates by converting thermal energy (from steam) into mechanical work. This process is fundamentally governed by the Laws of thermodynamics, which describe how heat and work are related. Thus, A matches with II. • B) Electron microscope: An electron microscope uses a beam of electrons instead of light to image a sample. The resolving power of an electron microscope is much higher than a light microscope because electrons, when accelerated, have a much shorter de Broglie wavelength than visible light. This relies on the wave nature of electrons, a concept from quantum mechanics (de Broglie hypothesis). Thus, B matches with III. • C) Non-reflecting coatings: These coatings are thin films applied to optical surfaces to reduce reflection. They work by manipulating the phase of light waves. Light reflected from the top surface of the coating and light reflected from the bottom surface of the coating (at the coating-glass interface) interfere destructively, thereby reducing the overall retlected light. This phenomenon is Interference of light. Thus, C matches with IV. • D) Tokamak: A Tokamak is a device that uses a strong magnetic field to confine plasma within a toroidal chamber for nuclear fusion research. The charged particles in the plasma are held in place by the magnetic field, preventing them from interacting with the reactor walls and maintaining the extremely high temperatures required for fusion. This principle is Magnetic confinement of plasma. Thus, D matches with I."
+  },
+  {
+    "qNum": 42,
+    "subject": "PHYSICS",
+    "chapterEn": "Mechanical Properties of Fluids",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In an experiment, the coefficient of viscosity (in mPa. s) of a liquid was determined as 2.62, 2.68, 2.58, 2.57,2.54 and 2.55 . The mean absolute error in the determination of the coefficient of viscosity of the liquid is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.08 mPa s"
+      },
+      {
+        "id": "b",
+        "textEn": "0.12 mPa s"
+      },
+      {
+        "id": "c",
+        "textEn": "0.06 mPa s"
+      },
+      {
+        "id": "d",
+        "textEn": "0.04 mPa st"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Given, reading of viscosity (in mPa.s) 2.62, 2.68, 2.58, 2.57, 2.54, 2.55 Mean 2.62 + 2.68 + 2.58 + 2.57 + 2.54 + 2.55 15.54 = 2.59(mPa.s) Absolute Errors 12.62 - 2.591 = 0.03 12.68 - 2.591 = 0.09 12.58 - 2.591 = 0.01 12.57 - 2.591 = 0.02 12.54 - 2.591 = 0.05 12.55 - 2.591 = 0.04 The mean absolute error 0.03 + 0.09 + 0.01 + 0.02 + 0.05 + 0.04 0.24 = 6 = 0.04|тPa.s]"
+  },
+  {
+    "qNum": 43,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The relation between the displacement ' x ' (in metre) and the time ' t' (in second) of a particle is t = 2x? + 3x. If the displacement of the particle is 25 cm from the origin (x = 0), then the acceleration of the particle is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "+ 16 ms2"
+      },
+      {
+        "id": "b",
+        "textEn": "- 16 ms-2"
+      },
+      {
+        "id": "c",
+        "textEn": "+s ms2"
+      },
+      {
+        "id": "d",
+        "textEn": "-§ ms2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "t = 2x2 + 3x 1 = 10 d2 + 3 de dx v= dt 1 = 4x + 3 dv a = dt d dt _ 4x + 3 dx a = (4x + 3)2 dt at x = 25 cm = 0.25 m a = 4 (4)3 16 ms -2 (4x + 3)3"
+  },
+  {
+    "qNum": 44,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A body projected at certain angle ( 90°) from the ground crosses a point in its path at a time of 2.3 s and from there it reaches the ground after a time of 5.7 s . The maximum heigh reached by the body is (Acceleration due to gravity = 10 ms-2 )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "80 m"
+      },
+      {
+        "id": "b",
+        "textEn": "120 m"
+      },
+      {
+        "id": "c",
+        "textEn": "40 m"
+      },
+      {
+        "id": "d",
+        "textEn": "160 m"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Step 1: Find the total time the object is in the air The question says the object crosses a certain point after 2.3 s, then takes 5.7 s from that point to reach the ground. So, the total time in the air is: T = 2.3 s + 5.7 s = 8 s Step 2: Find the time taken to reach the maximum height For a projectile (an object thrown at an angle), the time to go up to the highest point is half of the total time in the air: tmax = 1 = $8 =45 Step 3: Find the starting upward speed using the motion formula At the highest point, the speed going up becomes zero. The formula is: Vf = Vi - gtmax Here, vf = 0 (since upward speed is zero at the top), g = 10 m/s\", and t max = 4 s: 0 = Vi - (10 x 4) Vi = 40 m/s Step 4: Calculate the maximum height reached We use another formula to find the highest point: Hmax =Vitmax - ½gtmax Plug in the values: Hmax = (40 m/s)(4 s) - ½(10 m/s')(4 s)2 (40 × 4) = 160 m (4 s)2 = 16 s2 = × 10 × 16 = 80 m Hmax = 160 m - 80 m = 80 m Final Answer: The maximum height reached by the body is 80 m."
+  },
+  {
+    "qNum": 45,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A circular path of radius 75 m is banked at an angle of tan -'(0.2). If the coefficient of static friction between the tyres of the car and the circular path is 0.1, then the maximum permissible speed of the car to avoid slipping is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "10 ms-1"
+      },
+      {
+        "id": "b",
+        "textEn": "20 ms-1"
+      },
+      {
+        "id": "c",
+        "textEn": "15 ms -1"
+      },
+      {
+        "id": "d",
+        "textEn": "30 ms-1"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "To find the fastest speed at which the car can go without slipping, use this formula: tan O+f, Umax = VR9T-H, tanö Here: • R = 75 m (radius of the path) • g = 9.8 m/s' (acceleration due to gravity) • tan 0 = 0.2 (angle of banking) • Ns = 0.1 (friction coefficient) Now, put all the values into the tormula: Umax = \\ 0.2+-0.1 75 x 9.8 × T-0.1x0.2 First, add 0.2 + 0.1 = 0.3 in the numerator. Multiply 0.1 × 0.2 = 0.02, so the denominator is 1 - 0.02 = 0.98. So, Umax = V 0.3 75 × 9.8× 0.98 This gives Umax = V 225 = 15 m/s The maximum speed the car can go without slipping is about 15 m/s."
+  },
+  {
+    "qNum": 46,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A horizontal force of 10 N is applied on a block of mass 1.5 kg which is initially at rest on a rough horizontal surface. The work done by the applied force in a time of 6 s from the beginning of the motion is (Acceleration due to gravity = 10 ms -2; the coefficient of kinetic friction between the block and the surface is 0.2)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "588 J"
+      },
+      {
+        "id": "b",
+        "textEn": "360 J"
+      },
+      {
+        "id": "c",
+        "textEn": "840 J"
+      },
+      {
+        "id": "d",
+        "textEn": "420 J"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "F = 10 N m = 1.5 kg H = 0.2 9 = 10 ms -2 t = 6s Frictional force = fmg = 0.2 × 1.5 × 10 = 3 N Net force = Applied force • -Frictional force FN = 10 -3 =7N Now, FN = ma 7 = 1.5 × a a = 1.5 = 4.67 ms -2 Now, displacement in 6 seconds is given by s = ut + žat? s = (0 x 6) + s = 84.06 m ~ 84 m =×4.67×6×6 : Work done = Force × Displacement = 10 × 84 = 840 J"
+  },
+  {
+    "qNum": 47,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A ball is allowed to fall freely from a height of 42 m form the ground. If the coefficient of restitution between the ball and the ground is 0.4, then the total distance travelled by the ball before it comes to rest is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "84 m"
+      },
+      {
+        "id": "b",
+        "textEn": "87 m"
+      },
+      {
+        "id": "c",
+        "textEn": "72 m"
+      },
+      {
+        "id": "d",
+        "textEn": "58 m"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "The ball is dropped from a height of 42 m. The coefficient of restitution, e, is 0.4. This number tells us how much energy the ball keeps after bouncing. At first, the ball is dropped. So, its starting speed (u) is O. Height after first bounce: The ball comes back up to a height equal to e? times the height it fell from. So: h1 = (0.4)2 × 42 h1 = 0.16 × 42 = 6.72 m Height after later bounces: Each time the ball bounces, it goes up to e? times the previous bounce's height. hz = (0.4)2 × 6.72 = 0.16 × 6.72 Total Distance: When the ball is dropped, it first travels 42 m down. After that, on every bounce, it goes up and then comes down the same height. So, for all the bounces, we call the sum of all the heights h1, h2, h3,.... Total distance = distance of first fall + 2 × (sum of all bounce heights) =42+2x (h1+h2+h3t...] 42 M Summing the Series: All the bounce heights make a series called a geometric progression (GP). The first term a = 42 and the common ratio r = 0.16. The sum of an infinite GP is given by: Sum = T-r = 1-0.16 Sum = 0.84 = 50 Final Calculation: Now, total distance is: Total distance = 42 + 2 × (0.4)2 × 50 = 42 + 2 × 0.16 × 50 = 42 + 16 = 58 m"
+  },
+  {
+    "qNum": 48,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A thin uniform wire of mass 'm ' and linear density ' p' is bent in the form of a circular ring. The moment of inertia of the ring about a tangent parallel to its diameter is ' m'",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3т° 8т? p?"
+      },
+      {
+        "id": "b",
+        "textEn": "8m.\" 3т2p"
+      },
+      {
+        "id": "c",
+        "textEn": "Bỉở mử"
+      },
+      {
+        "id": "d",
+        "textEn": "Зт т.\" 8p₴"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Density p, the length of the wire is L= ™ L = 2тR Since, the wire is bent into a circular ring, its length is equal to the circumference Theretore, R = 12T) = (2пp) The moment of inertia of a circular ring about its diameter is given by ID=¿mR' from the centre is Using the parallel axis theorem, the moment of inertia about an axis parallel to the diameter at a distance R (the radius) Ip = ID + mR? = mB + mB = mB 3т' ==™ 2тp 872p2"
+  },
+  {
+    "qNum": 49,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A solid sphere and a thin uniform circular disc of same radius are rolling down an inclined plane without slipping. If the acceleration of the sphere is 3 ms -2 , then the acceleration of the disc is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4 ms-2"
+      },
+      {
+        "id": "b",
+        "textEn": "2.8 ms -2"
+      },
+      {
+        "id": "c",
+        "textEn": "3 ms -2"
+      },
+      {
+        "id": "d",
+        "textEn": "3.2 ms -2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The acceleration (a) of a body rolling down on an inclined plane without slipping a = 9 sin 0 + MRE For solid sphere, I = ¿MR2 g sin 0 ag = 1+ MRZ MR as = =9sino but as = 3 m/s2 21 3 = F9sine → sin0 = 5g 1 Thus, for disc, 1 = 2 MR' g sin 0 2 ad = ¿MRZ = 59sine MRZ 2 21 = 39× 5g 14 = 2.8 m/s'"
+  },
+  {
+    "qNum": 50,
+    "subject": "PHYSICS",
+    "chapterEn": "Oscillations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the amplitudes of a damped harmonic oscillator at times t = 0,t1 and t2 are Ao, A1 and A2 respectively, then the amplitude of the oscillator at a time of (t1 + t2) is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Ao+AI+A2"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "For a damped oscillator A = Ape-bt ... (ż) (b = damping constant ) So, A1 = Ave -1 and Az = Ave-ot2 ... (ż2) ... (2i2) Multiplying Eqs. (ii) and (iii) we get, A1A2 = A8.e (ti+tz) → A1 A2 = Aoe 0(81+42) Ao Comparing with Eq. (i), amplitude at time (t1 + t2) is 4142"
+  },
+  {
+    "qNum": 51,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A meteor of mass 'm 'having a speed 'V'at infinity reaches the surface of the Earth with a speed of (vc is escape speed from the Earth's surface)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "VZue"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "2Vư +vẻ"
+      },
+      {
+        "id": "d",
+        "textEn": "vả + vở"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Escape speed from Earth's surface, Ve = 1 ... (2) where, M is mass of Earth and R its radius. Now, apply conservation of mechanical energy for Earth-meteor system. KE; + PE; = KEf + PEf → mơ +0 = mơ. GMm R 2GM → m = mv R → v = V+v?"
+  },
+  {
+    "qNum": 52,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Plane",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The work to be done to produce a strain of 10-3 in a steel wire of mass 2.96 kg and density 7.4 g cm -3 is (Young's modulus of steel = 2 × 10\"Nm -)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.04 kJ"
+      },
+      {
+        "id": "b",
+        "textEn": "0.04 J"
+      },
+      {
+        "id": "c",
+        "textEn": "100 kJ"
+      },
+      {
+        "id": "d",
+        "textEn": "400 J"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Work = Elastic potential energy = 2 × Y x ( strain )2 x volume → W = 2 - × 2 × 10\" x (10-3)\" x → W = 40 J or 0.04 kJ 2.96 7.4 × 103"
+  },
+  {
+    "qNum": 53,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A wooden block of outer volume 1 litre and specific gravity 4 having a cavity floats with half of its volume immersed in water. Then, the volume of the cavity is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "250 mL"
+      },
+      {
+        "id": "b",
+        "textEn": "500 mL"
+      },
+      {
+        "id": "c",
+        "textEn": "333.3 mL"
+      },
+      {
+        "id": "d",
+        "textEn": "666.6 mL"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "As block is floating → Weight of block = Weight of water displaced. → (1-V) IX Pw xg ={X P1x9 → 1-V=* 4 2 → V=1-￾ 6 1000 - mL 3 = 333.33 mL 3 -Ltr"
+  },
+  {
+    "qNum": 54,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "When ' n'identical mercury drops combine to form a single big drop",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "surface area increases and heat is released."
+      },
+      {
+        "id": "b",
+        "textEn": "surface area decreases and heat is released."
+      },
+      {
+        "id": "c",
+        "textEn": "surface area increases and heat is absorbed."
+      },
+      {
+        "id": "d",
+        "textEn": "surface area decreases and heat is absorbed."
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "On combining of drop, surface area decreases, hence, heat get released, Uf = Vi = V зтR=п×}т=v → R=n/3p Heat released, H = S [A; - Afl = S [ATr' › n - 4TR'] = 3S 4ПP3 x n 3r 4тRª 3R n-1/3 7 = 3S - R = 3SV 35V H= 1 - n-1/3"
+  },
+  {
+    "qNum": 55,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The temperature of a body shown by a faulty Celsius thermometer is 49°C and by a correct Fahrenheit thermometer is 122°F. The correction to be applied to the faulty thermometer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-12°C"
+      },
+      {
+        "id": "b",
+        "textEn": "+1°C"
+      },
+      {
+        "id": "c",
+        "textEn": "+12°C"
+      },
+      {
+        "id": "d",
+        "textEn": "-1°C"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The faulty thermometer shows 49°C. To compare, let's first change 49°C to Fahrenheit using the formula: F' = (5 × C) + 32 So, F = (3 × 49) + 32 = 88.2 + 32 = 120.2°F The correct Fahrenheit thermometer shows 122°F. The difference between the correct value and the faulty value is called the error: 122 - 120.2 = 1.8°F. We need to find out what this error in Fahrenheit means in Celsius. Use the formula: F = C + 32. For a difference or correction, we use only the change part: AF = 5AC. That means 4C = AF × g. So, substitute the error: AC = 1.8 × ½ = 1°C The faulty thermometer is 1°C lower than it should be, so +1°C should be added to its readings."
+  },
+  {
+    "qNum": 56,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermal Properties of Matter",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the radiation emitted by a perfect radiator has maximum intensity at a wavelength of 2900A, the intensity of radiation emitted by it is (Stefan-Boltzmann's constant = 5.67 × 10-8Wm-≥ K- and Wein's constant = 2.9 × 10-3mK )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5.67 × 10°Wm-2"
+      },
+      {
+        "id": "b",
+        "textEn": "5.67Wm-2"
+      },
+      {
+        "id": "c",
+        "textEn": "5670Wm-2"
+      },
+      {
+        "id": "d",
+        "textEn": "2.9Wm-2"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Using AmaxT = 2.9 x 10-3 → T = 2.9× 10-3 2.9 x 10-7 = 101 K Intensity of radiation = oT4 = 5.67 × 10-8 x (101)1 = 5.67 × 10° W/m?"
+  },
+  {
+    "qNum": 57,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The ratio of the work done, change in internal energy and heat absorbed when a diatomic gas expands at constant pressure is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2:3:5"
+      },
+      {
+        "id": "b",
+        "textEn": "7:5:2"
+      },
+      {
+        "id": "c",
+        "textEn": "5:3:2"
+      },
+      {
+        "id": "d",
+        "textEn": "2:5:7"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "At constant pressure nfRAT 5 ДU = 2 7 AQ = nCpAI = 2 _nRAT ... (i) ... (22) AW= AQ— AU=nRAT = nRAT Now, ratio of AW : AU : AQ = 1:} :} or 2:5:7"
+  },
+  {
+    "qNum": 58,
+    "subject": "PHYSICS",
+    "chapterEn": "Kinetic Theory",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the temperature of a gas is increased from 127°C to 527°C, then the rms speed of the gas molecules",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "increases by 4 times"
+      },
+      {
+        "id": "b",
+        "textEn": "becomes v2 times"
+      },
+      {
+        "id": "c",
+        "textEn": "becomes half"
+      },
+      {
+        "id": "d",
+        "textEn": "decreases by v2 times"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "3RT Vrms = V M → Urms aVT (Urms) 2 T2 → (Urms) 1 = \\I1 800 = 1 400 =V2 (Urms) 2 = V2(Urms) 1 (273 + 527) (273 + 127)"
+  },
+  {
+    "qNum": 59,
+    "subject": "PHYSICS",
+    "chapterEn": "Waves",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "An air column in a tube of length 50 cm, closed at one end is vibrating in its fifth harmonic. The phase difference between a particle at the open end and a particle at 42 cm from the open end is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "90°"
+      },
+      {
+        "id": "b",
+        "textEn": "18°"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "270°"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The tube is 50 cm long and is closed at one end. Finding the Wavelength: For the fifth harmonic in a closed pipe, the formula is: This means five-fourths of the wavelength fits into the total length (L) of the tube. Let's solve for wavelength (A): 1 = 5 = 1X = 40 cm Calculating the Phase Difference: The phase difference (Ao) between two points separated by a distance x is: Aф = 1 ×x Here, x = 42 cm (the distance from the open end to the other particle) and 1 = 40 cm: Aф = 40 × 42 This can be calculated as: Aф = <10 = 10 = 10 If you convert this to degrees: Дф = 20 × 1т = 378° But phases repeat every 360°. So, we subtract 360° to get the simpler value: 378° - 360° = 18° So, the phase difference is 18°."
+  },
+  {
+    "qNum": 60,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A metal rod of length 125 cm is clamped at its midpoint. If the speed of the sound in the metal is 5000 ms, then the fundamental frequency of the longitudinal vibrations of the rod is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2 kHz"
+      },
+      {
+        "id": "b",
+        "textEn": "20 kHz"
+      },
+      {
+        "id": "c",
+        "textEn": "0.2 kHz"
+      },
+      {
+        "id": "d",
+        "textEn": "200 kHz"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "B For fundamental frequency, at points A and B, there should be an antinode and at point C, there should be a node. 4* 4 =L \\ = 2L = 2 × 125 = 250 cm → → For frequency, 5000 v=]= 250 × 10-2 = 2000 Hz or 2kHz"
+  },
+  {
+    "qNum": 61,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the distances of the object and its real image from the principal focus of a concave mirror are 16 cm and 9 cm respectively, then the focal length of the mirror is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "30 cm"
+      },
+      {
+        "id": "b",
+        "textEn": "12 cm"
+      },
+      {
+        "id": "c",
+        "textEn": "18 cm"
+      },
+      {
+        "id": "d",
+        "textEn": "24 cm"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "From the figure, 9cm u = - (f + 16) v=-(f+ 9) Using mirror formula ‡+‡=} 7+9 7+16 J-16-f-9 → (f+9) (f+16) = † → +2f2+25f=f½+25f+144 → f2 = 144 → f = 12 cm"
+  },
+  {
+    "qNum": 62,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the angle of minimum deviation produced by an equilateral prism is equal to the angle of the prism, then the refractive index of the material of the prism is nearly",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1.515"
+      },
+      {
+        "id": "b",
+        "textEn": "1.414"
+      },
+      {
+        "id": "c",
+        "textEn": "1.732"
+      },
+      {
+        "id": "d",
+        "textEn": "1.625"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "For equilateral prism, A = 60° :. Sm = A = 60° sin (4+5m) sin 4 Sin ( 50+60 sin 60 2 sin 60° sin 30° =·= V3 = 1.732"
+  },
+  {
+    "qNum": 63,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "When two light waves of equal intensity superimpose, the maximum intensity obtained is I. If the intensity of one of the waves is quadrupled, then the maximum intensity obtained is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The highest intensity when two light waves mix is given by: Imax = (VIi + VI2)° Case 1: Both waves have the same intensity If both intensities are equal, let them be 11 = 1½ = 1o. I= (2VIo) =410 This means the maximum intensity is 4 times the intensity of one wave. So, we can write: Io = 1 Case 2: One wave is four times stronger If the first wave is four times stronger, 11 = 41 and I½ = Io. Maximum intensity becomes: I'= (V4I0 + VIo)2 I= (2VIo+VIo) = (3VI0)=910 Now, substitute Io = 1: І' =9× - ="
+  },
+  {
+    "qNum": 64,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The electric field due to an infinitely long thin straight wire with uniform linear charge density of 2.5 × 10-7 cm at a radial distance of x from the wire is 7.5 × 104NC-1. Then, x =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2 cm"
+      },
+      {
+        "id": "b",
+        "textEn": "3 cm"
+      },
+      {
+        "id": "c",
+        "textEn": "4 cm"
+      },
+      {
+        "id": "d",
+        "textEn": "6 cm"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Step 1: Formula for electric field around a long wire The electric field (E) at a distance x from a very long straight wire with charge per unit length (A) is given by: E = 2Kx Here, K is Coulomb's constant (K = 9 × 109 N m' C-2). Step 2: Substitute the given values We are given: • E = 7.5 × 10* N/C • 1 = 2.5 × 10-7 C/m • K = 9 × 10° Nm' C-2 So, 7.5 x 104 = 2x9x10° x2.5×10-7 Step 3: Solve for x Multiply the numbers on the right side first: • 2 × 9 = 18 • 18 × 2.5 = 45 • So, top becomes: 45 x 10° x 10-7 = 45 × 10% = 4500 So: 7.5 x 101 = 1500 Step 4: Rearrange to find x Multiply both sides by x and divide both sides by 7.5 × 104: x = 7.55 10r = 7500 = 0.06 m Step 5: Convert meters to centimeters 0.06 m = 6 cm"
+  },
+  {
+    "qNum": 65,
+    "subject": "PHYSICS",
+    "chapterEn": "Electrostatic Potential and Capacitance",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A parallel plate capacitor of capacitance 10u F is charged by a 220 V supply. The capacitor is then disconnected from the supply and is connected to another uncharged parallel plate capacitor of capacitance 12u F. The loss of electrostatic energy in this process is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "132 mJ"
+      },
+      {
+        "id": "b",
+        "textEn": "220 mJ"
+      },
+      {
+        "id": "c",
+        "textEn": "66 mJ"
+      },
+      {
+        "id": "d",
+        "textEn": "110 mJ"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "From figure I, 10uF 220 V Q=CV = 10 × 220 = 2200pC From figure II, ... (i) 10pF Q211 -Q2 12ụF and 21 + Q2 = 2200HC Qı C1 Q - 92 → 6Q1 = 5Q2 o Q2=91 Putting Eq. (iii) in Eq. (ii) ... (ii) ... (222) Q1 + = Q1 = 2200 → Q1 = 5×2200 = 1000MC and Q2 = × 1000 = 1200мC Now, initial energy, Bi= 19= {x (2200)3x108 Final energy, + (1200)2 12 × 10-6 Loss ofenergy, ДE = E¡ — Ef -(2200)2 =]×10°/(2200)_ (000)\" (1200)3 10 12 = 132 mJ"
+  },
+  {
+    "qNum": 66,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The lengths of two wires made of the same material are in the ratio 2 : 3 and their radii are in the ratio 1 : 2. If the two wires are connected in parallel to a battery, then the ratio of the drift velocities of free electrons in the two wires is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2:1"
+      },
+      {
+        "id": "b",
+        "textEn": "3:1"
+      },
+      {
+        "id": "c",
+        "textEn": "3 : 2"
+      },
+      {
+        "id": "d",
+        "textEn": "3: 4"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "1. Same material: This implies that the resistivity (p) and the number density of free electrons (n) are the same for both wires. Also, the charge of an electron (e) is a constant. 2. Lengths ratio: L1 : L2 = 2 : 3, which means L1/L2 = 2/3. 3. Radii ratio: r1 : r2 = 1 : 2. 4. Connected in parallel to a battery: This means the potential difference (voltage V) across both wires is the same, i.e., V1 = V½ = V. We need to find the ratio of the drift velocities (Va1 : va2). The relationship between current (I), number density of free electrons (n), cross-sectional area (A), charge of an electron (e), and drift velocity (va) is given by: I= nAevd From this, the drift velocity can be expressed as: Vd = nAe (Equation 1) According to Ohm's Law, the current in a wire is related to the potential difference (V) and resistance (R): I = R (Equation 2) The resistance of a wire is given by: R = A (Equation 3) where p is the resistivity, L is the length, and A is the cross-sectional area. Now, substitute Equation 3 into Equation 2: I = pL/A = pL (Equation 4) Finally, substitute Equation 4 into Equation 1 for 1: Ud = VA/(pL) nAe Notice that the cross-sectional area (A) appears in both the numerator and the denominator, so it cancels out: Vd = nepI This derived formula shows that the drift velocity (va) depends on the applied voltage (V), the number density of free electrons (n), the electron charge (e), the resistivity (p), and the length of the wire (L). Since the wires are made of the same material, n and p are constant. The charge of an electron e is also a constant. When connected in parallel, the voltage V across both wires is the same. Therefore, for these two wires, V, n, e, and p are all constant. This means the drift velocity is inversely proportional to the length of the wire: UdXI So, the ratio of the drift velocities will be: ч = YL = 42 U22 We are given the ratio of lengths L1 : L2 = 2 : 3. This means 11 = ⅖. Therefore, L = ½ Substituting this into the ratio of drift velocities: Uк2 = ½ Vd2 The ratio of the drift velocities is 3 : 2. Note that the information about the radii ratio was not needed for this calculation, as the cross-sectional area cancels out in the final expression for drift velocity when the voltage across the wire is constant. The final answer is 3:2"
+  },
+  {
+    "qNum": 67,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "In a potentiometer experiment for the determination of the internal resistance of a cell, when an external resistance of R is connected parallel to the cell, the balancing length decreases by 10%. The internal resistance of the cell is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "We use the formula: $=4-2 where r is internal resistance, R is the external resistance, l is the first balancing length, and l2 is the new balancing length when R is connected. Since the balancing length decreases by 10%, l2 = 0.911. Substitute (2 = 0.941 into the formula: · =4-0я Simplify the numerator: 11 - 0.911 = 0.111. So, # = 0.911 = 0.9 =1 Therefore, r = 9"
+  },
+  {
+    "qNum": 68,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The number of turns of two circular coils A and B are 300 and 200 respectively. The magnetic moments of the two coils A and B are in the ratio 1 : 2. If the two coils carry equal currents, then the ratio of radii of coils A and B is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2: V3"
+      },
+      {
+        "id": "b",
+        "textEn": "2:3"
+      },
+      {
+        "id": "c",
+        "textEn": "1:2"
+      },
+      {
+        "id": "d",
+        "textEn": "1: V3"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Magnetic moment, u = nI x A For = NILIA1 300 nzl2Az = 200 TPZ 1 -‡×(#)' →\"= Tz V3"
+  },
+  {
+    "qNum": 69,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Two long straight parallel wires carry currents of 8 A and 10 A in opposite directions. If the distance of separation between the wires is 9 cm, then the net magnetic field at a point between the two wires, which is at a perpendicular distance of 4 cm from the wire carrying 8 A current is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "zero"
+      },
+      {
+        "id": "b",
+        "textEn": "4 × 10-T"
+      },
+      {
+        "id": "c",
+        "textEn": "8 × 10- T"
+      },
+      {
+        "id": "d",
+        "textEn": "12 × 10- T"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Step 1: Find the magnetic field due to the first wire (8 A) The formula for the magnetic field at a distance r from a straight wire carrying current I is: B= HoI 2Tr For the first wire: I1 = 8 A, r1 = 4 cm = 4 × 10-2 m SO- B1 = 27x4x10-z (-k) (The -k shows the direction of the field.) 8A4 •10A 4 cm 9 cm Step 2: Find the magnetic field due to the second wire (10 A) The second wire has I2 = 10 A and is r2 = 5 cm = 5 × 10-2 m away from the point. (Since the wires are 9 cm apart and the point is 4 cm from the first wire, it must be 5 cm from the second wire.) Mo×10 So, BıI = 2тx5×10-= (-k) Step 3: Add the two magnetic fields Both fields point in the same direction (-k), so add their values: Bnet = B1 + Bn = 27x107 [$ + 5](-k) Calculate inside the brackets: 1 = 2, 1 = 2 So, Buet = 27x10-= (2 + 2](-k) = 27×10-= • 4(-k) Step 4: Substitute the value of po We know 4o = 47 × 10-7 Tm/A. So, Bnet - 27x10 = • 4(-k) The т cancels: 4 = 2 So, = 2x10-7x1 (-) = 8x05\" (-K) = 8 x 10-5 T(-k)"
+  },
+  {
+    "qNum": 70,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "A short bar magnet of magnetic moment 2.5Am? is kept in a uniform magnetic field of 4 × 10-5 T. The work done in moving the magnet from its most stable position to most unstable position is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "40 x 10-5 J"
+      },
+      {
+        "id": "b",
+        "textEn": "25 × 10- J"
+      },
+      {
+        "id": "c",
+        "textEn": "10 × 10-5 J"
+      },
+      {
+        "id": "d",
+        "textEn": "20 x 10- J"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Angle for Stable position = 0° Unstable position = 180° W = m.B [cos 01 - cos 02] = 2.5 × 4 × 10-ª {cos 0° — cos 180°] =10-*[1—(—1)]=2× 10-*J = 20 × 10- J"
+  },
+  {
+    "qNum": 71,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The radius of a coil of IV turns is R. If the plane of the coil is placed parallel to a uniform magnetic field B, then the flux linked with the coil is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "тBNR'"
+      },
+      {
+        "id": "b",
+        "textEn": "2тBNR'"
+      },
+      {
+        "id": "c",
+        "textEn": "xBNR?"
+      },
+      {
+        "id": "d",
+        "textEn": "zero"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "We know that the angle 0 between the area of the coil and the direction of the magnetic field is 90° when the coil is parallel to the tield. The formula for magnetic flux is ø = NBA cos 0, where N is the number of turns, B is the magnetic field, A is the area, and 0 is the angle. Substitute 0 = 90° into the formula. We get: ф = NBA cos 90° = 0 This is because cos 90° = 0."
+  },
+  {
+    "qNum": 72,
+    "subject": "PHYSICS",
+    "chapterEn": "Electrostatic Potential and Capacitance",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The inductance L, capacitance C and resistance R are the values of the components connected in series to an AC source of angular frequency w. The inductive and capacitive reactances are XI and Xc respectively. If the circuit is purely resistive, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "L=C"
+      },
+      {
+        "id": "b",
+        "textEn": "XL = XC"
+      },
+      {
+        "id": "c",
+        "textEn": "WL = WC"
+      },
+      {
+        "id": "d",
+        "textEn": "R=L=C"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "For a series L-C-R circuit: Z=VR'+ (XI- Xc)2 Step 1: What does \"purely resistive\" mean? If the circuit is purely resistive, it means only the resistor affects the circuit. So, the total impedance Z should equal the resistance R. Step 2: Set impedance equal to resistance: Z =R So, R= VR'+ (XI - Xc)2 Step 3: Solve for X1 and Xc: R' = R'+ (XI-Xc)2 Subtract R2 from both sides: 0 = (X1 - Xc)½ This means: X1 = Xc Conclusion: If the circuit is purely resistive, the inductive reactance XI must be equal to the capacitive reactance Xc."
+  },
+  {
+    "qNum": 73,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the rate of change of electric field across the plates of a parallel plate capacitor is E and the displacement current is 1, then the area of one plate of the capacitor is (Eo is permittivity of free space)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "ZEUF"
+      },
+      {
+        "id": "b",
+        "textEn": "EOE"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Displacement current dф d Id =E0 dt = E dt (B'A) Id=EOAdE' dt Here, d = E :: 1d =EoAE → A = o = бoБ [: Іd = 1"
+  },
+  {
+    "qNum": 74,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The work done to accelerate an electron from rest so that it can have a de- Broglie wavelength of 6600A is nearly (Planck's constant = 6.6 × 10-34Js and mass of electron = 9 × 10-31 kg)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "5.56 x 10-2 eV"
+      },
+      {
+        "id": "b",
+        "textEn": "1.88 eV"
+      },
+      {
+        "id": "c",
+        "textEn": "5.56 × 10-25 J"
+      },
+      {
+        "id": "d",
+        "textEn": "1.88 J"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Work Done = Change in Kinetic Energy The work needed is the same as how much the electron's kinetic energy increases. At the start, the electron is at rest, so its initial kinetic energy KEi = 0. After speeding up, the electron's final kinetic energy KEy = W, where W is the work done. So, W = KEf - KE; = KEf = W Relating de-Broglie Wavelength to Kinetic Energy The de-Broglie wavelength formula is: >d = mo = → For an electron (or any particle), p = V2m.KE So, Ad = J2mKE From above, KE = W (work done). Therefore, Ad = J2mW Now, solve for W: X3 = 2mW W = X:2m Plugging in the Numbers Given: • Planck's constant, h = 6.6 × 10-34 Js • Mass of electron, m = 9 × 10-31 kg • de-Broglie wavelength, Àd = 6600 Å = 6.6 × 10-7 m (6.6×10-34)2 So, W = (6,6x10-\")½×2×9.0×10-3 ~ Now calculate each step: Top: (6.6 × 10-31)2 = 43.56 × 10-68 Bottom: (6.6 × 10-7)2 × 2 × 9.0 × 10-31 = (43.56 × 10-1) × 18.0 × 10-31 = 784.08 × 10-45 43.56× 10-€8 So, W = 781.08×10-15 This simplifics to: W = 18.0 × 10-23 J So, the answer is: W = 5.56 x 10-25 J"
+  },
+  {
+    "qNum": 75,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the total energy of an electron in an orbit is positive, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "electron will revolve in a circular orbit."
+      },
+      {
+        "id": "b",
+        "textEn": "electron will revolve in an elliptical orbit."
+      },
+      {
+        "id": "c",
+        "textEn": "electron will not follow a closed orbit."
+      },
+      {
+        "id": "d",
+        "textEn": "electron will fall into the nucleus."
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "In classical mechanics, the total energy (E) of a particle moving under an inverse square law force (like the electrostatic force between an electron and a nucleus) determines the nature of its orbit: 1. If E < 0 (Negative Total Energy): The particle is in a bound state. Its orbit is closed and elliptical (with a circular orbit being a special case of an ellipse). The particle is trapped by the central force. 2. I1 E = 0 (Zero Total Energy): The particle is at the boundary between bound and unbound states. Its orbit is open and parabolic. The particle just barely escapes the influence of the central force (it reaches infinity with zero kinetic energy). 3. It E > 0 (Positive Total Energy): The particle is in an unbound state. Its orbit is open and hyperbolic. The particle approaches the central force, is deflected, and then moves away to infinity, never to return. It has enough kinetic energy to overcome the attractive potential and escape. Given that the total energy of the electron is positive (E > 0), the electron is in an unbound state. This means it will not be trapped in a closed orbit around the nucleus. Instead, it will follow an open trajectory (a hyperbola). Let's evaluate the options: • A. electron will revolve in a circular orbit. Circular orbits are closed orbits and correspond to E < 0. Incorrect. • B. electron will revolve in an elliptical orbit. Elliptical orbits are closed orbits and correspond to E < O. Incorrect. • C. electron will not follow a closed orbit. This matches our understanding for E > 0, where the orbit is open (hyperbolic). Correct. • D. electron will fall into the nucleus. Falling into the nucleus implies a highly negative energy or zero angular momentum, leading to a collision, or continuous energy loss through radiation. A positive energy means the electron has more than enough energy to escape, not fall in. Incorrect. The final answer is"
+  },
+  {
+    "qNum": 76,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If 87.5% of atoms of a radioactive element decay in 6 days, then the fraction of atoms of the element that decay in 8 days is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1/8"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "1/16"
+      },
+      {
+        "id": "d",
+        "textEn": "15/16"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Percentage of atoms left = 100 - 87.5 = 12.5% N Using No 125 100 (})* - (з)*→З-73 T1/2 = 2 day Now, in 8 days, 4 half-life get completed → Fraction of atoms left = 21x100 = 6,25 → Fraction of atoms decay ‹ 100-6.25 100 = 93075 = 16 100"
+  },
+  {
+    "qNum": 77,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "If the ratio of the mass numbers of two nuclei is 27 : 125, then the ratio of their surface areas is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3 : 5"
+      },
+      {
+        "id": "b",
+        "textEn": "9 : 25"
+      },
+      {
+        "id": "c",
+        "textEn": "27 : 125"
+      },
+      {
+        "id": "d",
+        "textEn": "1: 1"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "The mass number of a nucleus is shown by A. The radius of a nucleus depends on the mass number as R = RoA3, , where Ro is a constant. To compare the radii of two nuclei, use the formula: H = (Až)\"8 Here, A2 = 125 • So, B = (12)3 = } because 271/3 = 3 and 1251/3 = 5. The surface area of a sphere is S = 4T R'. The ratio of their surface areas is: S1 = 1 -= (#)\" = (})'=8 So, the ratio of their surface areas is S1 : S2 = 9 : 25."
+  },
+  {
+    "qNum": 78,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "At absolute zero temperature, a semiconductor behaves like",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "semiconductor"
+      },
+      {
+        "id": "b",
+        "textEn": "superconductor"
+      },
+      {
+        "id": "c",
+        "textEn": "conductor"
+      },
+      {
+        "id": "d",
+        "textEn": "insulator"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "At absolute zero temperature (O Kelvin), there is no thermal energy available. 1. Semiconductors and Energy Bands: In a semiconductor, electrons reside in the valence band at lower energy levels. For conduction to occur, electrons need to jump from the valence band to the conduction band, leaving behind holes in the valence band. The energy required for this jump is called the band gap energy. 2. Effect of Temperature: • At typical room temperatures, some electrons gain enough thermal energy to cross the band gap and move into the conduction band, contributing to electrical conductivity. • As temperature decreases, the number of thermally excited electrons decreases. • At absolute zero temperature (0 K), there is no thermal energy. Therefore, no electrons can gain enough energy to jump from the valence band to the conduction band. 3. Result: • The valence band remains completely filled. • The conduction band remains completely empty. • A material with a completely filled valence band and an empty conduction band, separated by a band gap, behaves as an insulator. There are no free charge carriers available for conduction. Therefore, at absolute zero temperature, a semiconductor behaves like an insulator. The final answer is"
+  },
+  {
+    "qNum": 79,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "Three logic gates are connected as shown in the figure. If the inputs are A = 1, B = 0 and C = 1, then the values of y1, 32 and y3 respectively are Y1 B • Уз Yz",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1,0,0"
+      },
+      {
+        "id": "b",
+        "textEn": "0,1,0"
+      },
+      {
+        "id": "c",
+        "textEn": "1,1,0"
+      },
+      {
+        "id": "d",
+        "textEn": "1,0,1"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "A = 1,B = 0,C = 1 A • Y1 B • У1 = AB = 1.0 = 0 =1 У½=B+C=0+1=Ì=0 Уз = У1 ￾У½ = 1.0 = 0"
+  },
+  {
+    "qNum": 80,
+    "subject": "PHYSICS",
+    "chapterEn": "Communication Systems",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 4 May 2025 Shift 1",
+    "stemEn": "The radio horizon of a transmitting antenna of height 39.2 m is (Radius of the Earth = 6400 km )",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "44.8 km"
+      },
+      {
+        "id": "b",
+        "textEn": "19.6 km"
+      },
+      {
+        "id": "c",
+        "textEn": "22.4 km"
+      },
+      {
+        "id": "d",
+        "textEn": "78.4 km"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Step 1: Formula for Radio Horizon The distance to the radio horizon, d, can be found using the formula: d = V2Rh Here, R is the radius of the Earth and h is the height of the antenna. Step 2: Plug in the Values Let R = 6.4 × 106 meters (which is 6400 km) and h = 39.2 meters. Step 3: Calculate Inside the Square Root Multiply them: 2 × 6.4 × 10° × 39.2 Step 4: Take the Square Root Find the square root of the product: d = V2 × 6.4 x 10° × 39.2 When calculated: d = 22.4 x 103 meters This is the same as 22.4 kilometers. So, the radio horizon is 22.4 km away."
+  }
+]
