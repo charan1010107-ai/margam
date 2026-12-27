@@ -10,22 +10,30 @@ interface MathTextProps {
 
 type Segment =
   | { type: "text"; value: string }
+  | { type: "bold"; value: string }
   | { type: "inline"; value: string }
   | { type: "display"; value: string }
   | { type: "diagram"; value: string };
 
+function normalizeProse(input: string): string {
+  // Turn markdown bullets (* item or - item at line start) into clean bullet dots
+  return input.replace(/(^|\n)\s*[-*]\s+/g, "$1• ");
+}
+
 function splitMathSegments(input: string): Segment[] {
+  const normalized = normalizeProse(input);
   const segments: Segment[] = [];
-  // Match [Diagram: ...], $$...$$, or $...$
-  const pattern = /(\[Diagram:\s*[^\]]+\]|\$\$[\s\S]+?\$\$|\$[^$\n]+?\$)/g;
+  // Match [Diagram: ...], $$...$$, \[...\], $...$, \(...\), or **bold**
+  const pattern =
+    /(\[Diagram:\s*[^\]]+\]|\$\$[\s\S]+?\$\$|\\\[[\s\S]+?\\\]|\$[^$\n]+?\$|\\\([\s\S]+?\\\)|\*\*[^*\n]+?\*\*)/g;
   let lastIndex = 0;
   let match: RegExpExecArray | null;
 
-  while ((match = pattern.exec(input)) !== null) {
+  while ((match = pattern.exec(normalized)) !== null) {
     if (match.index > lastIndex) {
       segments.push({
         type: "text",
-        value: input.slice(lastIndex, match.index),
+        value: normalized.slice(lastIndex, match.index),
       });
     }
     const token = match[0];
@@ -39,6 +47,21 @@ function splitMathSegments(input: string): Segment[] {
         type: "display",
         value: token.slice(2, -2).trim(),
       });
+    } else if (token.startsWith("\\[") && token.endsWith("\\]")) {
+      segments.push({
+        type: "display",
+        value: token.slice(2, -2).trim(),
+      });
+    } else if (token.startsWith("\\(") && token.endsWith("\\)")) {
+      segments.push({
+        type: "inline",
+        value: token.slice(2, -2).trim(),
+      });
+    } else if (token.startsWith("**") && token.endsWith("**")) {
+      segments.push({
+        type: "bold",
+        value: token.slice(2, -2),
+      });
     } else {
       segments.push({
         type: "inline",
@@ -48,10 +71,10 @@ function splitMathSegments(input: string): Segment[] {
     lastIndex = match.index + token.length;
   }
 
-  if (lastIndex < input.length) {
+  if (lastIndex < normalized.length) {
     segments.push({
       type: "text",
-      value: input.slice(lastIndex),
+      value: normalized.slice(lastIndex),
     });
   }
 
@@ -59,8 +82,8 @@ function splitMathSegments(input: string): Segment[] {
 }
 
 /**
- * Renders prose with inline ($...$) and display ($$...$$) KaTeX math,
- * preserving line breaks and formatting [Diagram: ...] notes cleanly.
+ * Renders prose with inline ($...$, \(...\)), display ($$...$$, \[...\]),
+ * **bold** emphasis, clean bullets, and [Diagram: ...] notes via KaTeX.
  * Unsafe KaTeX commands (\href, \url, \htmlClass, \htmlStyle, etc.) are disabled via trust: false.
  */
 export function MathText({ text, className }: MathTextProps) {
@@ -71,6 +94,13 @@ export function MathText({ text, className }: MathTextProps) {
       {segments.map((seg, idx) => {
         if (seg.type === "text") {
           return <span key={idx}>{seg.value}</span>;
+        }
+        if (seg.type === "bold") {
+          return (
+            <strong key={idx} className="font-semibold text-[var(--ink-primary)]">
+              {seg.value}
+            </strong>
+          );
         }
         if (seg.type === "diagram") {
           return (
