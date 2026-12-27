@@ -15,6 +15,7 @@ import {
 } from "lucide-react";
 import type { Dictionary, Locale } from "@/lib/i18n";
 import { MargamMark } from "@/components/MargiIllustrations";
+import { MargieCompanion } from "@/components/MargieCompanion";
 import { ThemeToggle } from "@/components/ThemeToggle";
 
 interface AppShellProps {
@@ -280,6 +281,8 @@ export function AppShell({ locale, dict, children }: AppShellProps) {
           })}
         </div>
       </nav>
+      {/* Persistent Margie Cat Companion */}
+      <MargieCompanion locale={locale} />
     </div>
   );
 }

@@ -136,7 +136,14 @@ export function MargiSpeakingSvg({
 
         {/* Mouth — animates only while audio/speech is actively playing */}
         {mouthOpen ? (
-          <ellipse cx="100" cy="76.5" rx="4.5" ry="3.5" fill="#8D3B32" />
+          <ellipse
+            cx="100"
+            cy="76.5"
+            rx="4.8"
+            ry="3.6"
+            fill="#8D3B32"
+            className="margie-mouth-talk"
+          />
         ) : (
           <path
             d="M94 74.5C96 76.5 98.5 76 100 73.8C101.5 76 104 76.5 106 74.5"

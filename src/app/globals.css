@@ -277,3 +277,39 @@ dialog::backdrop {
     animation: none;
   }
 }
+
+/* Margie speaking mouth + gentle companion bob */
+@keyframes margie-mouth-talk {
+  0%, 100% {
+    transform: scaleY(0.55);
+  }
+  50% {
+    transform: scaleY(1.25);
+  }
+}
+
+@keyframes margie-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+.margie-mouth-talk {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: margie-mouth-talk 0.28s ease-in-out infinite;
+}
+
+.margie-bob {
+  animation: margie-bob 3.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .margie-mouth-talk,
+  .margie-bob {
+    animation: none;
+  }
+}
