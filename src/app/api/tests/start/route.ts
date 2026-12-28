@@ -68,8 +68,6 @@ export async function POST(request: Request) {
       const countsBySubject = testDef.blueprintJson as Record<string, number>;
       const questionOrder: QuestionOrderItem[] = [];
 
-      const isShiftPaper = testDef.externalId.startsWith("tg-eapcet-2026-shift-");
-
       for (const [subjKey, needed] of Object.entries(countsBySubject)) {
         const subject = subjKey as Subject;
         const pool = await tx.question.findMany({
@@ -77,7 +75,6 @@ export async function POST(request: Request) {
             status: "PUBLISHED",
             subject,
             ...(testDef.chapterId ? { chapterId: testDef.chapterId } : {}),
-            ...(isShiftPaper ? { sourceTitle: testDef.titleEn } : {}),
             ...(allowSamples ? {} : { isSample: false }),
           },
           select: {
@@ -88,8 +85,6 @@ export async function POST(request: Request) {
             chapterEn: true,
             chapterTe: true,
           },
-          ...(isShiftPaper ? { orderBy: { externalId: "asc" as const } } : {}),
-          take: isShiftPaper ? needed : needed * 2,
         });
 
         if (pool.length < needed) {
@@ -99,9 +94,8 @@ export async function POST(request: Request) {
           };
         }
 
-        const picked = isShiftPaper
-          ? pool.slice(0, needed)
-          : shuffleArray(pool).slice(0, needed);
+        // Double-pass Fisher-Yates shuffle across the full multi-year bank
+        const picked = shuffleArray(shuffleArray(pool)).slice(0, needed);
         for (const q of picked) {
           questionOrder.push({
             questionId: q.id,
@@ -113,6 +107,11 @@ export async function POST(request: Request) {
           });
         }
       }
+
+      const finalOrder =
+        testDef.mode === "FULL_MOCK"
+          ? questionOrder
+          : shuffleArray(questionOrder);
 
       const startedAt = new Date();
       const deadlineAt = new Date(
@@ -136,12 +135,12 @@ export async function POST(request: Request) {
           deadlineAt,
           blueprintSnapshot:
             blueprintSnapshot as unknown as Prisma.InputJsonValue,
-          questionOrderJson: questionOrder as unknown as Prisma.InputJsonValue,
+          questionOrderJson: finalOrder as unknown as Prisma.InputJsonValue,
         },
       });
 
       await tx.attemptResponse.createMany({
-        data: questionOrder.map((q) => ({
+        data: finalOrder.map((q) => ({
           attemptId: attempt.id,
           userId: session.userId,
           questionId: q.questionId,

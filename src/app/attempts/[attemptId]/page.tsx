@@ -36,7 +36,7 @@ export default async function AttemptRunnerPage({
     const attempt = await tx.testAttempt.findUnique({
       where: { id: attemptId },
       include: {
-        test: { select: { titleEn: true, titleTe: true } },
+        test: { select: { id: true, mode: true, titleEn: true, titleTe: true } },
         responses: true,
       },
     });
@@ -99,7 +99,7 @@ export default async function AttemptRunnerPage({
           subject: q.subject,
           chapter: locale === "te" ? q.chapterTe : q.chapterEn,
           difficulty: q.difficulty,
-          sourceTitle: q.sourceTitle,
+          sourceTitle: attempt.test.mode === "FULL_MOCK" ? undefined : q.sourceTitle,
           stem: locale === "te" ? q.stemTe : q.stemEn,
           options: optionsRaw.map((o) => ({
             id: o.id,
@@ -118,10 +118,24 @@ export default async function AttemptRunnerPage({
       Math.floor((attempt.deadlineAt.getTime() - now.getTime()) / 1000)
     );
 
+    let testTitle = locale === "te" ? attempt.test.titleTe : attempt.test.titleEn;
+    if (attempt.test.mode === "FULL_MOCK") {
+      const mockIds = await tx.testDefinition.findMany({
+        where: { mode: "FULL_MOCK", status: "PUBLISHED" },
+        select: { id: true },
+        orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+      });
+      const mockIdx = mockIds.findIndex((m) => m.id === attempt.test.id);
+      if (mockIdx >= 0) {
+        testTitle =
+          locale === "te" ? `మాక్ టెస్ట్ ${mockIdx + 1}` : `Mock Test ${mockIdx + 1}`;
+      }
+    }
+
     return {
       notFound: false as const,
       redirectResult: false as const,
-      testTitle: locale === "te" ? attempt.test.titleTe : attempt.test.titleEn,
+      testTitle,
       revision: attempt.revision,
       remainingSeconds,
       runnerQuestions,

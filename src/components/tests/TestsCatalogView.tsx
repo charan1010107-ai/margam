@@ -95,7 +95,7 @@ export function TestsCatalogView({
   const [weightageSubject, setWeightageSubject] = useState<
     "ALL" | "MATHS" | "PHYSICS" | "CHEMISTRY"
   >("ALL");
-  const [showWeightage, setShowWeightage] = useState(true);
+  const [showWeightage, setShowWeightage] = useState(false);
   const [targetFilter, setTargetFilter] = useState<"ALL" | "AP" | "TG" | "BOTH">(
     "ALL"
   );
@@ -142,6 +142,22 @@ export function TestsCatalogView({
     0
   );
   const totalMocksCount = tests.filter((t) => t.mode === "FULL_MOCK").length;
+
+  const expectedRangeByChapter = useMemo(() => {
+    const shiftCount = Math.max(1, totalMocksCount);
+    const map = new Map<string, string>();
+    for (const r of weightageRows) {
+      const avg = r.total / shiftCount;
+      let label = "1–2 Qs expected in final";
+      if (avg >= 3.5) label = "3–4 Qs expected in final";
+      else if (avg >= 2.2) label = "2–3 Qs expected in final";
+      else if (avg >= 1.3) label = "1–2 Qs expected in final";
+      else if (avg >= 0.45) label = "1 Q expected in final";
+      else label = "0–1 Q expected in final";
+      map.set(`${r.subject}:${r.chapter.toLowerCase()}`, label);
+    }
+    return map;
+  }, [totalMocksCount, weightageRows]);
 
   const filtered = useMemo(() => {
     return tests.filter((t) => {
@@ -548,26 +564,34 @@ export function TestsCatalogView({
               </p>
             </div>
             <div className="flex flex-wrap items-center gap-2">
-              {(["ALL", "MATHS", "PHYSICS", "CHEMISTRY"] as const).map((sub) => (
-                <button
-                  key={sub}
-                  type="button"
-                  onClick={() => setWeightageSubject(sub)}
-                  className={`min-h-[34px] rounded-full border px-3 text-xs font-semibold transition-colors ${
-                    weightageSubject === sub
-                      ? "border-[#111315] bg-[#111315] text-white"
-                      : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
-                  }`}
-                >
-                  {sub === "ALL" ? "All" : SUBJECT_META[sub].short}
-                </button>
-              ))}
+              {showWeightage &&
+                (["ALL", "MATHS", "PHYSICS", "CHEMISTRY"] as const).map((sub) => (
+                  <button
+                    key={sub}
+                    type="button"
+                    onClick={() => setWeightageSubject(sub)}
+                    className={`min-h-[34px] rounded-full border px-3 text-xs font-semibold transition-colors ${
+                      weightageSubject === sub
+                        ? "border-[#111315] bg-[#111315] text-white"
+                        : "border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-secondary)]"
+                    }`}
+                  >
+                    {sub === "ALL" ? "All" : SUBJECT_META[sub].short}
+                  </button>
+                ))}
               <button
                 type="button"
+                aria-expanded={showWeightage}
                 onClick={() => setShowWeightage((s) => !s)}
-                className="min-h-[34px] rounded-full border border-[var(--border-rule)] bg-[var(--bg-paper)] px-3 text-xs font-semibold text-[var(--ink-primary)]"
+                className={`min-h-[40px] rounded-full px-4 text-xs font-semibold transition-colors ${
+                  showWeightage
+                    ? "border border-[var(--border-rule)] bg-[var(--bg-paper)] text-[var(--ink-primary)] hover:border-[#111315]"
+                    : "bg-[#111315] text-white hover:bg-[#2e7d14]"
+                }`}
               >
-                {showWeightage ? "Hide chart" : "Show chart"}
+                {showWeightage
+                  ? "Hide weightage analysis"
+                  : "See year-by-year weightage analysis →"}
               </button>
             </div>
           </div>
@@ -713,7 +737,7 @@ export function TestsCatalogView({
           </p>
         ) : (
           <div className="grid gap-4 md:grid-cols-2">
-            {fullMocks.map((t) => (
+            {fullMocks.map((t, idx) => (
               <div
                 key={t.id}
                 className="flex flex-col justify-between gap-4 rounded-[26px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-6 shadow-xs"
@@ -721,7 +745,7 @@ export function TestsCatalogView({
                 <div>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-[var(--bg-subtle)] px-3 py-1 text-xs font-semibold uppercase tracking-wide text-[var(--accent-forest)]">
-                      {t.examTarget} • {t.year}
+                      Mock Test #{idx + 1}
                     </span>
                     {t.isExamPattern && (
                       <span className="rounded-full bg-[#111315] px-3 py-1 text-xs font-semibold text-white">
@@ -735,7 +759,7 @@ export function TestsCatalogView({
                     )}
                   </div>
                   <h3 className="mt-3 text-xl font-semibold text-[var(--ink-primary)]">
-                    {t.title}
+                    Mock Test {idx + 1}
                   </h3>
                   <p className="mt-2 flex items-center gap-4 text-sm text-[var(--ink-muted)]">
                     <span className="inline-flex items-center gap-1.5 tabular-nums">
@@ -776,6 +800,18 @@ export function TestsCatalogView({
             ))}
           </div>
         )}
+
+        <div
+          role="note"
+          className="flex items-start gap-2.5 rounded-2xl border border-[#d97706]/30 bg-[#fffbeb]/80 p-4 text-xs leading-relaxed text-[#92400e]"
+        >
+          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+          <p>
+            <strong>Caution:</strong> Expected question counts per chapter are
+            estimates derived from previous year TS/AP EAPCET shift papers and
+            may vary in the final exam. Prepare all syllabus chapters thoroughly.
+          </p>
+        </div>
       </section>
 
       {/* Syllabus Roadmap: Subject & Chapter Practice */}
@@ -935,6 +971,13 @@ export function TestsCatalogView({
                                       min • +{t.marksPerCorrect}/-
                                       {t.negativeMarks}
                                     </p>
+                                    {t.subject && (
+                                      <p className="mt-2 inline-flex items-center rounded-full border border-[#3B8B16]/25 bg-[#EDFBE2]/75 px-2.5 py-0.5 text-[11px] font-semibold text-[#2E740E]">
+                                        {expectedRangeByChapter.get(
+                                          `${t.subject}:${t.title.toLowerCase()}`
+                                        ) ?? "1–2 Qs expected in final"}
+                                      </p>
+                                    )}
                                   </div>
 
                                   <div className="mt-4">
@@ -970,6 +1013,18 @@ export function TestsCatalogView({
             ))}
           </div>
         )}
+
+        <div
+          role="note"
+          className="flex items-start gap-2.5 rounded-2xl border border-[#d97706]/30 bg-[#fffbeb]/80 p-4 text-xs leading-relaxed text-[#92400e]"
+        >
+          <AlertCircle className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
+          <p>
+            <strong>Caution:</strong> Expected question counts per chapter are
+            estimates derived from previous year TS/AP EAPCET shift papers and
+            may vary in the final exam. Prepare all syllabus chapters thoroughly.
+          </p>
+        </div>
       </section>
 
       {/* Previous Attempts */}

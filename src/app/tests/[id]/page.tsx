@@ -38,11 +38,29 @@ export default async function TestDetailPage({
     });
     if (!testDef) return null;
 
+    let displayTitle = locale === "te" ? testDef.titleTe : testDef.titleEn;
+    if (testDef.mode === "FULL_MOCK") {
+      const mockIds = await tx.testDefinition.findMany({
+        where: {
+          mode: "FULL_MOCK",
+          status: "PUBLISHED",
+          ...(allowSamples ? {} : { isSample: false }),
+        },
+        select: { id: true },
+        orderBy: [{ createdAt: "asc" }, { id: "asc" }],
+      });
+      const mockIdx = mockIds.findIndex((m) => m.id === testDef.id);
+      if (mockIdx >= 0) {
+        displayTitle =
+          locale === "te" ? `మాక్ టెస్ట్ ${mockIdx + 1}` : `Mock Test ${mockIdx + 1}`;
+      }
+    }
+
     return {
       locale,
       test: {
         id: testDef.id,
-        title: locale === "te" ? testDef.titleTe : testDef.titleEn,
+        title: displayTitle,
         mode: testDef.mode,
         examTarget: testDef.examTarget,
         year: testDef.year,

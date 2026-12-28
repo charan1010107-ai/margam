@@ -1,0 +1,4482 @@
+[
+  {
+    "qNum": 1,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The domain of the real valued function f(x) = Sin",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "[-2,0) ~(1,2]"
+      },
+      {
+        "id": "b",
+        "textEn": "[-2,-1]U[1,2]"
+      },
+      {
+        "id": "c",
+        "textEn": "« [-1,0]U[1,2] * [1,∞)U(-2,0)"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 2,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The range of the real valued function f(x) = log, log, + 4x- x') is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(0,2)"
+      },
+      {
+        "id": "b",
+        "textEn": "[0,2]"
+      },
+      {
+        "id": "c",
+        "textEn": "(-00,2]"
+      },
+      {
+        "id": "d",
+        "textEn": "[-1,5 ]"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 3,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If 32+2-8n-9 is divisible by 2° V neN, then the maximum value of P is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "7"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "9"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 4,
+    "subject": "MATHS",
+    "chapterEn": "Matrices",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A= aj is a 3x3 matrix with positive integers as its elements. Elements of A are such that the sum of all the elements of each row is equal to 6 and a2 =2. aj +aj, j=i+lwheni<3 If a¡¡ = ay + i› j=4-i when i = 3 for i =1,2,3, then |A|= a¡¡ =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "6"
+      },
+      {
+        "id": "b",
+        "textEn": "18"
+      },
+      {
+        "id": "c",
+        "textEn": "3"
+      },
+      {
+        "id": "d",
+        "textEn": "~ 12"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 5,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If Adj A|=x and | Adj B|= y then (Adj (AB)) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "xy"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "X+V"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 6,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The system of equations x + 3by + bz = 0, x + 2ay + az = 0 and x + 4cy + cz = 0 has x+36+2=0, x+2+2=0 20800 x+4+c=05580 88850",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "V non- zero solution, whenever b(a + c) = 2ac non- zero solution, whenever a + c = 2b"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 7,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "a",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "a +b+c"
+      },
+      {
+        "id": "d",
+        "textEn": "% abc"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 8,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If z =x+ iy satisfies the equation 2 + az + a' =0, a € R, then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0|2|=|a"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "z=|a - a"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 9,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If 2, 22, 23 are three complex numbers with unit modulus such that |Z, -Z, +|Z, - Z,| = 4 then Z,Z, + Z,Zz + Z,Z, +Z,Z, = |Z, - 22} +|2, - 2}f = 4 000, Z,Z, +Z,72 + Z,Z, + Z,Z, =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "20"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 10,
+    "subject": "MATHS",
+    "chapterEn": "De Moivre's Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If & is the complex cube root of unity and =2, then 2k + / is always 'a+bo+ca?* / a + bo+ co + =2",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2 2 2500s divisible by 6 divisible by 3 divisible by 5"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 11,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "50 If Z, = 5+i 3 and Z, = V3 +i, and Z =X+ ly, then the point (x, y) lies in 7,=V5+iV320800 Z2=v5+/20000",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "* fourth quadrant"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 12,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The solution set of the inequation 3* +3* -4<0 contained in R is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(1,2)"
+      },
+      {
+        "id": "b",
+        "textEn": "« (1,3)"
+      },
+      {
+        "id": "c",
+        "textEn": "(О,2)"
+      },
+      {
+        "id": "d",
+        "textEn": "(0,1)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 13,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The common solution set of the inequations x -4x≤12 and x-2x ≥15 taken together is Nave",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(5,6)"
+      },
+      {
+        "id": "b",
+        "textEn": "[5,6]"
+      },
+      {
+        "id": "c",
+        "textEn": "s [-3,5]"
+      },
+      {
+        "id": "d",
+        "textEn": "(—∞,-З]U[5,∞)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 14,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The roots of the equation x' - 3x + 3x+7=0 are a., ß, y and w, w? are complex cube roots of unity. If the terms containing I and x are missing in the transformed equation when each one of these roots is decreased by h, then - ß-h y-h a-h a-h B-h. y-h B-h y-h a-h",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "W"
+      },
+      {
+        "id": "b",
+        "textEn": "3w"
+      },
+      {
+        "id": "c",
+        "textEn": "0"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 15,
+    "subject": "MATHS",
+    "chapterEn": "Quadratic Expressions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "With respect to the roots of the equation 3x + bx + bx + 3=0, match the items of List-l with those of List-II LIST-I LIST-II 22e-l All the roots are negative (6-3) =36+P* for PeR B Two roots are complex -3<b<9 TO Lee NO Two roots are positive bE (-00,-3)U(9,00) D All roots are real and distinct IV b=9 V b=-3",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A-V, B-III, C-I, D-II"
+      },
+      {
+        "id": "b",
+        "textEn": "A-IV, B-I, C-II, D-III"
+      },
+      {
+        "id": "c",
+        "textEn": "A-V, B-II, C-III, D-I"
+      },
+      {
+        "id": "d",
+        "textEn": "A-IV, B-II, C- V, D-III"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 16,
+    "subject": "MATHS",
+    "chapterEn": "Permutations and Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The number of ways of arranging all the letters of the word \"COMBINATIONS\" around a circle so that no two vowels come together is \"COMBINATIONS\" T",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "8P, ×6: (2!)3"
+      },
+      {
+        "id": "c",
+        "textEn": "7!× *PS (21)"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 17,
+    "subject": "MATHS",
+    "chapterEn": "Permutations and Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If all the numbers which are greater than 6000 and less than 10000 are formed with the digits 3, 5, 6, 7, 8 without repetition of the digits, then the difference between the number of odd numbers and the number of even numbers among them is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "v"
+      },
+      {
+        "id": "b",
+        "textEn": "« 3(*P2)"
+      },
+      {
+        "id": "c",
+        "textEn": "* SP}"
+      },
+      {
+        "id": "d",
+        "textEn": "« 2(*P,)"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 18,
+    "subject": "MATHS",
+    "chapterEn": "Permutations and Combinations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A man has 7 relatives, 4 of them are ladies and 3 gents; his wife has 7 other relatives, 3 of them are ladies and 4 gents. The number of ways they can invite them to a party of 3 ladies and 3 gents so that there are 3 of man's relatives and 3 of wife's relatives, is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "341"
+      },
+      {
+        "id": "b",
+        "textEn": "161"
+      },
+      {
+        "id": "c",
+        "textEn": "4 485"
+      },
+      {
+        "id": "d",
+        "textEn": "435"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 19,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the coefficient of s' in the expansion of (I +x+ + ' is a, and S= 2 Г =0 _ra,= F=Û",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3 (50) S"
+      },
+      {
+        "id": "b",
+        "textEn": "(25) S"
+      },
+      {
+        "id": "c",
+        "textEn": "(150) S"
+      },
+      {
+        "id": "d",
+        "textEn": "(100) S"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 20,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "2.1 2.5 1 2.5.8 1 Assertion (A): 1+ + - + -.00 = ·4 3.2 3.64 3.6.98 Reason (R): |x|<1, (1 -x)\" = 1+ mx+ n(n+ 1)x + n(n+ I)(n + 2) x'+ 1.2.3 28jéo (A): 1+ 2.1, 2.51 2.5.8 1 +...00 = 3/4 3.2 3.6 4 3.6.9 8 SÕEO (R): |x|<1, (1-x)\" =1+mx+ n(n +1) ¿+ n(n+ 1)(n+ 2) x+. 1.2 1.2.3 The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 21,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Cx + D If Ax+ B * 2 -ax +1 - then A+ B-C+D = x* +x +1 x+ax+1 Ax + B + Cx+D cOw&, A+ B-C+D = x+x+1 x+ax+1 x-ax+1",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "a"
+      },
+      {
+        "id": "b",
+        "textEn": "2a"
+      },
+      {
+        "id": "c",
+        "textEn": "За"
+      },
+      {
+        "id": "d",
+        "textEn": "4a"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 22,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "and 8 cos 0 + 15 sin 0 = 15, then 15 cos 0-8sin 0 = 4 0<0 < = 80 cos 0+15 sin 0 = 15 0, 15 cos 0-8 sin 0 = 4",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "15"
+      },
+      {
+        "id": "b",
+        "textEn": "7"
+      },
+      {
+        "id": "c",
+        "textEn": "·8"
+      },
+      {
+        "id": "d",
+        "textEn": "23"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 23,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "sin20°(4 + sec 20°) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "* /3"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 24,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Suppose 0, and 02 are such that (0, -02) lies in 3\" or 4th quadrant. If sin Q, + sin 0, = 65 and cosO, + cosQ=- then cos 2) 21 cave.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "· Ti50"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 25,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If A is the solution set of the equation cos x = cos? T • and B is the solution set of the uation cos's = logi, where, P + p =10 then, B-A = cos\" x = cos? = _ 16",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1YER/x=217 217 1-0. 23."
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 26,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The trigonometric equation Sin 'x = 2Sin 'a , has a solution",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 27,
+    "subject": "MATHS",
+    "chapterEn": "Hyperbolic Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "12 If sinh x = , then sinh 3x + cosh 3x = 5 12 sinh x = eave, sinh 3x + cosh 3x =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "125"
+      },
+      {
+        "id": "b",
+        "textEn": "144"
+      },
+      {
+        "id": "c",
+        "textEn": "169"
+      },
+      {
+        "id": "d",
+        "textEn": "216"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 28,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If ABC is an isosceles triangle with base BC, then r 1 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "R' cos A"
+      },
+      {
+        "id": "b",
+        "textEn": "*8 2"
+      },
+      {
+        "id": "c",
+        "textEn": "R"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 29,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "In AABC, if r + 1½ = 3R, 1½ + 1 = 2R, then AABC S r+= 3R, 1½+1, =2R eQUE,",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "ABC 002 No 2202) П B = 3"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "A = 90°, a ‡b‡c"
+      },
+      {
+        "id": "d",
+        "textEn": "C= 90°, a :b:c=2:1:V3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 30,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "i is a unit vector normal to the plane a containing the vectors i +3k and 2i + J-k. If this plane a passes through the point (-3,7,1) and p is the perpendicular distance from the origin to this plane n, then vp* +5 =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "59"
+      },
+      {
+        "id": "b",
+        "textEn": "08"
+      },
+      {
+        "id": "c",
+        "textEn": "64"
+      },
+      {
+        "id": "d",
+        "textEn": "51"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 31,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If ā =7 -J+3k, c=-k are position vectors of two points and b = 27 - J+ 4k, d =7+2] -k are two vectors, then the lines F =ā+tb, F =C + sd are F=ē+sď ev",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "19 skew lines when 2 = - 19 2 = - 3 coplanar V2 € R"
+      },
+      {
+        "id": "b",
+        "textEn": "skew lines when 2 * 19 2 7-"
+      },
+      {
+        "id": "c",
+        "textEn": "V 19 coplanar when 4 # - 19 2 ‡ - 3"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 32,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "a,b,ē are three vectors each having V2 magnitude such that (5) = (,) = (,) = see 200. = x6 x c) 20800",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "*/*/+|/=2"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 33,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "a is a vector perpendicular to the plane containing non zero vectors b and c . If",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "101|5/121"
+      },
+      {
+        "id": "c",
+        "textEn": "¼ lap +15 + p"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 34,
+    "subject": "MATHS",
+    "chapterEn": "Addition of Vectors",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If a =1+2] +k, b=3(1 -j+k) and is a vector such that axe = banda. =3,",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "32"
+      },
+      {
+        "id": "b",
+        "textEn": "24"
+      },
+      {
+        "id": "c",
+        "textEn": "20"
+      },
+      {
+        "id": "d",
+        "textEn": "36"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 35,
+    "subject": "MATHS",
+    "chapterEn": "Measures of Dispersion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The variance of the first 10 natural numbers which are multiples of 3 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 53"
+      },
+      {
+        "id": "b",
+        "textEn": "73"
+      },
+      {
+        "id": "c",
+        "textEn": "52.5"
+      },
+      {
+        "id": "d",
+        "textEn": "74.25"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 36,
+    "subject": "MATHS",
+    "chapterEn": "Mathematical Induction",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If three numbers are randomly selected from the set {1,2,3,...50} , then the probability that they are in arithmetic progression is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 50"
+      },
+      {
+        "id": "b",
+        "textEn": "V 98"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "% 25"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 37,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The probability that exactly 3 heads appear in six tosses of an unbiased coin, given that the first three tosses resulted in 2 or more heads is Note: For this question, discrepancy is found in question/answer. Full Marks is being awarded to all candidates.",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "16"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 38,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A student has to write the words ABILITY, PROBABILITY, FACILITY, MOBILITY. He wrote one word and erased all the letters in it except two consecutive letters. If'LI' is left after erasing then the probability that the boy wrote the word PROBABILITY is 25 20S8 ABILITY, PROBABILITY, FACILITY, MOBILITY OF SOON PROBABILITY 0",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "V 116 72"
+      },
+      {
+        "id": "b",
+        "textEn": "× 116"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 39,
+    "subject": "MATHS",
+    "chapterEn": "Probability",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two cards are drawn at random one after the other with replacement from a pack of playing cards. If X is the random variable denoting the number of ace cards drawn, then the mean of the probability distribution of X is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2"
+      },
+      {
+        "id": "b",
+        "textEn": "13"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "13"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 40,
+    "subject": "MATHS",
+    "chapterEn": "Binomial Theorem",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "P(X =4) If X ~ B(6, p) is a binomial variate and P(X =2) 9",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "*"
+      },
+      {
+        "id": "b",
+        "textEn": "9"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 41,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the locus of the centroid of the triangle with vertices A(a,0), B(a cost, a sint) and C(bsint, -bcost) (t is a parameter) is 9x? +9y - 6x = 49, then the area of the triangle formed by the line -+-= 1 with the coordinate axes is a b 1200e s B(acost, a sint), C(bsint, -bcost) 2gev T X&AN",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 2 7"
+      },
+      {
+        "id": "b",
+        "textEn": "2"
+      },
+      {
+        "id": "c",
+        "textEn": "2 4 7"
+      },
+      {
+        "id": "d",
+        "textEn": "*"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 42,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "By shifting the origin to the point (h,5) by the translation of coordinate axes, if the equation y =8-98 + cs-d transforms to Y = X', then d-S) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0"
+      },
+      {
+        "id": "b",
+        "textEn": "13"
+      },
+      {
+        "id": "c",
+        "textEn": "11"
+      },
+      {
+        "id": "d",
+        "textEn": "25"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 43,
+    "subject": "MATHS",
+    "chapterEn": "Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The equation of the straight line whose slope is 2 and which divides the line segment joining (1,2), (-3,5) in the ratio 4:3 externally is 3",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2x+3y-12=0"
+      },
+      {
+        "id": "b",
+        "textEn": "* 3x+ 2y +27=0"
+      },
+      {
+        "id": "c",
+        "textEn": "2x+ 3y -9=0"
+      },
+      {
+        "id": "d",
+        "textEn": "* 2x+ 3y +12 = 0"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 44,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "7x + y -24 = 0 and x + 7y -24 = 0 represent the equal sides of an isosceles triangle. If the third side passes through (-1,1) then a possible equation for the third side is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3x-y= -4"
+      },
+      {
+        "id": "b",
+        "textEn": "x+V=0"
+      },
+      {
+        "id": "c",
+        "textEn": "× - 2y = -3"
+      },
+      {
+        "id": "d",
+        "textEn": "3x + y = -2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 45,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The combined equation of a possible pair of adjacent sides of a square with area 16 square units whose centre is the point of intersection of the lines x+ 2y -3=0and 2x-y-1=0 is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(2x-y-1+455)(x+2y-3+4V5) =0"
+      },
+      {
+        "id": "b",
+        "textEn": "(2x-y-1-4v5)(x+2y-4v5) =0"
+      },
+      {
+        "id": "c",
+        "textEn": "(2x-y-25)(x+2y +25) =0 4v (2x-y-1-25)(x+2y-3+2<5) =0"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 46,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the line 2x + by + 5 = 0 forms an equilateral triangle with ar - 96bry + ky? = 0, then a +3k =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3b"
+      },
+      {
+        "id": "b",
+        "textEn": "· 192"
+      },
+      {
+        "id": "c",
+        "textEn": "4b"
+      },
+      {
+        "id": "d",
+        "textEn": "102"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 47,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A rhombus is inscribed in the region common to the two circles x + y? - 4x-12=0 and x + y + 4x-12 = 0.If the line joining the centres of these circles and the common chord of them are the diagonals of this rhombus, then the area (in Sq. units) of the rhombus is + 4x12=00 ++4-12=0 00 28 000",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "16v3"
+      },
+      {
+        "id": "b",
+        "textEn": "* 4v3"
+      },
+      {
+        "id": "c",
+        "textEn": "₩ 12V5"
+      },
+      {
+        "id": "d",
+        "textEn": "08v5"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 48,
+    "subject": "MATHS",
+    "chapterEn": "Straight Lines",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If m is the slope and P(8,B) is the midpoint of a chord of contact of the circle x + y =125, then the number of values of ß such that & and m are integers is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "4"
+      },
+      {
+        "id": "c",
+        "textEn": "6"
+      },
+      {
+        "id": "d",
+        "textEn": "6 8"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 49,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A rectangle is formed by the lines x=4, x=-2, y = 5, y =-2 and a circle is drawn through the vertices of this rectangle. The pole of the line y + 2 = 0 with respect to this circle is x=4, x=2, 1=5, 1=2 0 5 25 8 0 20)800 000 i g",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(\" 14) 2v(1}2)"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "(-2,-2)"
+      },
+      {
+        "id": "d",
+        "textEn": "(1,-4)"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 50,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The equation of a circle which passes through the points of intersection of the circles 2x + 2y - 2x+6y -3=0, x + y +4x + 2y+1=0 and whose centre lies on the common chord of these circles is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2x + 2y - 3x + 4y -2=0"
+      },
+      {
+        "id": "b",
+        "textEn": "*x+y + 2x+ 5y - 2=0"
+      },
+      {
+        "id": "c",
+        "textEn": "3x + 3y - 2x+4y -3=0"
+      },
+      {
+        "id": "d",
+        "textEn": "4x + 4y + 6x+10y -1=0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 51,
+    "subject": "MATHS",
+    "chapterEn": "Circles and System of Circles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the equation of the circle which cuts each of the circles x+y'=4, x + y - 6t -8y +10 = 0 and x' + y + 2x- 4y -2 = 0 at the extremities of a diameter of these circles is x + y + fy+c=0 fy then , then g+ f+c= x+y=4, x+y- 6x-8+10=0 208000 x+y +2x-4y-2=0 en",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9"
+      },
+      {
+        "id": "b",
+        "textEn": "/ -9"
+      },
+      {
+        "id": "c",
+        "textEn": "12"
+      },
+      {
+        "id": "d",
+        "textEn": "-12"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 52,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The equation of the circle passing through the origin and cutting the circles x + y +6x-15=0 and x + y°-8y-10=0 orthogonally is 20 20 0 2é 800 + +6x-15=0, x+7-84-10=0",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2x + 2y - 5x+ 10y = 0"
+      },
+      {
+        "id": "b",
+        "textEn": "2x + 2y - 10x+ 5y =0"
+      },
+      {
+        "id": "c",
+        "textEn": "*x+y - +y -2x+5y =0"
+      },
+      {
+        "id": "d",
+        "textEn": "*x+y - 5x+ 2y =0"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 53,
+    "subject": "MATHS",
+    "chapterEn": "Parabola, Ellipse and Hyperbola",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "S= (-1,1) is the focus, 2x-3y +1=0 is the directrix corresponding to S and - is the eccentricity of an ellipse. If (a,b) is the centre of the ellipse, then 3a + 2b = 2 eave, 3a + 2b =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "13 4"
+      },
+      {
+        "id": "b",
+        "textEn": "13"
+      },
+      {
+        "id": "c",
+        "textEn": "-1"
+      },
+      {
+        "id": "d",
+        "textEn": "O"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 54,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "S= y - 4ax =0, S'= y + ax = 0 are two parabolas and P(t) is a point on the parabola S'= 0. If A and B are the feet of the perpendiculars from P on to coordinate axes and AB is a tangent to the parabola S = 0 at the point Q(t,), then t, = S=y- 4ax=0, S'=y + ax=0 eU 800 20200re 20000 S=0 2 P(1) 25",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "4 3t"
+      },
+      {
+        "id": "c",
+        "textEn": "*6 4"
+      },
+      {
+        "id": "d",
+        "textEn": "V 2"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 55,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "a and b are the semi-major and semi-minor axes of an ellipse whose axes are along the coordinate axes. If its latus rectum is of length 4 units and the distance between its foci is 4/2, then a +B = a +b =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "24"
+      },
+      {
+        "id": "b",
+        "textEn": "18"
+      },
+      {
+        "id": "c",
+        "textEn": "16"
+      },
+      {
+        "id": "d",
+        "textEn": "12"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 56,
+    "subject": "MATHS",
+    "chapterEn": "Parabola, Ellipse and Hyperbola",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the extremities of the latus recta having positive ordinate of the ellipse a B =1 (a >b) lie on the parabola x + 2ay - 4=0, then the points (a,b) lie on the curve",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "» Xy=4 • =4"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 57,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the tangent drawn at a point P(t) on the hyperbola x - y? = c' cuts X-axis at T and the normal drawn at the same point P cuts the Y-axis at N, then the equation of the locus of the midpoint of TN is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "*"
+      },
+      {
+        "id": "c",
+        "textEn": "-"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 58,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the harmonic Conjugate of P(2,3,4) with respect to the line segment joining the points A (3,-2,2) and B(6,-17,4) is Q(a, B,7), then a + B+ y=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 5"
+      },
+      {
+        "id": "b",
+        "textEn": "V 5 7"
+      },
+      {
+        "id": "c",
+        "textEn": "5"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 59,
+    "subject": "MATHS",
+    "chapterEn": "Complex Numbers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If L is the line of intersection of two planes x+ 2y + 2z = 15 and x- y+z= 4 and the a +b +c direction ratios of the line L are (a, b, c), then",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "14"
+      },
+      {
+        "id": "b",
+        "textEn": "10"
+      },
+      {
+        "id": "c",
+        "textEn": "22"
+      },
+      {
+        "id": "d",
+        "textEn": "· 26"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 60,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The foot of the perpendicular drawn from A(1,2,2) onto the plane x + 2y + 2z-5 = 0 is B(a,ß,y). If (x,y,z) =x+2y +2z+5=0 is a plane then -л(A) : 7(B) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "15:32"
+      },
+      {
+        "id": "b",
+        "textEn": "4-7:5"
+      },
+      {
+        "id": "c",
+        "textEn": "-15:47"
+      },
+      {
+        "id": "d",
+        "textEn": "-27:20"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 61,
+    "subject": "MATHS",
+    "chapterEn": "Limits and Continuity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "2 cos x - 1 If 0≤x ≤ n/ 2, then lim *> 2 cos x -1 2 cos x - 1 ›, lim *→a 2 cos x-1",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "= 1 when a = 7⅓ = -1, when a =7/⅓ = 1, when 0≤a <7⅓"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 62,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The real valued function f(x) = - - is - a a",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 63,
+    "subject": "MATHS",
+    "chapterEn": "Limits and Continuity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If f(x) = 3x5 - 5x\" + 7x +50 cos(x-1), then lim (1-h)- (1) h' + 3h",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3 -25"
+      },
+      {
+        "id": "b",
+        "textEn": "25"
+      },
+      {
+        "id": "c",
+        "textEn": "-10"
+      },
+      {
+        "id": "d",
+        "textEn": "10"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 64,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "(e** - 1) sin kx: →**0 If the function f(x) = 4 tan x is differentiable at x = 0, then P › X=0 (e** - 1) sin kx f(x)= 4 tan x P , X=0",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "* 4 P = k, f'(0) ="
+      },
+      {
+        "id": "d",
+        "textEn": "% 4"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 65,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If y = 1og(x- - -1), then (x - 1)y\"+ xy'+ e\" + x -1 y = 10g x- Vx - 1) cave, (x-I)y\"+ xy\"+e\" + Vt -",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 66,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The maximum interval in which the slopes of the tangents drawn to the curve y =x* + 5x + 9x + 6x+2 increase is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 67,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If A = {P (a, P) / the tangent drawn at P to the curve y - 3xy +2=0 is a horizontal line} and B = {Q(a,b) / the tangent drawn at Q to the curve y - 3xy + 2 = 0 is a vertical line} then n(A) + n(B) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "12"
+      },
+      {
+        "id": "b",
+        "textEn": "1"
+      },
+      {
+        "id": "c",
+        "textEn": "0"
+      },
+      {
+        "id": "d",
+        "textEn": "4"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 68,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "In a AABC, the sides b, c are fixed. In measuring angle A, if there is an error of 8A, then the percentage error in measuring the length of the side a is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 248А ×100 R sin A 2x 04 - ×100"
+      },
+      {
+        "id": "b",
+        "textEn": "* ДбА - ×100"
+      },
+      {
+        "id": "c",
+        "textEn": "2R ' sin' A Д бА × 100"
+      },
+      {
+        "id": "d",
+        "textEn": "R sin A"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 69,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "y = f(x) and I = g(y) are two curves and P(x, y) is a common point of the two curves. dy If at P, on the curve y = /(x), ax = Q(x) and at the same point P on the curve X = g(y), dx =-Q(x), then dy Do. = (6) 5150 2P58 Q) 00 x=81) 5150 2 5 200 Pag di",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* the angle between two curves is 45°"
+      },
+      {
+        "id": "b",
+        "textEn": "* 050 So 45° tangent drawn at P to one curve is normal to the other curve at P the two curves never intersect orthogonally"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 70,
+    "subject": "MATHS",
+    "chapterEn": "Differentiation and its Applications",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "x\" log.x, x*0 If Rolle's Theorem is applicable for the function f(x) = ‹ on the interval 0, x=0 [0, 1], then a possible value of p is e000 [0, 1] 2 f(x) = x=0",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-2"
+      },
+      {
+        "id": "b",
+        "textEn": "*6"
+      },
+      {
+        "id": "c",
+        "textEn": "0"
+      },
+      {
+        "id": "d",
+        "textEn": "V l"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 71,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "x -x+1. The sum of the maximum and minimum values of the function J (x) = x +x+1 ((x)=·-x+1 x +x+1",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "*"
+      },
+      {
+        "id": "b",
+        "textEn": "10"
+      },
+      {
+        "id": "c",
+        "textEn": "V 3"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 72,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If | x* +8x +9 V14 then +f(V3)+g(1) = dx = x* + 8x +9 kLV14",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3-2/2"
+      },
+      {
+        "id": "b",
+        "textEn": "8 V2-1"
+      },
+      {
+        "id": "c",
+        "textEn": "V3 + 2v2"
+      },
+      {
+        "id": "d",
+        "textEn": "0 V2+1"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 73,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If f(1+x-x\")e*+×' ds = f(x)+c, then f(1) - f(-1) = [(1+x-x\") ex+s dx = f(x) +c coes, f(1) - f(-1) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 74,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "dx =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 75,
+    "subject": "MATHS",
+    "chapterEn": "Trigonometric Ratios and Transformations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If (Vooseex+1) de =kTan\" (x))+c, then | (7) = [(cosee x+1) dr = kTan\" (/(x)) +c esow, [/7) =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "4"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "V 2"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 76,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "3 Cosx - Cos'x dx = 25",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "8 4"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "1 4"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 77,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If the area of the region enclosed by the curve ay = x' and the line X + y = 2a is ka, then k =",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "*"
+      },
+      {
+        "id": "b",
+        "textEn": "2"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 78,
+    "subject": "MATHS",
+    "chapterEn": "Integration",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "If m, I, r; s, n are integers such that, 9 > m >1>s > n> r > 2 and ¡ sin\" x cos\" xx = 4| sin\" cos\" x dx, [ sin' ros' xx = 4 [ sin' xcos xdx and sin' xcos\" x dx = 0, then [ sin\" x cos\" x dx = 4| sin\" xcos\" xx, [ sin xcos xx = 4 | sin' xcos x dx 20800",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(s-2)(1-2) = mr"
+      },
+      {
+        "id": "b",
+        "textEn": "(s-2)(1+2) = rm +5"
+      },
+      {
+        "id": "c",
+        "textEn": "(s-2)(s+2) = In-3"
+      },
+      {
+        "id": "d",
+        "textEn": "(1-2)(/ +2) = ms -5"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 79,
+    "subject": "MATHS",
+    "chapterEn": "Functions",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "respectively ₫· +2",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2, 1"
+      },
+      {
+        "id": "b",
+        "textEn": "2, 4"
+      },
+      {
+        "id": "c",
+        "textEn": "2,2"
+      },
+      {
+        "id": "d",
+        "textEn": "2, 3"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 80,
+    "subject": "MATHS",
+    "chapterEn": "Differential Equations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "I y = SIn X+ A cos.x is the general solution of \") -+ f(x)y = secx, then an integrating dx factor of the differential equation is dy dx",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "• secx"
+      },
+      {
+        "id": "b",
+        "textEn": "tan x"
+      },
+      {
+        "id": "c",
+        "textEn": "COS x"
+      },
+      {
+        "id": "d",
+        "textEn": "sin x"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 81,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Wave picture of light has failed to explain",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "500 220NO polarization of light"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 82,
+    "subject": "PHYSICS",
+    "chapterEn": "Electrostatic Potential and Capacitance",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A capacitor of capacitance (4.010.2) uF is charged to a potential of (10.010.1) V. The charge on the capacitor is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2.5 pC+3%"
+      },
+      {
+        "id": "b",
+        "textEn": "2.5 pC+6%"
+      },
+      {
+        "id": "c",
+        "textEn": "40 pC + 3%"
+      },
+      {
+        "id": "d",
+        "textEn": "40 pC +6%"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 83,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A body is thrown vertically upwards with a velocity of 35 ms' from the ground. The ratio of the speeds of the body at times 3 s and 4 s of its motion is (Acceleration due to gravity = 10 ms*)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3: 4"
+      },
+      {
+        "id": "b",
+        "textEn": "1: 1"
+      },
+      {
+        "id": "c",
+        "textEn": "2: 1"
+      },
+      {
+        "id": "d",
+        "textEn": "8 3: 2"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 84,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "From a height of 'h' above the ground, a ball is projected up at an angle 30° with the horizontal. If the ball strikes the ground with a speed of 1.25 times its initial speed of 40 ms ', the value of \"h' is (acceleration due to gravity = 10 ms*)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "75 m"
+      },
+      {
+        "id": "b",
+        "textEn": "60 m"
+      },
+      {
+        "id": "c",
+        "textEn": "30 m"
+      },
+      {
+        "id": "d",
+        "textEn": "45 m"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 85,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A block is kept on a rough horizontal surface. The acceleration of the block increases from 6 ms to 11 ms* when the horizontal force acting on it increases from 20 N to 30 N. The coefficient of kinetic friction between the block and the surface is (Acceleration due to gravity = 10 ms*) (*S = 10 ms)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.2"
+      },
+      {
+        "id": "b",
+        "textEn": "0.3"
+      },
+      {
+        "id": "c",
+        "textEn": "0.4"
+      },
+      {
+        "id": "d",
+        "textEn": "0.5"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 86,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The kinetic energy of a body of mass 4 kg moving with a velocity of (21 - 4j -k) ms' is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "84 J"
+      },
+      {
+        "id": "b",
+        "textEn": "63 J"
+      },
+      {
+        "id": "c",
+        "textEn": "42 J"
+      },
+      {
+        "id": "d",
+        "textEn": "21 J"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 87,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A ball P of mass 0.5 kg moving with a velocity of 10 ms ' collides with another ball Q of mass 1 kg at rest. If the coefficient of restitution is 0.4, the ratio of the velocities of the balls P and Q after the collision is 10 ms 0 0.5 kg (02 25 200 P, 20 00 0) 1 kg",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "01:7"
+      },
+      {
+        "id": "b",
+        "textEn": "2:7"
+      },
+      {
+        "id": "c",
+        "textEn": "2:5"
+      },
+      {
+        "id": "d",
+        "textEn": "5:6"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 88,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A circular plate of radius r is removed from a uniform circular plate P of radius 4r to form a hole. If the distance between the centre of the hole formed and the centre of the plate P is 2r, then the distance of the centre of mass of the remaining portion from the centre of the plate P is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3"
+      },
+      {
+        "id": "b",
+        "textEn": "15 2г"
+      },
+      {
+        "id": "c",
+        "textEn": "15"
+      },
+      {
+        "id": "d",
+        "textEn": "2г"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 89,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A hollow cylinder and a solid cylinder initially at rest at the top of an inclined plane are rolling down without slipping. If the time taken by the hollow cylinder to reach the bottom of the inclined plane is 2 s, the time taken by the solid cylinder to reach the bottom of the inclined plane is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2 S"
+      },
+      {
+        "id": "b",
+        "textEn": "1.414 s"
+      },
+      {
+        "id": "c",
+        "textEn": "1 s"
+      },
+      {
+        "id": "d",
+        "textEn": "/ 1.732 s"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 90,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A block kept on a frictionless horizontal surface is connected to one end of a horizontal spring of constant 100 Nm whose other end is fixed to a rigid vertical wall. Initially the block is at its equilibrium position. The block is pulled to a distance of 8 cm and released. The kinetic energy of the block when it is at a distance of 3 cm from the mean position is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "½ 0.65 J"
+      },
+      {
+        "id": "b",
+        "textEn": "0.325 J"
+      },
+      {
+        "id": "c",
+        "textEn": "0.275 J"
+      },
+      {
+        "id": "d",
+        "textEn": "₩ 0.55 J"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 91,
+    "subject": "PHYSICS",
+    "chapterEn": "Motion in a Straight Line",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The ratio of the radii of a planet and the earth is 1:2, the ratio of their mean densities is 4:1. If the acceleration due to gravity on the surface of the earth is 9.8 ms- , then the acceleration due to gravity on the surface of the planet is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "4.9 ms 2"
+      },
+      {
+        "id": "b",
+        "textEn": "8.9 ms 2 29.4 ms 2"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "19.6 ms 2"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 92,
+    "subject": "PHYSICS",
+    "chapterEn": "Laws of Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A wire of cross-sectional area 10% m' is elongated by 0.1% when the tension in it is 1000 N. The Young's modulus of the material of the wire is (Assume radius of the wire is constant)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "10 Nm 2"
+      },
+      {
+        "id": "b",
+        "textEn": "10'½ Nm≥"
+      },
+      {
+        "id": "c",
+        "textEn": "« 10'° Nm"
+      },
+      {
+        "id": "d",
+        "textEn": "# 10° Nm™≥"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 93,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The work done in blowing a soap bubble of volume V is W. The work done in blowing the bubble of volume 2V from the same soap solution is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* 2"
+      },
+      {
+        "id": "b",
+        "textEn": "V2W"
+      },
+      {
+        "id": "c",
+        "textEn": "(2)⅓ W 4v (4)⅓ W"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 94,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Three identical vessels are filled up to the same height with three different liquids A, B and C of densities PA, PB and Pc respectively. If PA PB>Pc, then the pressure at the bottom of the vessels is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "maximum in vessel containing liquid C"
+      },
+      {
+        "id": "b",
+        "textEn": "maximum in vessel containing liquid B maximum in vessel containing liquid A"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 95,
+    "subject": "PHYSICS",
+    "chapterEn": "Thermal Properties of Matter",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Steam of mass 60g at a temperature 100 °C is mixed with water of mass 360 g at a temperature 40 °C. The ratio of the masses of steam and water in equilibrium is (Latent heat of steam is 540 cal g'and specific heat capacity of water is 1 cal g °C) 100° 60 0 25) 0°",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1:20"
+      },
+      {
+        "id": "b",
+        "textEn": "1:10"
+      },
+      {
+        "id": "c",
+        "textEn": "1:5"
+      },
+      {
+        "id": "d",
+        "textEn": "1:3"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 96,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The temperature difference between the ends of two cylindrical rods A and B of the same material is 2:3. In steady state the ratio of the rates of flow of heat through the rods A and B is 5:9. If the radii of the rods A and B are in the ratio 1:2, then the ratio of lengths of the rods A and B is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2:7"
+      },
+      {
+        "id": "b",
+        "textEn": "3:7"
+      },
+      {
+        "id": "c",
+        "textEn": "2:5"
+      },
+      {
+        "id": "d",
+        "textEn": "3:10"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 97,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "When Q, amount of heat is supplied to a monatomic gas, the work done by the gas is W. When Q amount of heat is supplied to a diatomic gas, the work done by the gas is 2W. Then Q,: Q,=",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2:3"
+      },
+      {
+        "id": "b",
+        "textEn": "3:5"
+      },
+      {
+        "id": "c",
+        "textEn": "5:7"
+      },
+      {
+        "id": "d",
+        "textEn": "• 5:14"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 98,
+    "subject": "PHYSICS",
+    "chapterEn": "Kinetic Theory",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The temperature at which the rms speed of oxygen molecules is 75% of rms speed of nitrogen molecules at a temperature of 287°C is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "87 °C"
+      },
+      {
+        "id": "b",
+        "textEn": "127 °C"
+      },
+      {
+        "id": "c",
+        "textEn": "227 °C"
+      },
+      {
+        "id": "d",
+        "textEn": "360 °C"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 99,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The path difference between two particles of a sound wave is 50 cm and the phase difference between them is 1.8 . If the speed of sound in air is 340 ms', the frequency of the sound wave is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "672 Hz"
+      },
+      {
+        "id": "b",
+        "textEn": "* 306 Hz"
+      },
+      {
+        "id": "c",
+        "textEn": "/ 612 Hz"
+      },
+      {
+        "id": "d",
+        "textEn": "340 Hz"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 100,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A source at rest emits sound waves of frequency 102 Hz. Two observers are moving away from the source of sound in opposite directions each with a speed of 10% of the speed of sound. The ratio of the frequencies of sound heard by the observers is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9:11"
+      },
+      {
+        "id": "b",
+        "textEn": "1:1"
+      },
+      {
+        "id": "c",
+        "textEn": "7:9"
+      },
+      {
+        "id": "d",
+        "textEn": "2:3"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 101,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The power of a thin convex lens placed in air is +4D. The refractive index of the material of the convex lens is . If this convex lens is immersed in a liquid of refractive 2 index , then 2",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 102,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The refractive index of the material of a small angled prism is 1.6. If the angle of minimum deviation is 4.2°, the angle of the prism is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "07°"
+      },
+      {
+        "id": "c",
+        "textEn": "4.8°"
+      },
+      {
+        "id": "d",
+        "textEn": "* 9°"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 103,
+    "subject": "PHYSICS",
+    "chapterEn": "Ray Optics and Optical Instruments",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The Brewster angle for air to glass transition of light is (Refractive index of glass = 1.5) (IT XS2S XO = 1.5)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "* Cos\" (₴)"
+      },
+      {
+        "id": "b",
+        "textEn": "*"
+      },
+      {
+        "id": "c",
+        "textEn": "4 Tan' ½ Co\" (₴)"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 104,
+    "subject": "PHYSICS",
+    "chapterEn": "Electric Charges and Fields",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A proton and an 'o' particle are both accelerated from rest in a uniform electric field. The ratio of works done by the electric field on the proton and the a-particle in a given time is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1: 1"
+      },
+      {
+        "id": "b",
+        "textEn": "1: 2"
+      },
+      {
+        "id": "c",
+        "textEn": "1: 4"
+      },
+      {
+        "id": "d",
+        "textEn": "4: 1"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 105,
+    "subject": "PHYSICS",
+    "chapterEn": "Electrostatic Potential and Capacitance",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two capacitors of capacitances 1uF and 2 uF can separately withstand potentials of 6 kV and 4 kV respectively. The total potential, they together can withstand when they are connected in series is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9 kV"
+      },
+      {
+        "id": "b",
+        "textEn": "4 kV"
+      },
+      {
+        "id": "c",
+        "textEn": "6 kV"
+      },
+      {
+        "id": "d",
+        "textEn": "2 kV"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 106,
+    "subject": "PHYSICS",
+    "chapterEn": "Current Electricity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The resistance of a wire is 2.5 1 at a temperature 373 K. If the temperature coefficient of resistance of the material of the wire is 3.6 × 10 K. , its resistance at a temperature 273 K is nearly Ke 3.610 , 273K ( 0 0 20 2n",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "/ 1.84 0"
+      },
+      {
+        "id": "b",
+        "textEn": "2.46 92"
+      },
+      {
+        "id": "c",
+        "textEn": "0.82 g"
+      },
+      {
+        "id": "d",
+        "textEn": "4.58 02"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 107,
+    "subject": "PHYSICS",
+    "chapterEn": "Units and Measurements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "When two identical resistors are connected in series to an ideal cell, the current through each resistor is 2 A. If the resistors are connected in parallel to the cell, the current through each resistor is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "V4A"
+      },
+      {
+        "id": "b",
+        "textEn": "2 A"
+      },
+      {
+        "id": "c",
+        "textEn": "8 A"
+      },
+      {
+        "id": "d",
+        "textEn": "1A"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 108,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "An electron falling freely under the influence of gravity enters a uniform magnetic field directed towards south. The electron is initially deflected towards",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "erã2 west"
+      },
+      {
+        "id": "b",
+        "textEn": "north south"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 109,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two long straight parallel wires A and B separated by 5 m carry currents 2 A and 6 A respectively in the same direction. The resultant magnetic field due to the two wires at a point of 2 m distance from the wire A in between the two wires is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "» 2×10° T"
+      },
+      {
+        "id": "b",
+        "textEn": "2×10-7 T"
+      },
+      {
+        "id": "c",
+        "textEn": "« 4×10-7 T"
+      },
+      {
+        "id": "d",
+        "textEn": "4×10° T"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 110,
+    "subject": "PHYSICS",
+    "chapterEn": "System of Particles and Rotational Motion",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A short bar magnet placed in a uniform magnetic field making an angle with the field experiences a torque. If the angle made by the magnet with field is changed from 30° to 45°, the torque on the magnet",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "50% 2ã0ñ02o decreases by 50% decreases by 41.4%"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "ř increases by 41.4%"
+      },
+      {
+        "id": "d",
+        "textEn": "41.4% 200X0"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 111,
+    "subject": "PHYSICS",
+    "chapterEn": "Moving Charges and Magnetism",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The mutual inductance of two coils is 8 mH. The current in one coil changes according to the equation I = 12 sin 100 t, where 'I' is in ampere and t' is time in second. The maximum value of emf induced in the second coil is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "9.6 V"
+      },
+      {
+        "id": "b",
+        "textEn": "4.8 V"
+      },
+      {
+        "id": "c",
+        "textEn": "₩ 3.2 V"
+      },
+      {
+        "id": "d",
+        "textEn": "≤ 12.8 V"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 112,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "An inductor of inductive reactance R, a capacitor of capacitive reactance 2R and a resistor of resistance R are connected in series to an ac source. The power factor of the series LCR circuit is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "→V½"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "*"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 113,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The efficiency of a bulb of power 60 W is 16%. The peak value of the electric field produced by the electromagnetic radiation from the bulb at a distance of 2 m from the bulb is =9×10° Nm?C~2 AT EU 4T EO",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "24 Vm'"
+      },
+      {
+        "id": "b",
+        "textEn": "16 Vm '"
+      },
+      {
+        "id": "c",
+        "textEn": "« 9 Vm'"
+      },
+      {
+        "id": "d",
+        "textEn": "12 Vm'"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 114,
+    "subject": "PHYSICS",
+    "chapterEn": "Dual Nature of Radiation and Matter",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The work function of a photosensitive metal surface is 1.1 eV. Two light beams of energies 1.5 eV and 2 eV incident on the metal surface. The ratio of the maximum velocities of the emitted photoelectrons is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3:4"
+      },
+      {
+        "id": "b",
+        "textEn": "1:1"
+      },
+      {
+        "id": "c",
+        "textEn": "2:3"
+      },
+      {
+        "id": "d",
+        "textEn": "# 4:9"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 115,
+    "subject": "PHYSICS",
+    "chapterEn": "Work, Energy and Power",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The ground state energy of hydrogen atom is -13.6 eV. The potential energy of the electron in the first excited state of hydrogen is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-6.8 eV"
+      },
+      {
+        "id": "b",
+        "textEn": "-3.4 eV"
+      },
+      {
+        "id": "c",
+        "textEn": "-13.6 eV"
+      },
+      {
+        "id": "d",
+        "textEn": "-27.2 eV"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 116,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "After the decay of a single 'B' particle, the parent and daughter nuclei are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "2~25Õeu isomers"
+      },
+      {
+        "id": "c",
+        "textEn": "« sorter isotones"
+      },
+      {
+        "id": "d",
+        "textEn": "=20655e0"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 117,
+    "subject": "PHYSICS",
+    "chapterEn": "Nuclei",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "A o U33 nucleus decays to a sPb? nucleus. The number of it and B particles emitted are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "6 and 2"
+      },
+      {
+        "id": "b",
+        "textEn": "3 and 3"
+      },
+      {
+        "id": "c",
+        "textEn": "2 and 6"
+      },
+      {
+        "id": "d",
+        "textEn": "3 and 4"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 118,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "In an n-type semiconductor, electrons are majority charge carriers and holes are minority charge carriers. The charge of an n-type semiconductor is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "*ĂN°370 neutral depends on the dopant"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 119,
+    "subject": "PHYSICS",
+    "chapterEn": "Semiconductor Electronics",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The region in the output voltage versus input voltage graph where a transistor can be used as an amplifier is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 120,
+    "subject": "PHYSICS",
+    "chapterEn": "Oscillations",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "For an amplitude modulated wave, the maximum and minimum amplitudes are found to be 10 V and 2 V respectively. Then the modulation index is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "*"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 121,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The wavelength of an electron is 10' nm. What is its momentum in kg m s'? (h =6.625×10-34 J s) (h = 6.625×10-3 J s)",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "6.625x10-31"
+      },
+      {
+        "id": "b",
+        "textEn": "6.625x10-37"
+      },
+      {
+        "id": "c",
+        "textEn": "6.625×1028"
+      },
+      {
+        "id": "d",
+        "textEn": "6.625x10-34"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 122,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two statements are given below Statement I: In H atom, the energy of 2s and 2p orbitals is same Statement II: In He atom, the energy of 2s and 2p orbitals is same The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 123,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Classification of Elements and Periodicity",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The set containing the elements with positive electron gain enthalpies is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "½ S, Se, Te"
+      },
+      {
+        "id": "b",
+        "textEn": "Kr, Хе, Rn"
+      },
+      {
+        "id": "c",
+        "textEn": "Cl, Br, 1"
+      },
+      {
+        "id": "d",
+        "textEn": "K, Rb, Cs"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 124,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Assertion (A): The ionic radii of Na* and F are same Reason (R): Both Na* and F are isoelectronic species The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 125,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The number of lone pairs of electrons on central atom of CIF,, NF,, SF4, XeF, respectively are CINE SEe 0 2 20 20 0(50",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "½ 0,1,0,2"
+      },
+      {
+        "id": "b",
+        "textEn": "2,1,0,0"
+      },
+      {
+        "id": "c",
+        "textEn": "2,1,1,2 * 2,1,1,0"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 126,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Chemical Bonding and Molecular Structure",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The hybridisation of central atom of BF,, SnCI,, HgCI, respectively is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "sp\", sp\", sp"
+      },
+      {
+        "id": "b",
+        "textEn": "sp, sp', sp'"
+      },
+      {
+        "id": "c",
+        "textEn": "sp', sp', sp?"
+      },
+      {
+        "id": "d",
+        "textEn": "sp', sp , sp-"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 127,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The variation of volume of an ideal gas with its number of moles (n) is obtained as a graph at 300 K and 1 atm pressure. What is the slope of the graph?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "24.6 L"
+      },
+      {
+        "id": "b",
+        "textEn": "24.6 L mol'"
+      },
+      {
+        "id": "c",
+        "textEn": "24.6"
+      },
+      {
+        "id": "d",
+        "textEn": "24.6 - mol"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 128,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Equilibrium",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Observe the following reaction 2KCIO, (s) - →2KCI(s) +30, (g) In this reaction",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 129,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The 4, HO of AO(s), BO, (g) and ABO, (s) is -635, x and - 1210 kJ moll respectively. ABO, (s) → AO(s) + BO, (g); 4, HO = 175 k/ mol-1. What is the value of x (in kJ mol'y? - 1210 kJ mol*. • ABO, (s) → AO(s) + BO, (g); 4, H9 = 175 k/ mol-1. rev& (",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-750"
+      },
+      {
+        "id": "b",
+        "textEn": "+400"
+      },
+      {
+        "id": "c",
+        "textEn": "-400"
+      },
+      {
+        "id": "d",
+        "textEn": ". * +750"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 130,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Equilibrium",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "At 27°C, 100 mL of 0.5 M HCI is mixed with 100 mL of 0.4 M NaOH solution. To this resultant solution, 800 mL of distilled water is added. What is the pH of final solution?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "12.0"
+      },
+      {
+        "id": "b",
+        "textEn": "2.0"
+      },
+      {
+        "id": "c",
+        "textEn": "1.3"
+      },
+      {
+        "id": "d",
+        "textEn": "s 1.0"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 131,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The proper conditions of storing H,02 are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Placing in metal vessel and exposed to light"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 132,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Electrochemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The standard electrode potentials E°(V) for Li*/Li, Na'/Na respectively are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "-3.04, -2.714"
+      },
+      {
+        "id": "b",
+        "textEn": "-2.714, -3.04"
+      },
+      {
+        "id": "c",
+        "textEn": "-3.04, -3.04"
+      },
+      {
+        "id": "d",
+        "textEn": "-2.714, -2.714"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 133,
+    "subject": "CHEMISTRY",
+    "chapterEn": "s-Block Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The alloy formed by beryllium with 'X' is used in the preparation of high strength springs. 'X' is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Al"
+      },
+      {
+        "id": "b",
+        "textEn": "Zn"
+      },
+      {
+        "id": "c",
+        "textEn": "Cu"
+      },
+      {
+        "id": "d",
+        "textEn": "« Cr"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 134,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "What are X and Y respectively in the following reactions? x+ cO NaH",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "BH, • CO; NaBH,"
+      },
+      {
+        "id": "c",
+        "textEn": "BH, CO; NaBO,"
+      },
+      {
+        "id": "d",
+        "textEn": "¼ BH, • CO; Na,B,O,"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 135,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some p-Block Elements (Group 13 & 14)",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Which of the following statements are correct? (1) CCI, undergoes hydrolysis easily (i1) Diamond has directional covalent bonds (ш) Fullerene is thermodynamically most stable allotrope of carbon (iv) Glass is a man-made silicate The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1, 111 5(e ii, iv only"
+      },
+      {
+        "id": "b",
+        "textEn": "11, iv aveão iI, iII, IV only"
+      },
+      {
+        "id": "c",
+        "textEn": "il, iii, iv ave i, ii only"
+      },
+      {
+        "id": "d",
+        "textEn": "i, il au° (ě a0"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 136,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Which of the following industries generate non-biodegradable wastes? SAON?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Qeve Thermal power plants"
+      },
+      {
+        "id": "c",
+        "textEn": "V ĂÕ2O DĂUSS QUOLETOCU Textile factories"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 137,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Possible number of isomers including stereoisomers for an organic compound with the molecular formula CH, Br is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "3"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "₩5 2"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 138,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Hydrocarbons",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The alkane which is next to methane in homologous series can be prepared from which of the following reactions? Na 2CH, Br- dry ether NaOH II CH, COOH CaO, 4 II H¿/ Pt CH, CH = CH, IV CH,CH, Br Correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "III only"
+      },
+      {
+        "id": "b",
+        "textEn": "II, III Sea"
+      },
+      {
+        "id": "c",
+        "textEn": "1, 1|| 2502 II, IV only"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 139,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Surface Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "At high pressure and regulated supply of air, methane is heated with catalyst 'X' to give methanol and with catalyst 'Y' to give methanal. X and Y respectively are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "« Mo,O,, Cu"
+      },
+      {
+        "id": "b",
+        "textEn": "Cu, Mo,03 v O."
+      },
+      {
+        "id": "c",
+        "textEn": "*6"
+      },
+      {
+        "id": "d",
+        "textEn": "· КМпО4› СкОз"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 140,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "What is 'Y' in the following set of reactions? C,H4 Hg** /H* →Х< Y (it) Zn+H,O 333K",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 141,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The molecular formula of a crystal is AB,O,. Oxygen atoms form cp lattice. Atoms of A occupy X% of tetrahedral voids and atoms of B occupy y % of octahedral voids. x and y are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "₩ 12.5%, 50%"
+      },
+      {
+        "id": "b",
+        "textEn": "50%, 12.5%"
+      },
+      {
+        "id": "c",
+        "textEn": "33.3%, 66.6%"
+      },
+      {
+        "id": "d",
+        "textEn": "66.6%, 33.3%"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 142,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "At T(K), 0.1 moles of a non-volatile solute was dissolved in 0.9 moles of a volatile solvent. The vapour pressure of pure solvent is 0.9 bar. What is the vapour pressure (in bar) of solution? (K) 0.1 Doč?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "0.89"
+      },
+      {
+        "id": "b",
+        "textEn": "0.81"
+      },
+      {
+        "id": "c",
+        "textEn": "0.79"
+      },
+      {
+        "id": "d",
+        "textEn": "0.71"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 143,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Structure of Atom",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two statements are given below Statement I: Molten NaCl is electrolysed using Pt electrodes. CL, is liberated at anode Statement II: Aqueous CuSO, is electrolysed using Pt electrodes. O, is liberated at cathode The correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 144,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Equilibrium",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "For a first order reaction, the graph between log \" (on y-axis) and time (in min, (a -x) on x-axis) gave a straight line passing through origin. The slope is 2×10 min'. What is the rate constant (in min)? 25 0 050, 108) - 0) 80 500 (min 8, 2x10 min des goo (mine 6) 2o?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2×10-3 2×10~3"
+      },
+      {
+        "id": "b",
+        "textEn": "303"
+      },
+      {
+        "id": "c",
+        "textEn": "· 4.606x10-3 * 0.5×10-5"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 145,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Surface Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "In Haber's process of manufacture of ammonia, the 'catalyst' the 'promoter' and 'poison for the catalyst' are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Fe, W, CO"
+      },
+      {
+        "id": "b",
+        "textEn": "Co, Mo, CO"
+      },
+      {
+        "id": "c",
+        "textEn": "Fe, Mo, COz"
+      },
+      {
+        "id": "d",
+        "textEn": "Fe, Mo, CO"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 146,
+    "subject": "CHEMISTRY",
+    "chapterEn": "General Principles of Isolation of Elements",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Among the following, the calcination process is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "2Cu,S+30, -^ →2Cu,0+250, †"
+      },
+      {
+        "id": "b",
+        "textEn": "Al,O, (s) + 2NaOH (ag) +3H,O(I) → 2Na[AI(OH), ](ag)"
+      },
+      {
+        "id": "c",
+        "textEn": "2CuFeS, +O, → CuS+ 2FeS+SO, †"
+      },
+      {
+        "id": "d",
+        "textEn": "Fe,O,. xH,O(s) ^ →Fe,O, (s) + xH,O(g)"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 147,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The correct order of boiling points of hydrogen halides is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "HF < HCI < HBr < HI"
+      },
+      {
+        "id": "b",
+        "textEn": "HI < HBr < HCI < HF"
+      },
+      {
+        "id": "c",
+        "textEn": "HCI < HBr < HI < HF"
+      },
+      {
+        "id": "d",
+        "textEn": "½ HBr < HC < HI < HF"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 148,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Observe the following reactions (unbalanced) P,O;+H,O→X The number of P = O bonds present in X, Y are respectively",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1, 3"
+      },
+      {
+        "id": "b",
+        "textEn": "1, 2"
+      },
+      {
+        "id": "c",
+        "textEn": "2, 1"
+      },
+      {
+        "id": "d",
+        "textEn": "1, 1"
+      }
+    ],
+    "correctOptionId": "d",
+    "explanationEn": "Official TSCHE answer key: Option (D)."
+  },
+  {
+    "qNum": 149,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Carbon on reaction with hot conc. H,SO, gives two oxides along with h,O. What is the nature of these two oxides?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 150,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Which of the following orders is correct for the property given?",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 151,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Coordination Compounds",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Arrange the following in increasing order of their crystal field splitting energy [Со(Н,О)&Ґ* [Co(NH,)6]\" III [Co(CN)%] IV [CoF.]",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "1<|<||I< IV"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "1< I|<|I< IV"
+      },
+      {
+        "id": "d",
+        "textEn": "« IV<I|<I<||I"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 152,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Polymers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "What are 'X' and 'Y' respectively in the following reactions? Polymer used in making Polymer used in manufacture • ОН of satety helmets • HO• of paints",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "COOR ~ COOH"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 153,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Biomolecules",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Two statements are given below Milk sugar is disaccharide of a -D- galactose and -D-glucose II Sucrose is disaccharide of a -D- glucose and B-D-fructose DO 520, DO 2800 B-D 550 755 Correct answer is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 154,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The effects that aspirin can produce in the body are Anti-inflammatory Antidepressant Antipyretic Anticoagulant Hypnotic (croes 20635) C D E",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "A, B, C"
+      },
+      {
+        "id": "b",
+        "textEn": "vA, C, D"
+      },
+      {
+        "id": "c",
+        "textEn": "A, B, E"
+      },
+      {
+        "id": "d",
+        "textEn": "C, D, E"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 155,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The reagent 'X' used in the following reaction to obtain good yield of the product is 5O X'28? OH",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "KI, H,SO,"
+      },
+      {
+        "id": "b",
+        "textEn": "K1, 95% H,PO,"
+      },
+      {
+        "id": "c",
+        "textEn": "* Nal, ZnCI2"
+      },
+      {
+        "id": "d",
+        "textEn": "HI"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  },
+  {
+    "qNum": 156,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The COH bond angle in A isX and CC bond angle in B is Y. What are X and Y? eU 22? B",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "\" X >109°28', Y>109°28'"
+      },
+      {
+        "id": "b",
+        "textEn": "X < 109°28', Y < 109°28'"
+      },
+      {
+        "id": "c",
+        "textEn": "X < 109°28', Y > 109°28'"
+      },
+      {
+        "id": "d",
+        "textEn": "* X > 109°28', Y <109°28'"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 157,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Organic Chemistry: Some Basic Principles",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "IUPAC name of the following compound is",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Phenoxy-4-methy pentane"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Phenoxy-2-methylpentane"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Official TSCHE answer key: Option (A)."
+  },
+  {
+    "qNum": 158,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Alcohols, Phenols and Ethers",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "The bromides formed by the cleavage of ethers A and B with HBr respectively are",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "Option C"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "a",
+    "explanationEn": "Verified solution: Option (A)."
+  },
+  {
+    "qNum": 159,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "Identify the set, in which X and Y are correctly matched CHO X→ Y",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "Option A"
+      },
+      {
+        "id": "b",
+        "textEn": "Option B"
+      },
+      {
+        "id": "c",
+        "textEn": "· RNH,, Oxime 0S5N50"
+      },
+      {
+        "id": "d",
+        "textEn": "Option D"
+      }
+    ],
+    "correctOptionId": "c",
+    "explanationEn": "Official TSCHE answer key: Option (C)."
+  },
+  {
+    "qNum": 160,
+    "subject": "CHEMISTRY",
+    "chapterEn": "Some Basic Concepts of Chemistry",
+    "difficulty": "Moderate",
+    "sourceTitle": "TG EAPCET 10 May 2024 Shift 2",
+    "stemEn": "What are X and Y respectively in the following reactions? NH2 NH2",
+    "options": [
+      {
+        "id": "a",
+        "textEn": "(i) LiAIH, (ii)H,O ; NaOH+Br,"
+      },
+      {
+        "id": "b",
+        "textEn": "NaOH+Br ; (i) LiAIH, (ii)H,O"
+      },
+      {
+        "id": "c",
+        "textEn": "NaOH+Br ; (i)NaBH, (ii)H,O"
+      },
+      {
+        "id": "d",
+        "textEn": "(i) NaBH, (ii)H,O ; NaOH+Br"
+      }
+    ],
+    "correctOptionId": "b",
+    "explanationEn": "Official TSCHE answer key: Option (B)."
+  }
+]
