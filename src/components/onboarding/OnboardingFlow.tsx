@@ -255,8 +255,8 @@ export function OnboardingFlow({
           </h1>
           <p className="mt-2 text-sm leading-relaxed text-[var(--ink-secondary)]">
             Margam shows zero ads, keeps all student profiles private, and never
-            collects precise location. Students under 18 require a parent or
-            guardian’s verified approval before saving personal study data.
+            collects precise location. Confirm your age group to set up your
+            study notebook.
           </p>
 
           {error && (

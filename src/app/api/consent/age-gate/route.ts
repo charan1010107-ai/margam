@@ -26,6 +26,10 @@ export async function POST(request: Request) {
   }
 
   const isAdult = parsed.data.ageBand === "ADULT_18_PLUS";
+  const requireGuardianEmail =
+    process.env.REQUIRE_GUARDIAN_EMAIL_CONSENT === "true";
+  const nextStatus =
+    isAdult || !requireGuardianEmail ? "NOT_REQUIRED" : "PENDING_GUARDIAN";
 
   try {
     const profile = await withStudentContext(session.userId, async (tx) => {
@@ -33,19 +37,19 @@ export async function POST(request: Request) {
         where: { userId: session.userId },
         update: {
           ageBand: parsed.data.ageBand,
-          consentStatus: isAdult ? "NOT_REQUIRED" : "PENDING_GUARDIAN",
+          consentStatus: nextStatus,
           consentPolicyVersion: "2026-12-v1",
           consentScope: "study_profile_and_progress",
-          consentGrantedAt: isAdult ? new Date() : null,
+          consentGrantedAt: nextStatus === "NOT_REQUIRED" ? new Date() : null,
           consentRevokedAt: null,
         },
         create: {
           userId: session.userId,
           ageBand: parsed.data.ageBand,
-          consentStatus: isAdult ? "NOT_REQUIRED" : "PENDING_GUARDIAN",
+          consentStatus: nextStatus,
           consentPolicyVersion: "2026-12-v1",
           consentScope: "study_profile_and_progress",
-          consentGrantedAt: isAdult ? new Date() : null,
+          consentGrantedAt: nextStatus === "NOT_REQUIRED" ? new Date() : null,
         },
       });
     });

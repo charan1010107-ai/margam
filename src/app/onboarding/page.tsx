@@ -21,11 +21,26 @@ export default async function OnboardingPage({
     redirect(`/login?returnTo=${encodeURIComponent("/onboarding")}`);
   }
 
+  const requireGuardianEmail =
+    process.env.REQUIRE_GUARDIAN_EMAIL_CONSENT === "true";
+
   const profile = await withStudentContext(session.userId, async (tx) => {
     const existing = await tx.studentProfile.findUnique({
       where: { userId: session.userId },
     });
-    if (existing) return existing;
+    if (existing) {
+      if (existing.consentStatus === "PENDING_GUARDIAN" && !requireGuardianEmail) {
+        return tx.studentProfile.update({
+          where: { userId: session.userId },
+          data: {
+            consentStatus: "NOT_REQUIRED",
+            consentGrantedAt: existing.consentGrantedAt ?? new Date(),
+            consentRevokedAt: null,
+          },
+        });
+      }
+      return existing;
+    }
     return tx.studentProfile.create({
       data: {
         userId: session.userId,
