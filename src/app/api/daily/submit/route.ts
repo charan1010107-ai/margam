@@ -33,9 +33,19 @@ export async function POST(request: Request) {
 
   try {
     const result = await withStudentContext(session.userId, async (tx) => {
-      const profile = await tx.studentProfile.findUnique({
-        where: { userId: session.userId },
-      });
+      const [profile, assignment] = await Promise.all([
+        tx.studentProfile.findUnique({
+          where: { userId: session.userId },
+          select: { consentStatus: true, createdAt: true },
+        }),
+        tx.dailyAssignment.findUnique({
+          where: { id: assignmentId },
+          include: {
+            question: { include: { answerKey: true } },
+            submission: true,
+          },
+        }),
+      ]);
 
       if (
         !profile ||
@@ -45,14 +55,6 @@ export async function POST(request: Request) {
       ) {
         return { error: "Active consent required.", status: 403 as const };
       }
-
-      const assignment = await tx.dailyAssignment.findUnique({
-        where: { id: assignmentId },
-        include: {
-          question: { include: { answerKey: true } },
-          submission: true,
-        },
-      });
 
       if (!assignment || assignment.userId !== session.userId) {
         return { error: "Assignment not found.", status: 404 as const };
@@ -97,29 +99,30 @@ export async function POST(request: Request) {
         };
       }
 
-      await tx.dailySubmission.create({
-        data: {
-          assignmentId: assignment.id,
-          userId: session.userId,
-          selectedOptionId,
-          isCorrect,
-        },
-      });
-
-      await tx.studentDayActivity.upsert({
-        where: {
-          userId_istDate: {
+      await Promise.all([
+        tx.dailySubmission.create({
+          data: {
+            assignmentId: assignment.id,
+            userId: session.userId,
+            selectedOptionId,
+            isCorrect,
+          },
+        }),
+        tx.studentDayActivity.upsert({
+          where: {
+            userId_istDate: {
+              userId: session.userId,
+              istDate: assignment.istDate,
+            },
+          },
+          update: {},
+          create: {
             userId: session.userId,
             istDate: assignment.istDate,
+            sourceKind: "DAILY",
           },
-        },
-        update: {},
-        create: {
-          userId: session.userId,
-          istDate: assignment.istDate,
-          sourceKind: "DAILY",
-        },
-      });
+        }),
+      ]);
 
       const activities = await tx.studentDayActivity.findMany({
         where: { userId: session.userId },
