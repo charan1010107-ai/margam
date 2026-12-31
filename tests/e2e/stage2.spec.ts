@@ -88,7 +88,7 @@ test.describe("Stage 2 | Auth, consent, onboarding & speaking Margi", () => {
     await expect(page).toHaveURL(/\/$/);
   });
 
-  test("minor age gate blocks protected profile writes without guardian approval", async ({
+  test("age gate blocks protected profile writes before selection and allows under-18 onboarding", async ({
     page,
   }) => {
     const minorEmail = `minor-${Date.now()}@margam.test`;
@@ -100,12 +100,8 @@ test.describe("Stage 2 | Auth, consent, onboarding & speaking Margi", () => {
     await page.getByRole("button", { name: "Create account" }).click();
 
     await expect(page).toHaveURL(/\/onboarding/);
-    await page.getByRole("button", { name: "I am under 18" }).click();
-    await expect(
-      page.getByLabel(/Parent or guardian email/i)
-    ).toBeVisible();
 
-    // Attempt direct protected API write while PENDING_GUARDIAN -> must return 403!
+    // Attempt direct protected API write while PENDING_AGE_GATE -> must return 403!
     const status = await page.evaluate(async () => {
       const res = await fetch("/api/profile", {
         method: "PATCH",
@@ -115,5 +111,8 @@ test.describe("Stage 2 | Auth, consent, onboarding & speaking Margi", () => {
       return res.status;
     });
     expect(status).toBe(403);
+
+    await page.getByRole("button", { name: "I am under 18" }).click();
+    await expect(page.getByLabel("Nickname (optional)")).toBeVisible();
   });
 });
