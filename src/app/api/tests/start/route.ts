@@ -1,8 +1,16 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
 import type { Prisma, Subject } from "@prisma/client";
+import {
+  getCachedPublishedTestDef,
+  getCachedQuestionPool,
+} from "@/lib/catalog-cache";
 import { withStudentContext } from "@/lib/db";
 import { isSampleAllowed } from "@/lib/env";
+import {
+  checkDistributedRateLimit,
+  rateLimitExceededResponse,
+} from "@/lib/rate-limit";
 import { getVerifiedSession } from "@/lib/security";
 import type { BlueprintSnapshot, QuestionOrderItem } from "@/lib/test-scoring";
 
@@ -25,6 +33,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
+  const rl = await checkDistributedRateLimit(`tests-start:${session.userId}`, 12, 60_000);
+  if (!rl.allowed) {
+    return rateLimitExceededResponse(rl);
+  }
+
   let body: unknown;
   try {
     body = await request.json();
@@ -40,9 +53,59 @@ export async function POST(request: Request) {
   const allowSamples = isSampleAllowed();
 
   try {
+    const testDef = await getCachedPublishedTestDef(parsed.data.testId, allowSamples);
+    if (!testDef) {
+      return NextResponse.json({ error: "Test not found." }, { status: 404 });
+    }
+
+    const countsBySubject = testDef.blueprintJson as Record<string, number>;
+    const subjectEntries = Object.entries(countsBySubject);
+    const pools = await Promise.all(
+      subjectEntries.map(([subjKey]) =>
+        getCachedQuestionPool(
+          subjKey as Subject,
+          testDef.chapterId ?? null,
+          allowSamples
+        )
+      )
+    );
+
+    const questionOrder: QuestionOrderItem[] = [];
+    for (let idx = 0; idx < subjectEntries.length; idx++) {
+      const [subjKey, needed] = subjectEntries[idx]!;
+      const pool = pools[idx] ?? [];
+      if (pool.length < needed) {
+        return NextResponse.json(
+          {
+            error: `Insufficient verified questions for ${subjKey}: need ${needed}, found ${pool.length}. Full papers are never shortened.`,
+          },
+          { status: 409 }
+        );
+      }
+
+      // Double-pass Fisher-Yates shuffle across the full multi-year bank
+      const picked = shuffleArray(shuffleArray(pool)).slice(0, needed);
+      for (const q of picked) {
+        questionOrder.push({
+          questionId: q.id,
+          version: q.version,
+          subject: q.subject,
+          chapterId: q.chapterId,
+          chapterEn: q.chapterEn,
+          chapterTe: q.chapterTe,
+        });
+      }
+    }
+
+    const finalOrder =
+      testDef.mode === "FULL_MOCK"
+        ? questionOrder
+        : shuffleArray(questionOrder);
+
     const result = await withStudentContext(session.userId, async (tx) => {
       const profile = await tx.studentProfile.findUnique({
         where: { userId: session.userId },
+        select: { consentStatus: true },
       });
       if (
         !profile ||
@@ -52,66 +115,6 @@ export async function POST(request: Request) {
       ) {
         return { error: "Active consent required.", status: 403 as const };
       }
-
-      const testDef = await tx.testDefinition.findFirst({
-        where: {
-          id: parsed.data.testId,
-          status: "PUBLISHED",
-          ...(allowSamples ? {} : { isSample: false }),
-        },
-      });
-
-      if (!testDef) {
-        return { error: "Test not found.", status: 404 as const };
-      }
-
-      const countsBySubject = testDef.blueprintJson as Record<string, number>;
-      const questionOrder: QuestionOrderItem[] = [];
-
-      for (const [subjKey, needed] of Object.entries(countsBySubject)) {
-        const subject = subjKey as Subject;
-        const pool = await tx.question.findMany({
-          where: {
-            status: "PUBLISHED",
-            subject,
-            ...(testDef.chapterId ? { chapterId: testDef.chapterId } : {}),
-            ...(allowSamples ? {} : { isSample: false }),
-          },
-          select: {
-            id: true,
-            version: true,
-            subject: true,
-            chapterId: true,
-            chapterEn: true,
-            chapterTe: true,
-          },
-        });
-
-        if (pool.length < needed) {
-          return {
-            error: `Insufficient verified questions for ${subject}: need ${needed}, found ${pool.length}. Full papers are never shortened.`,
-            status: 409 as const,
-          };
-        }
-
-        // Double-pass Fisher-Yates shuffle across the full multi-year bank
-        const picked = shuffleArray(shuffleArray(pool)).slice(0, needed);
-        for (const q of picked) {
-          questionOrder.push({
-            questionId: q.id,
-            version: q.version,
-            subject: q.subject,
-            chapterId: q.chapterId,
-            chapterEn: q.chapterEn,
-            chapterTe: q.chapterTe,
-          });
-        }
-      }
-
-      const finalOrder =
-        testDef.mode === "FULL_MOCK"
-          ? questionOrder
-          : shuffleArray(questionOrder);
 
       const startedAt = new Date();
       const deadlineAt = new Date(

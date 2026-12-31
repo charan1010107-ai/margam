@@ -1,6 +1,7 @@
 import { createHash, randomBytes } from "node:crypto";
 import { headers } from "next/headers";
 import { getAuth } from "@/lib/auth";
+import { checkMemoryRateLimit } from "@/lib/rate-limit";
 
 export interface VerifiedSession {
   userId: string;
@@ -60,23 +61,10 @@ export function generateSingleUseToken(): { raw: string; hash: string } {
   return { raw, hash: hashToken(raw) };
 }
 
-// Simple in-memory rate limiter for auth/consent endpoints
-const rateBuckets = new Map<string, { count: number; resetAt: number }>();
-
 export function checkRateLimit(
   key: string,
   limit = 10,
   windowMs = 60_000
 ): boolean {
-  const now = Date.now();
-  const bucket = rateBuckets.get(key);
-  if (!bucket || bucket.resetAt <= now) {
-    rateBuckets.set(key, { count: 1, resetAt: now + windowMs });
-    return true;
-  }
-  if (bucket.count >= limit) {
-    return false;
-  }
-  bucket.count += 1;
-  return true;
+  return checkMemoryRateLimit(key, limit, windowMs).allowed;
 }

@@ -2,9 +2,16 @@ import { NextResponse } from "next/server";
 import { z } from "zod";
 import { getRuntimeDb, withStudentContext } from "@/lib/db";
 import { isSampleAllowed } from "@/lib/env";
+import {
+  checkDistributedRateLimit,
+  rateLimitExceededResponse,
+} from "@/lib/rate-limit";
+import { BoundedTtlCache } from "@/lib/response-cache";
 import { getVerifiedSession } from "@/lib/security";
 
-import { askAiTutor } from "@/lib/ai-tutor";
+import { askAiTutor, type AiTutorResult } from "@/lib/ai-tutor";
+
+const aiExplanationCache = new BoundedTtlCache<AiTutorResult>(500, 15 * 60_000);
 
 const askSchema = z.object({
   question: z.string().trim().min(1).max(600),
@@ -39,6 +46,11 @@ export async function POST(request: Request) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
   }
 
+  const rl = await checkDistributedRateLimit(`margi-ask:${session.userId}`, 20, 60_000);
+  if (!rl.allowed) {
+    return rateLimitExceededResponse(rl);
+  }
+
   let body: unknown;
   try {
     body = await request.json();
@@ -53,23 +65,29 @@ export async function POST(request: Request) {
 
   const { question, locale, questionId, selectedOptionId } = parsed.data;
   const intent = matchIntent(question);
+  const needsQuestionContext = Boolean(
+    questionId && (intent === "why_wrong" || intent === "unknown")
+  );
 
-  const profile = await withStudentContext(session.userId, async (tx) => {
-    return tx.studentProfile.findUnique({
-      where: { userId: session.userId },
-    });
-  });
+  const { profile, qContext } = await withStudentContext(
+    session.userId,
+    async (tx) => {
+      const studentProfile = await tx.studentProfile.findUnique({
+        where: { userId: session.userId },
+      });
 
-  const namePrefix = profile?.nickname ? `${profile.nickname}, ` : "";
+      if (!needsQuestionContext || !questionId) {
+        return { profile: studentProfile, qContext: null };
+      }
 
-  // AI-powered detailed question breakdown when a questionId is in context
-  if (questionId && (intent === "why_wrong" || intent === "unknown")) {
-    const qContext = await withStudentContext(session.userId, async (tx) => {
       const q = await tx.question.findUnique({
         where: { id: questionId },
         include: { answerKey: true },
       });
-      if (!q) return null;
+      if (!q) {
+        return { profile: studentProfile, qContext: null };
+      }
+
       const dailySub = await tx.dailySubmission.findFirst({
         where: {
           userId: session.userId,
@@ -78,10 +96,15 @@ export async function POST(request: Request) {
         select: { selectedOptionId: true, isCorrect: true },
         orderBy: { submittedAt: "desc" },
       });
-      return { q, dailySub };
-    });
+      return { profile: studentProfile, qContext: { q, dailySub } };
+    }
+  );
 
-    if (qContext) {
+  const namePrefix = profile?.nickname ? `${profile.nickname}, ` : "";
+
+  // AI-powered detailed question breakdown when a questionId is in context
+  if (qContext) {
+    {
       const { q, dailySub } = qContext;
       const opts = Array.isArray(q.optionsJson)
         ? (q.optionsJson as Array<{ id: string; textEn: string; textTe: string }>)
@@ -124,7 +147,21 @@ export async function POST(request: Request) {
             `IMPORTANT: Do NOT reveal which option (A/B/C/D) is correct yet! Give only the relevant formula/concept and a helpful hint to solve it.`,
           ].join("\n\n");
 
-      const ai = await askAiTutor({ systemPrompt, userPrompt, maxTokens: 900 });
+      const cacheKey = [
+        q.id,
+        hasSubmitted ? "submitted" : "hint",
+        chosenId ?? "none",
+        locale,
+        question.toLowerCase(),
+      ].join("|");
+
+      let ai = aiExplanationCache.get(cacheKey);
+      if (!ai) {
+        ai = await askAiTutor({ systemPrompt, userPrompt, maxTokens: 900 });
+        if (ai) {
+          aiExplanationCache.set(cacheKey, ai);
+        }
+      }
       if (ai) {
         return NextResponse.json({
           intent,

@@ -1,4 +1,5 @@
 import { unstable_cache } from "next/cache";
+import type { Subject } from "@prisma/client";
 import { getRuntimeDb } from "@/lib/db";
 
 export const getCachedTestsCatalog = unstable_cache(
@@ -58,5 +59,53 @@ export const getCachedPlaylists = unstable_cache(
     });
   },
   ["playlists-catalog-v1"],
+  { revalidate: 300 }
+);
+
+export const getCachedPublishedTestDef = unstable_cache(
+  async (testId: string, allowSamples: boolean) => {
+    const db = getRuntimeDb();
+    return db.testDefinition.findFirst({
+      where: {
+        id: testId,
+        status: "PUBLISHED",
+        ...(allowSamples ? {} : { isSample: false }),
+      },
+      select: {
+        id: true,
+        mode: true,
+        chapterId: true,
+        durationMinutes: true,
+        marksPerCorrect: true,
+        negativeMarks: true,
+        blueprintJson: true,
+      },
+    });
+  },
+  ["published-test-def-v1"],
+  { revalidate: 300 }
+);
+
+export const getCachedQuestionPool = unstable_cache(
+  async (subject: Subject, chapterId: string | null, allowSamples: boolean) => {
+    const db = getRuntimeDb();
+    return db.question.findMany({
+      where: {
+        status: "PUBLISHED",
+        subject,
+        ...(chapterId ? { chapterId } : {}),
+        ...(allowSamples ? {} : { isSample: false }),
+      },
+      select: {
+        id: true,
+        version: true,
+        subject: true,
+        chapterId: true,
+        chapterEn: true,
+        chapterTe: true,
+      },
+    });
+  },
+  ["question-pool-v1"],
   { revalidate: 300 }
 );

@@ -1,6 +1,13 @@
 import { NextResponse } from "next/server";
 import { z } from "zod";
+import {
+  checkDistributedRateLimit,
+  rateLimitExceededResponse,
+} from "@/lib/rate-limit";
+import { BoundedTtlCache } from "@/lib/response-cache";
 import { getVerifiedSession } from "@/lib/security";
+
+const ttsAudioCache = new BoundedTtlCache<ArrayBuffer>(100, 30 * 60_000);
 
 const ttsRequestSchema = z.object({
   text: z.string().trim().min(1).max(600),
@@ -13,6 +20,11 @@ export async function POST(req: Request) {
   const session = await getVerifiedSession();
   if (!session) {
     return NextResponse.json({ error: "Unauthorized" }, { status: 401 });
+  }
+
+  const rl = await checkDistributedRateLimit(`margie-tts:${session.userId}`, 15, 60_000);
+  if (!rl.allowed) {
+    return rateLimitExceededResponse(rl);
   }
 
   const apiKey = process.env.ELEVENLABS_API_KEY?.trim();
@@ -36,6 +48,18 @@ export async function POST(req: Request) {
   }
 
   const voiceId = process.env.ELEVENLABS_VOICE_ID?.trim() || DEFAULT_VOICE_ID;
+  const cacheKey = `${voiceId}:${parsed.data.text}`;
+  const cachedAudio = ttsAudioCache.get(cacheKey);
+  if (cachedAudio) {
+    return new NextResponse(cachedAudio, {
+      status: 200,
+      headers: {
+        "Content-Type": "audio/mpeg",
+        "Cache-Control": "private, max-age=86400",
+        "X-Margie-Cache": "HIT",
+      },
+    });
+  }
 
   try {
     const res = await fetch(
@@ -57,6 +81,7 @@ export async function POST(req: Request) {
             use_speaker_boost: true,
           },
         }),
+        signal: AbortSignal.timeout(12_000),
       }
     );
 
@@ -68,11 +93,13 @@ export async function POST(req: Request) {
     }
 
     const audioBuffer = await res.arrayBuffer();
+    ttsAudioCache.set(cacheKey, audioBuffer);
     return new NextResponse(audioBuffer, {
       status: 200,
       headers: {
         "Content-Type": "audio/mpeg",
         "Cache-Control": "private, max-age=86400",
+        "X-Margie-Cache": "MISS",
       },
     });
   } catch {
