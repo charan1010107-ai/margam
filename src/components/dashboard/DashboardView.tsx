@@ -290,7 +290,7 @@ export function DashboardView({
           {/* Left: Big Editorial Metric + 3-Segment Subject Balance Bars */}
           <section
             aria-labelledby="perf-heading"
-            className="min-w-0 rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs"
+            className="min-w-0 rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs motion-safe:transition-shadow motion-safe:duration-200 hover:shadow-md"
           >
             <div className="flex flex-wrap items-baseline justify-between gap-3">
               <div>
@@ -338,25 +338,28 @@ export function DashboardView({
 
                 return (
                   <div key={p.subject} className="min-w-0 space-y-2.5">
-                    <div className="relative h-11 overflow-hidden rounded-2xl bg-[var(--bg-subtle)]">
+                    <div className="relative h-11 overflow-hidden rounded-2xl bg-[var(--bg-subtle)] ring-1 ring-inset ring-[var(--border-rule)]">
                       <div
-                        className={`h-full rounded-2xl bg-gradient-to-r ${barGradient} transition-all duration-500`}
+                        className={`relative h-full rounded-2xl bg-gradient-to-r ${barGradient} transition-[width] duration-500`}
                         style={{
-                          width: `${p.attempted > 0 ? Math.max(pct, 18) : 14}%`,
+                          width: `${p.attempted > 0 ? Math.max(pct, 22) : 14}%`,
                           opacity: p.attempted > 0 ? 1 : 0.35,
                         }}
-                      />
-                      <span
-                        className="absolute right-3 top-1/2 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-white/90 shadow-xs"
-                        aria-hidden="true"
-                      />
+                      >
+                        <span
+                          className="absolute right-2.5 top-1/2 h-2.5 w-2.5 -translate-y-1/2 rounded-full bg-white/95 shadow-xs"
+                          aria-hidden="true"
+                        />
+                      </div>
                     </div>
                     <div className="flex items-center justify-between gap-1 text-xs">
                       <span className="truncate font-semibold text-[var(--ink-primary)]">
                         {p.subject}
                       </span>
                       <span className="shrink-0 tabular-nums text-[var(--ink-muted)]">
-                        {p.attempted > 0 ? `${p.correct}/${p.attempted}` : "0/0"}
+                        {p.attempted > 0
+                          ? `${p.correct}/${p.attempted} (${pct}%)`
+                          : "0/0"}
                       </span>
                     </div>
                   </div>
@@ -377,7 +380,7 @@ export function DashboardView({
             <div className="grid grid-cols-2 gap-4">
               {/* Mini KPI 1: Daily Streak */}
               <div
-                className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs"
+                className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs motion-safe:transition-all motion-safe:duration-200 hover:-translate-y-0.5 hover:shadow-md"
                 data-refreshing={isPendingRefresh}
               >
                 <div className="flex items-center justify-between">
@@ -417,7 +420,7 @@ export function DashboardView({
               </div>
 
               {/* Mini KPI 2: Today's Goal */}
-              <div className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs">
+              <div className="rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs motion-safe:transition-all motion-safe:duration-200 hover:-translate-y-0.5 hover:shadow-md">
                 <div className="flex items-center justify-between">
                   <span className="flex h-9 w-9 items-center justify-center rounded-full bg-[var(--bg-subtle)] text-[var(--accent-forest)]">
                     <Target className="h-4 w-4" aria-hidden="true" />
@@ -473,7 +476,7 @@ export function DashboardView({
                       onClick={() => setActiveSubject(a.subject)}
                       className={`flex w-full items-center justify-between gap-3 rounded-2xl px-3 py-2 text-left transition-colors ${
                         isCurrent
-                          ? "bg-[var(--bg-subtle)]"
+                          ? "bg-[var(--bg-subtle)] ring-1 ring-[#6AD23A]/60"
                           : "hover:bg-[var(--bg-paper)]"
                       }`}
                     >
@@ -485,7 +488,11 @@ export function DashboardView({
                               : "bg-[var(--ink-primary)] text-[var(--bg-surface)]"
                           }`}
                         >
-                          {a.subject.slice(0, 1)}
+                          {a.submission ? (
+                            <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                          ) : (
+                            a.subject.slice(0, 1)
+                          )}
                         </span>
                         <div className="min-w-0">
                           <p className="truncate text-xs font-semibold text-[var(--ink-primary)]">
@@ -556,7 +563,7 @@ export function DashboardView({
             {bottomTab === "focus" ? (
               <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
                 {/* Lime-Green Gradient Hero Card */}
-                <div className="flex min-h-[190px] flex-col justify-between rounded-[24px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-5 text-white shadow-sm">
+                <div className="flex min-h-[220px] flex-col justify-between rounded-[24px] bg-gradient-to-br from-[#65C92A] via-[#4FA81D] to-[#3B8B16] p-5 text-white shadow-sm motion-safe:transition-all motion-safe:duration-200 hover:-translate-y-0.5 hover:shadow-md">
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full bg-white/15 px-3 py-1 text-xs font-semibold whitespace-nowrap">
@@ -625,7 +632,7 @@ export function DashboardView({
                 </div>
 
                 {/* Charcoal-Olive Card: 90-Chapter EAPCET Roadmap */}
-                <div className="flex min-h-[230px] flex-col justify-between rounded-[28px] bg-gradient-to-br from-[#484C46] to-[#1D201D] p-6 text-white shadow-sm">
+                <div className="flex min-h-[220px] flex-col justify-between rounded-[24px] bg-gradient-to-br from-[#484C46] to-[#1D201D] p-5 text-white shadow-sm motion-safe:transition-all motion-safe:duration-200 hover:-translate-y-0.5 hover:shadow-md">
                   <div>
                     <div className="flex items-center justify-between gap-2">
                       <span className="inline-flex items-center gap-1.5 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-white/90">
@@ -691,7 +698,7 @@ export function DashboardView({
             {/* Right: 7-Day Activity Sparkline + Expandable 30-Day IST Calendar */}
             <section
               aria-labelledby="streak-heading"
-              className="min-w-0 rounded-[26px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs"
+              className="min-w-0 rounded-[24px] border border-[var(--border-rule)] bg-[var(--bg-surface)] p-5 shadow-xs motion-safe:transition-shadow motion-safe:duration-200 hover:shadow-md"
             >
               <div className="flex items-center justify-between gap-2">
                 <h2
@@ -882,10 +889,10 @@ export function DashboardView({
       {/* RIGHT-HAND TALL SPOTLIGHT RAIL: Question of the Day + Ask Margi */}
       <aside
         aria-labelledby="qotd-heading"
-        className="min-w-0 overflow-hidden rounded-[28px] border border-[var(--border-rule)] bg-gradient-to-b from-[#65C92A] via-[#4FA81D] to-[#3B8B16] shadow-sm xl:sticky xl:top-6"
+        className="min-w-0 overflow-hidden rounded-[24px] border border-[var(--border-rule)] bg-gradient-to-b from-[#65C92A] via-[#4FA81D] to-[#3B8B16] shadow-sm xl:sticky xl:top-6"
       >
         {/* Top Lime-Green Gradient Header */}
-        <div className="p-6 text-white sm:p-7">
+        <div className="p-5 text-white sm:p-6">
           <div className="flex items-center justify-between gap-3">
             <div className="flex items-center gap-2.5">
               <h2
@@ -901,7 +908,7 @@ export function DashboardView({
               )}
             </div>
 
-            <div className="rounded-2xl bg-white/15 p-2">
+            <div className="rounded-2xl bg-white/15 p-2 ring-1 ring-white/25">
               <MargiSpeakingSvg
                 pose={active?.submission?.isCorrect ? "celebration" : "idle"}
                 isPlaying={false}
