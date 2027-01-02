@@ -1,5 +1,5 @@
 import { NextResponse } from "next/server";
-import { getRuntimeDb } from "@/lib/db";
+import { getAuthDb, getRuntimeDb } from "@/lib/db";
 
 export const dynamic = "force-dynamic";
 
@@ -11,8 +11,13 @@ export async function GET() {
       : "memory";
 
   try {
-    const db = getRuntimeDb();
-    await db.$queryRaw`SELECT 1`;
+    const runtimeDb = getRuntimeDb();
+    const authDb = getAuthDb();
+    // Warm both Prisma pools (runtime + auth) so keep-alive pings prevent cold TLS handshakes
+    await Promise.all([
+      runtimeDb.$queryRaw`SELECT 1`,
+      authDb.$queryRaw`SELECT 1`,
+    ]);
     return NextResponse.json(
       {
         status: "ok",
@@ -20,7 +25,10 @@ export async function GET() {
         dbLatencyMs: Date.now() - startedAt,
         rateLimitBackend,
       },
-      { status: 200 }
+      {
+        status: 200,
+        headers: { "Cache-Control": "no-store" },
+      }
     );
   } catch {
     return NextResponse.json(
@@ -30,7 +38,10 @@ export async function GET() {
         dbLatencyMs: Date.now() - startedAt,
         rateLimitBackend,
       },
-      { status: 503 }
+      {
+        status: 503,
+        headers: { "Cache-Control": "no-store" },
+      }
     );
   }
 }

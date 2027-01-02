@@ -44,7 +44,7 @@ export const getCachedTestsCatalog = unstable_cache(
     return { defs, weightageRaw };
   },
   ["tests-catalog-v1"],
-  { revalidate: 300 }
+  { revalidate: 3600 }
 );
 
 export const getCachedPlaylists = unstable_cache(
@@ -59,7 +59,7 @@ export const getCachedPlaylists = unstable_cache(
     });
   },
   ["playlists-catalog-v1"],
-  { revalidate: 300 }
+  { revalidate: 3600 }
 );
 
 export const getCachedPublishedTestDef = unstable_cache(
@@ -83,7 +83,7 @@ export const getCachedPublishedTestDef = unstable_cache(
     });
   },
   ["published-test-def-v1"],
-  { revalidate: 300 }
+  { revalidate: 3600 }
 );
 
 export const getCachedQuestionPool = unstable_cache(
@@ -107,5 +107,5 @@ export const getCachedQuestionPool = unstable_cache(
     });
   },
   ["question-pool-v1"],
-  { revalidate: 300 }
+  { revalidate: 3600 }
 );
