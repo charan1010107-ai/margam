@@ -140,17 +140,7 @@ export async function POST(request: Request) {
             blueprintSnapshot as unknown as Prisma.InputJsonValue,
           questionOrderJson: finalOrder as unknown as Prisma.InputJsonValue,
         },
-      });
-
-      await tx.attemptResponse.createMany({
-        data: finalOrder.map((q) => ({
-          attemptId: attempt.id,
-          userId: session.userId,
-          questionId: q.questionId,
-          selectedOptionId: null,
-          markedForReview: false,
-          visited: false,
-        })),
+        select: { id: true },
       });
 
       return { attemptId: attempt.id, status: 201 as const };

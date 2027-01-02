@@ -49,3 +49,54 @@ export class BoundedTtlCache<T> {
     this.store.set(key, { value, expiresAt: now + ttlMs });
   }
 }
+
+/**
+ * Optional L2 Upstash Redis JSON cache helpers (graceful no-op when Redis is not configured).
+ */
+export async function getRedisJson<T>(key: string): Promise<T | null> {
+  const redisUrl = process.env.UPSTASH_REDIS_REST_URL?.trim();
+  const redisToken = process.env.UPSTASH_REDIS_REST_TOKEN?.trim();
+  if (!redisUrl || !redisToken) return null;
+
+  try {
+    const res = await fetch(
+      `${redisUrl.replace(/\/$/, "")}/get/${encodeURIComponent(key)}`,
+      {
+        headers: { Authorization: `Bearer ${redisToken}` },
+        signal: AbortSignal.timeout(1200),
+      }
+    );
+    if (!res.ok) return null;
+    const data = (await res.json()) as { result?: string | null };
+    if (!data?.result) return null;
+    return JSON.parse(data.result) as T;
+  } catch {
+    return null;
+  }
+}
+
+export async function setRedisJson<T>(
+  key: string,
+  value: T,
+  ttlSeconds = 3600
+): Promise<void> {
+  const redisUrl = process.env.UPSTASH_REDIS_REST_URL?.trim();
+  const redisToken = process.env.UPSTASH_REDIS_REST_TOKEN?.trim();
+  if (!redisUrl || !redisToken) return;
+
+  try {
+    await fetch(`${redisUrl.replace(/\/$/, "")}/pipeline`, {
+      method: "POST",
+      headers: {
+        Authorization: `Bearer ${redisToken}`,
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify([
+        ["SET", key, JSON.stringify(value), "EX", ttlSeconds],
+      ]),
+      signal: AbortSignal.timeout(1200),
+    });
+  } catch {
+    // Non-fatal cache write failure
+  }
+}

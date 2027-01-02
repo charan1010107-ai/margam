@@ -79,20 +79,29 @@ export async function PATCH(
         };
       }
 
-      await tx.attemptResponse.update({
+      await tx.attemptResponse.upsert({
         where: {
           attemptId_questionId: {
             attemptId: attempt.id,
             questionId: parsed.data.questionId,
           },
         },
-        data: {
+        update: {
           selectedOptionId: parsed.data.selectedOptionId,
           markedForReview: parsed.data.markedForReview,
           visited: parsed.data.visited,
           ...(parsed.data.timeSpentSeconds !== undefined
             ? { timeSpentSeconds: parsed.data.timeSpentSeconds }
             : {}),
+        },
+        create: {
+          attemptId: attempt.id,
+          userId: session.userId,
+          questionId: parsed.data.questionId,
+          selectedOptionId: parsed.data.selectedOptionId,
+          markedForReview: parsed.data.markedForReview,
+          visited: parsed.data.visited,
+          timeSpentSeconds: parsed.data.timeSpentSeconds ?? 0,
         },
       });
 

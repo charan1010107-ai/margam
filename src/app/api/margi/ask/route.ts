@@ -6,7 +6,11 @@ import {
   checkDistributedRateLimit,
   rateLimitExceededResponse,
 } from "@/lib/rate-limit";
-import { BoundedTtlCache } from "@/lib/response-cache";
+import {
+  BoundedTtlCache,
+  getRedisJson,
+  setRedisJson,
+} from "@/lib/response-cache";
 import { getVerifiedSession } from "@/lib/security";
 
 import { askAiTutor, type AiTutorResult } from "@/lib/ai-tutor";
@@ -156,10 +160,18 @@ export async function POST(request: Request) {
       ].join("|");
 
       let ai = aiExplanationCache.get(cacheKey);
+      const redisCacheKey = `margam:ai:v1:${cacheKey}`;
+      if (!ai) {
+        ai = await getRedisJson<AiTutorResult>(redisCacheKey);
+        if (ai) {
+          aiExplanationCache.set(cacheKey, ai);
+        }
+      }
       if (!ai) {
         ai = await askAiTutor({ systemPrompt, userPrompt, maxTokens: 900 });
         if (ai) {
           aiExplanationCache.set(cacheKey, ai);
+          void setRedisJson(redisCacheKey, ai, 3600);
         }
       }
       if (ai) {
